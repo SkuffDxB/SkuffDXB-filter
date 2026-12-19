@@ -40,7 +40,7 @@ if (-not (Test-Path -LiteralPath $ready)) { Fail (T 'Нет папки «READY F
 $filters = @(Get-ChildItem -LiteralPath $ready -Filter *.filter -File)
 if (-not $filters.Count) { Fail (T 'В папке «READY FILTER» нет файла .filter.' 'There is no .filter file in «READY FILTER».') }
 $soundDirs = @(Get-ChildItem -LiteralPath $ready -Directory)
-# Имя файла: «SkuffDXB filter v0.1 Uber-strict.filter» — версия и тип (строгость).
+# Имя файла: «SkuffDXB filter v0.1 Very-strict.filter» — версия и тип (строгость).
 # Старое наше = другая версия, или та же версия, но имя без типа (так было до пресетов), или «4 Сына Доставка».
 # Та же версия с другим типом (другой пресет из конструктора) — не трогаем. Ставимый сейчас файл — никогда.
 $ourRx = '^SkuffDXB filter v(\d+(?:\.\d+)*)(?: (.+))?\.filter$'

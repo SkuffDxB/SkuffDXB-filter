@@ -15,13 +15,13 @@ QUICK START
    - play a test sound and write a report to «install-log.txt».
    Other filters are left alone.
 3) Start the game — everything is already selected. If the game was open during install:
-   Esc → Options → UI → Item Filter → «SkuffDXB filter v0.1 Uber-strict», and Options → Audio → Item Filter volume.
+   Esc → Options → UI → Item Filter → «SkuffDXB filter v0.1 Very-strict», and Options → Audio → Item Filter volume.
    No sounds? Send «install-log.txt» — it shows where everything went and the volume settings.
 
 «UPDATE FROM GITHUB.bat» — downloads the newest version and installs it.
 Prices come from poe.ninja automatically every day (on GitHub), so the newest version always has fresh prices.
 
-By hand: copy EVERYTHING from «READY FILTER» — the file «SkuffDXB filter v0.1 Uber-strict.filter»
+By hand: copy EVERYTHING from «READY FILTER» — the file «SkuffDXB filter v0.1 Very-strict.filter»
 AND the folder «FourSonsSounds» — into Documents\My Games\Path of Exile 2.
 Sounds must end up as Path of Exile 2\FourSonsSounds\SSS.mp3 (no extra nested folder).
 Error «Invalid sound file path "FourSonsSounds/SSS.mp3"» = the FourSonsSounds folder is missing next to the filter.
@@ -31,8 +31,9 @@ BUILDER — ONE FILE
 «SkuffDXB filter builder.html» — open it in Chrome or Edge (or use the online link from GitHub).
 Pick tiers by clicking pictures, change looks, upload your own sounds («🎵 Upload your sounds»),
 then «Download filter». Everything is saved in your browser. English / Russian — button in the top bar.
-«Strictness» in the top bar — one click from Soft to Uber-plus-strict (NeverSink's levels). Your tiers, expensive
-uniques, crafting bases, tablets and fragments stay on top at any level. The level is part of the file name,
+«Filter strictness» — the big slider above the tiers (or the switch in the top bar), from Soft to Uber-plus-strict
+(NeverSink's levels), Very-strict by default. Your tiers (with your colors and sounds), expensive uniques,
+crafting bases, tablets and fragments stay on top at any level. The level is part of the file name,
 so the in-game list shows it: «SkuffDXB filter v0.1 Strict», «SkuffDXB filter v0.1 Uber-strict»…
 
 WHAT IS WHERE
@@ -63,13 +64,13 @@ WHAT IS WHERE
    - проиграет звук для проверки и запишет отчёт в «install-log.txt».
    Другие фильтры не трогает. Сообщения — на языке Windows.
 3) Запусти игру — всё уже выбрано. Если игра была открыта во время установки:
-   Esc → Options → UI → Item Filter → «SkuffDXB filter v0.1 Uber-strict» и Options → Audio → громкость Item Filter.
+   Esc → Options → UI → Item Filter → «SkuffDXB filter v0.1 Very-strict» и Options → Audio → громкость Item Filter.
    Нет звуков — пришли «install-log.txt», там видно, куда что легло и какая стоит громкость.
 
 «UPDATE FROM GITHUB.bat» — скачать свежую версию с GitHub и поставить в игру.
 Цены с poe.ninja обновляются сами каждый день (на GitHub), так что в свежей версии всегда свежие цены.
 
-Вручную: скопируй ВСЁ из папки «READY FILTER» — файл «SkuffDXB filter v0.1 Uber-strict.filter»
+Вручную: скопируй ВСЁ из папки «READY FILTER» — файл «SkuffDXB filter v0.1 Very-strict.filter»
 И папку «FourSonsSounds» — в Документы\My Games\Path of Exile 2.
 Звуки должны лежать так: Path of Exile 2\FourSonsSounds\SSS.mp3 (без лишней вложенной папки).
 Ошибка «Неверный путь к звуковому файлу "FourSonsSounds/SSS.mp3"» = рядом с фильтром
@@ -83,8 +84,10 @@ WHAT IS WHERE
 «🎵 Загрузить свои звуки», кнопки «Записать прямо в папку игры» и «Скачать архив».
 Выбор сохраняется в браузере; «Правила → Сохранить проект в файл» — чтобы поделиться своей настройкой.
 Язык — кнопка «🌐 English / Русский» вверху.
-«Строгость» вверху — один клик от Мягкого (Soft) до Убер-плюс (Uber-plus-strict), это уровни NeverSink.
-Твои тиры, дорогие уники, базы для крафта, таблички и фрагменты остаются поверх при любой строгости.
+«Строгость фильтра» — большой ползунок над тирами (или переключатель вверху): от Мягкого (Soft) до Убер-плюс
+(Uber-plus-strict), это уровни NeverSink. По умолчанию — Очень строгий (Very-strict).
+Твои тиры (с твоей подсветкой и звуками), дорогие уники, базы для крафта, таблички и фрагменты
+остаются поверх при любой строгости.
 Строгость дописывается к имени файла, и в игре в списке видно, какой это фильтр:
 «SkuffDXB filter v0.1 Strict», «SkuffDXB filter v0.1 Uber-strict»…
 

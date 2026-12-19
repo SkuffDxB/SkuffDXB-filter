@@ -8,13 +8,13 @@
 
 ## English
 
-A strict Path of Exile 2 loot filter built on top of NeverSink's filter (any level from Soft to Uber-plus-strict, Uber-strict by default), with its own tiers (SSS / S / A / B), custom meme sounds and an in-browser builder you can tweak however you like.
+A strict Path of Exile 2 loot filter built on top of NeverSink's filter (any level from Soft to Uber-plus-strict, Very-strict by default), with its own tiers (SSS / S / A / B), custom meme sounds and an in-browser builder you can tweak however you like.
 
 ### 🛠 Online builder — open, change, download
 
 **➡ https://skuffdxb.github.io/SkuffDXB-filter/**
 
-* **Strictness in one click** — the switch in the top bar picks NeverSink's level from Soft to Uber-plus-strict; your tiers, expensive uniques, crafting bases, tablets and fragments stay on top. The level is part of the file name, so the in-game list shows it: `SkuffDXB filter v0.1 Strict`, `SkuffDXB filter v0.1 Uber-strict`…
+* **Strictness slider** — the big slider above the tiers (and the switch in the top bar) picks NeverSink's level from Soft to Uber-plus-strict; your tiers, expensive uniques, crafting bases, tablets and fragments stay on top. The level is part of the file name, so the in-game list shows it: `SkuffDXB filter v0.1 Strict`, `SkuffDXB filter v0.1 Uber-strict`…
 * Click items with a tier brush (SSS / S / A / B), or auto-tier everything by poe.ninja prices.
 * Change colors, beams, minimap icons and sounds for every tier.
 * **🎵 Upload your sounds** — name a file `SSS.mp3`, `S.mp3`, `A.mp3`, `B.mp3`, `UNIQUE.mp3`, `BASE.mp3` or `BASE81.mp3` and it goes onto that tier; name it after an item (`Divine Orb.mp3`) and it goes onto that item.
@@ -58,13 +58,13 @@ The filter, its sounds, the builder and the installer are provided **"as is", wi
 
 ## Русский
 
-Строгий лут-фильтр для Path of Exile 2 на основе фильтра NeverSink (любой уровень от Soft до Uber-plus-strict, по умолчанию Uber-strict): свои тиры SSS / S / A / B, мемные звуки и конструктор в браузере, где можно всё поменять под себя.
+Строгий лут-фильтр для Path of Exile 2 на основе фильтра NeverSink (любой уровень от Soft до Uber-plus-strict, по умолчанию Very-strict): свои тиры SSS / S / A / B, мемные звуки и конструктор в браузере, где можно всё поменять под себя.
 
 ### 🛠 Конструктор по ссылке — открыл, поменял, скачал
 
 **➡ https://skuffdxb.github.io/SkuffDXB-filter/**
 
-* **Строгость в один клик** — переключатель вверху выбирает уровень NeverSink от Soft до Uber-plus-strict; твои тиры, дорогие уники, базы для крафта, таблички и фрагменты остаются поверх. Уровень дописывается к имени файла, и в игре в списке видно, какой это фильтр: `SkuffDXB filter v0.1 Strict`, `SkuffDXB filter v0.1 Uber-strict`…
+* **Ползунок строгости** — большой ползунок над тирами (и переключатель вверху) выбирает уровень NeverSink от Soft до Uber-plus-strict; твои тиры, дорогие уники, базы для крафта, таблички и фрагменты остаются поверх. Уровень дописывается к имени файла, и в игре в списке видно, какой это фильтр: `SkuffDXB filter v0.1 Strict`, `SkuffDXB filter v0.1 Uber-strict`…
 * Кликай по предметам кистью тира (SSS / S / A / B) или разметь всё автоматически по ценам poe.ninja.
 * Меняй цвета, лучи, значки на миникарте и звуки для каждого тира.
 * **🎵 Загрузить свои звуки** — назови файл `SSS.mp3`, `S.mp3`, `A.mp3`, `B.mp3`, `UNIQUE.mp3`, `BASE.mp3` или `BASE81.mp3`, и он сам встанет на этот тир; назови как предмет (`Divine Orb.mp3`) — встанет на этот предмет.
