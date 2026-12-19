@@ -1,0 +1,983 @@
+{
+ "league": "Conquerors of Wraeclast",
+ "date": "2026-12-19",
+ "source": "poe.ninja builds: share of characters using the unique",
+ "items": [
+  {
+   "name": "Heart of the Well",
+   "percent": 26.402
+  },
+  {
+   "name": "Nascent Hope",
+   "percent": 26.295
+  },
+  {
+   "name": "Greentusk",
+   "percent": 22.899
+  },
+  {
+   "name": "Beira's Anguish",
+   "percent": 22.695
+  },
+  {
+   "name": "Pale Sovereign's Demand",
+   "percent": 18.975
+  },
+  {
+   "name": "The Flame of Hope",
+   "percent": 13.042
+  },
+  {
+   "name": "The Fall of the Axe",
+   "percent": 12.755
+  },
+  {
+   "name": "Sanguis Heroum",
+   "percent": 12.45
+  },
+  {
+   "name": "Arakaali's Gift",
+   "percent": 12.113
+  },
+  {
+   "name": "Prism of Belief",
+   "percent": 11.629
+  },
+  {
+   "name": "Coward's Legacy",
+   "percent": 11.041
+  },
+  {
+   "name": "Lavianga's Spirits",
+   "percent": 9.972
+  },
+  {
+   "name": "Constricting Command",
+   "percent": 8.709
+  },
+  {
+   "name": "Blood Price",
+   "percent": 7.838
+  },
+  {
+   "name": "Chernobog's Pillar",
+   "percent": 7.292
+  },
+  {
+   "name": "For Utopia",
+   "percent": 6.876
+  },
+  {
+   "name": "Winter's Bite",
+   "percent": 6.817
+  },
+  {
+   "name": "Ryslatha's Coil",
+   "percent": 6.542
+  },
+  {
+   "name": "Cadiro's Gambit",
+   "percent": 6.424
+  },
+  {
+   "name": "Morior Invictus",
+   "percent": 6.028
+  },
+  {
+   "name": "Amor Mandragora",
+   "percent": 5.879
+  },
+  {
+   "name": "Ngamahu's Chosen",
+   "percent": 5.792
+  },
+  {
+   "name": "Yoke of Suffering",
+   "percent": 5.463
+  },
+  {
+   "name": "From Nothing",
+   "percent": 5.319
+  },
+  {
+   "name": "Pragmatism",
+   "percent": 4.505
+  },
+  {
+   "name": "Mageblood",
+   "percent": 4.392
+  },
+  {
+   "name": "Uhtred's Chalice",
+   "percent": 4.303
+  },
+  {
+   "name": "The Hammer of Faith",
+   "percent": 3.98
+  },
+  {
+   "name": "Headhunter",
+   "percent": 3.966
+  },
+  {
+   "name": "Birth of Fury",
+   "percent": 3.929
+  },
+  {
+   "name": "Defiance of Destiny",
+   "percent": 3.888
+  },
+  {
+   "name": "Svalinn",
+   "percent": 3.883
+  },
+  {
+   "name": "Forsaken Bangle",
+   "percent": 3.874
+  },
+  {
+   "name": "Oro's Sacrifice",
+   "percent": 3.855
+  },
+  {
+   "name": "Benevolence",
+   "percent": 3.729
+  },
+  {
+   "name": "Arvil's Wheel",
+   "percent": 3.697
+  },
+  {
+   "name": "Valako's Roar",
+   "percent": 3.538
+  },
+  {
+   "name": "Cradle of Blood",
+   "percent": 3.289
+  },
+  {
+   "name": "Treefingers",
+   "percent": 3.136
+  },
+  {
+   "name": "Rite of Passage",
+   "percent": 3.126
+  },
+  {
+   "name": "Blackflame",
+   "percent": 3.085
+  },
+  {
+   "name": "Kalandra's Touch",
+   "percent": 3.034
+  },
+  {
+   "name": "Molten Tenet",
+   "percent": 3.019
+  },
+  {
+   "name": "Bones of Ullr",
+   "percent": 2.872
+  },
+  {
+   "name": "Breath of the Mountains",
+   "percent": 2.726
+  },
+  {
+   "name": "Decree of Flight",
+   "percent": 2.689
+  },
+  {
+   "name": "Ingenuity",
+   "percent": 2.563
+  },
+  {
+   "name": "Redemption",
+   "percent": 2.484
+  },
+  {
+   "name": "Fireflower",
+   "percent": 2.467
+  },
+  {
+   "name": "Drillneck",
+   "percent": 2.462
+  },
+  {
+   "name": "The Fallen Formation",
+   "percent": 2.292
+  },
+  {
+   "name": "Blueflame Bracers",
+   "percent": 2.272
+  },
+  {
+   "name": "Against the Darkness",
+   "percent": 2.253
+  },
+  {
+   "name": "The Hallowed Monarch",
+   "percent": 2.136
+  },
+  {
+   "name": "Decree of Acuity",
+   "percent": 2.112
+  },
+  {
+   "name": "Darkness Enthroned",
+   "percent": 2.054
+  },
+  {
+   "name": "Redblade Banner",
+   "percent": 2.053
+  },
+  {
+   "name": "Windscream",
+   "percent": 2.024
+  },
+  {
+   "name": "Agnar",
+   "percent": 2.014
+  },
+  {
+   "name": "Alpha's Howl",
+   "percent": 2.011
+  },
+  {
+   "name": "Prism Guardian",
+   "percent": 1.973
+  },
+  {
+   "name": "Sunsplinter",
+   "percent": 1.912
+  },
+  {
+   "name": "Sable Edge",
+   "percent": 1.891
+  },
+  {
+   "name": "Astramentis",
+   "percent": 1.883
+  },
+  {
+   "name": "Ventor's Gamble",
+   "percent": 1.866
+  },
+  {
+   "name": "The Vertex",
+   "percent": 1.84
+  },
+  {
+   "name": "Grip of Kulemak",
+   "percent": 1.815
+  },
+  {
+   "name": "Sylvan's Effigy",
+   "percent": 1.753
+  },
+  {
+   "name": "Screamcatcher",
+   "percent": 1.706
+  },
+  {
+   "name": "Belly of the Beast",
+   "percent": 1.663
+  },
+  {
+   "name": "Original Sin",
+   "percent": 1.654
+  },
+  {
+   "name": "Eventide Petals",
+   "percent": 1.644
+  },
+  {
+   "name": "Forgotten Warden",
+   "percent": 1.613
+  },
+  {
+   "name": "Reverie",
+   "percent": 1.525
+  },
+  {
+   "name": "Xoph's Blood",
+   "percent": 1.524
+  },
+  {
+   "name": "Essentia Sanguis",
+   "percent": 1.501
+  },
+  {
+   "name": "Vestige of Darkness",
+   "percent": 1.501
+  },
+  {
+   "name": "Shavronne's Satchel",
+   "percent": 1.497
+  },
+  {
+   "name": "Leopold's Applause",
+   "percent": 1.469
+  },
+  {
+   "name": "Widowhail",
+   "percent": 1.468
+  },
+  {
+   "name": "Atziri's Step",
+   "percent": 1.369
+  },
+  {
+   "name": "Atziri's Disdain",
+   "percent": 1.339
+  },
+  {
+   "name": "Olrovasara",
+   "percent": 1.339
+  },
+  {
+   "name": "Doedre's Tenure",
+   "percent": 1.29
+  },
+  {
+   "name": "Solerai's Radiance",
+   "percent": 1.29
+  },
+  {
+   "name": "Bushwhack",
+   "percent": 1.215
+  },
+  {
+   "name": "Sacred Flame",
+   "percent": 1.167
+  },
+  {
+   "name": "Belmund's Bane",
+   "percent": 1.136
+  },
+  {
+   "name": "Sine Aequo",
+   "percent": 1.116
+  },
+  {
+   "name": "Duskblight",
+   "percent": 1.107
+  },
+  {
+   "name": "Undying Hate",
+   "percent": 1.101
+  },
+  {
+   "name": "Blood of the Warrior",
+   "percent": 1.098
+  },
+  {
+   "name": "Call of the Brotherhood",
+   "percent": 1.067
+  },
+  {
+   "name": "Asphyxia's Wrath",
+   "percent": 1.063
+  },
+  {
+   "name": "Meginord's Girdle",
+   "percent": 1.049
+  },
+  {
+   "name": "Voltaxic Rift",
+   "percent": 1.046
+  },
+  {
+   "name": "Deathrattle",
+   "percent": 1.035
+  },
+  {
+   "name": "Hyrri's Ire",
+   "percent": 1.025
+  },
+  {
+   "name": "Redbeak",
+   "percent": 1.004
+  },
+  {
+   "name": "The Black Cat",
+   "percent": 0.999
+  },
+  {
+   "name": "Andvarius",
+   "percent": 0.923
+  },
+  {
+   "name": "Atziri's Contempt",
+   "percent": 0.897
+  },
+  {
+   "name": "Geofri's Sanctuary",
+   "percent": 0.89
+  },
+  {
+   "name": "Megalomaniac",
+   "percent": 0.88
+  },
+  {
+   "name": "Dream Fragments",
+   "percent": 0.875
+  },
+  {
+   "name": "Plaguefinger",
+   "percent": 0.87
+  },
+  {
+   "name": "Hysseg's Claw",
+   "percent": 0.847
+  },
+  {
+   "name": "Opportunity",
+   "percent": 0.8
+  },
+  {
+   "name": "Aegis Aurora",
+   "percent": 0.794
+  },
+  {
+   "name": "Evergrasping Ring",
+   "percent": 0.792
+  },
+  {
+   "name": "Berek's Grip",
+   "percent": 0.765
+  },
+  {
+   "name": "Keelhaul",
+   "percent": 0.76
+  },
+  {
+   "name": "Hinekora's Sight",
+   "percent": 0.749
+  },
+  {
+   "name": "Painter's Servant",
+   "percent": 0.73
+  },
+  {
+   "name": "Radiant Grief",
+   "percent": 0.717
+  },
+  {
+   "name": "Doomfletch",
+   "percent": 0.712
+  },
+  {
+   "name": "Midnight Braid",
+   "percent": 0.711
+  },
+  {
+   "name": "Crown of Eyes",
+   "percent": 0.689
+  },
+  {
+   "name": "The Lethal Draw",
+   "percent": 0.679
+  },
+  {
+   "name": "Trenchtimbre",
+   "percent": 0.665
+  },
+  {
+   "name": "Cloak of Defiance",
+   "percent": 0.664
+  },
+  {
+   "name": "The Brass Dome",
+   "percent": 0.659
+  },
+  {
+   "name": "The Coming Calamity",
+   "percent": 0.658
+  },
+  {
+   "name": "Cursecarver",
+   "percent": 0.645
+  },
+  {
+   "name": "Marohi Erqi",
+   "percent": 0.64
+  },
+  {
+   "name": "The Honoured Dead",
+   "percent": 0.64
+  },
+  {
+   "name": "Runeseeker's Call",
+   "percent": 0.638
+  },
+  {
+   "name": "Kaom's Heart",
+   "percent": 0.627
+  },
+  {
+   "name": "Byrnabas",
+   "percent": 0.625
+  },
+  {
+   "name": "Atziri's Splendour",
+   "percent": 0.624
+  },
+  {
+   "name": "Flesh Crucible",
+   "percent": 0.622
+  },
+  {
+   "name": "Split Personality",
+   "percent": 0.618
+  },
+  {
+   "name": "Periphery",
+   "percent": 0.616
+  },
+  {
+   "name": "Heroic Tragedy",
+   "percent": 0.608
+  },
+  {
+   "name": "Nightscale",
+   "percent": 0.591
+  },
+  {
+   "name": "Grand Spectrum",
+   "percent": 0.566
+  },
+  {
+   "name": "The Taming",
+   "percent": 0.565
+  },
+  {
+   "name": "Cloak of Flame",
+   "percent": 0.558
+  },
+  {
+   "name": "Maligaro's Virtuosity",
+   "percent": 0.558
+  },
+  {
+   "name": "Tidebreaker",
+   "percent": 0.558
+  },
+  {
+   "name": "Corona of the Red Sun",
+   "percent": 0.555
+  },
+  {
+   "name": "Nightwalker",
+   "percent": 0.515
+  },
+  {
+   "name": "Horror's Flight",
+   "percent": 0.507
+  },
+  {
+   "name": "Elysium",
+   "percent": 0.506
+  },
+  {
+   "name": "Sadist's Mercy",
+   "percent": 0.504
+  },
+  {
+   "name": "Controlled Metamorphosis",
+   "percent": 0.491
+  },
+  {
+   "name": "Fury of the King",
+   "percent": 0.478
+  },
+  {
+   "name": "Spiteful Floret",
+   "percent": 0.449
+  },
+  {
+   "name": "Crest of Ardura",
+   "percent": 0.446
+  },
+  {
+   "name": "Cospri's Will",
+   "percent": 0.436
+  },
+  {
+   "name": "Seske's Spoon",
+   "percent": 0.419
+  },
+  {
+   "name": "Skysliver",
+   "percent": 0.409
+  },
+  {
+   "name": "Queen of the Forest",
+   "percent": 0.408
+  },
+  {
+   "name": "Dreadfist",
+   "percent": 0.406
+  },
+  {
+   "name": "Heatshiver",
+   "percent": 0.405
+  },
+  {
+   "name": "Waistgate",
+   "percent": 0.396
+  },
+  {
+   "name": "Scold's Bridle",
+   "percent": 0.393
+  },
+  {
+   "name": "Sire of Shards",
+   "percent": 0.392
+  },
+  {
+   "name": "Reins of the Lord",
+   "percent": 0.388
+  },
+  {
+   "name": "Bijouborne",
+   "percent": 0.376
+  },
+  {
+   "name": "Threaded Light",
+   "percent": 0.37
+  },
+  {
+   "name": "The Hollow Mask",
+   "percent": 0.366
+  },
+  {
+   "name": "Enfolding Dawn",
+   "percent": 0.346
+  },
+  {
+   "name": "Waveshaper",
+   "percent": 0.344
+  },
+  {
+   "name": "Jarngreipr",
+   "percent": 0.328
+  },
+  {
+   "name": "Rise of the Phoenix",
+   "percent": 0.328
+  },
+  {
+   "name": "Thrillsteel",
+   "percent": 0.324
+  },
+  {
+   "name": "Loreweave",
+   "percent": 0.306
+  },
+  {
+   "name": "Ming's Heart",
+   "percent": 0.303
+  },
+  {
+   "name": "Powertread",
+   "percent": 0.3
+  },
+  {
+   "name": "Sacrosanctum",
+   "percent": 0.293
+  },
+  {
+   "name": "Snakepit",
+   "percent": 0.29
+  },
+  {
+   "name": "Abyssus",
+   "percent": 0.288
+  },
+  {
+   "name": "Tyranny's Grip",
+   "percent": 0.283
+  },
+  {
+   "name": "Myris Uxor",
+   "percent": 0.281
+  },
+  {
+   "name": "Palm of the Dreamer",
+   "percent": 0.28
+  },
+  {
+   "name": "Fixation of Yix",
+   "percent": 0.277
+  },
+  {
+   "name": "Polcirkeln",
+   "percent": 0.275
+  },
+  {
+   "name": "Wondertrap",
+   "percent": 0.275
+  },
+  {
+   "name": "Brutus' Lead Sprinkler",
+   "percent": 0.274
+  },
+  {
+   "name": "Doryani's Prototype",
+   "percent": 0.269
+  },
+  {
+   "name": "Kaom's Roots",
+   "percent": 0.26
+  },
+  {
+   "name": "Lochtonial Caress",
+   "percent": 0.259
+  },
+  {
+   "name": "Atziri's Acuity",
+   "percent": 0.249
+  },
+  {
+   "name": "Mjölner",
+   "percent": 0.248
+  },
+  {
+   "name": "Chober Chaber",
+   "percent": 0.247
+  },
+  {
+   "name": "Snakebite",
+   "percent": 0.24
+  },
+  {
+   "name": "Daresso's Defiance",
+   "percent": 0.235
+  },
+  {
+   "name": "The Bringer of Rain",
+   "percent": 0.232
+  },
+  {
+   "name": "Bonemeld",
+   "percent": 0.231
+  },
+  {
+   "name": "The Whispering Ice",
+   "percent": 0.231
+  },
+  {
+   "name": "Adonia's Ego",
+   "percent": 0.23
+  },
+  {
+   "name": "Zerphi's Serape",
+   "percent": 0.223
+  },
+  {
+   "name": "Ashcaller",
+   "percent": 0.219
+  },
+  {
+   "name": "Guiding Palm of the Heart",
+   "percent": 0.219
+  },
+  {
+   "name": "Olroth's Resolve",
+   "percent": 0.216
+  },
+  {
+   "name": "Windripper",
+   "percent": 0.21
+  },
+  {
+   "name": "Aurseize",
+   "percent": 0.208
+  },
+  {
+   "name": "Lioneye's Glare",
+   "percent": 0.205
+  },
+  {
+   "name": "Hiltless",
+   "percent": 0.201
+  },
+  {
+   "name": "Silks of Veneration",
+   "percent": 0.2
+  },
+  {
+   "name": "Briarpatch",
+   "percent": 0.198
+  },
+  {
+   "name": "Surefooted Sigil",
+   "percent": 0.196
+  },
+  {
+   "name": "Prized Pain",
+   "percent": 0.193
+  },
+  {
+   "name": "Bluetongue",
+   "percent": 0.192
+  },
+  {
+   "name": "Guiding Palm of the Eye",
+   "percent": 0.189
+  },
+  {
+   "name": "The Pandemonius",
+   "percent": 0.189
+  },
+  {
+   "name": "Edyrn's Tusks",
+   "percent": 0.184
+  },
+  {
+   "name": "Cracklecreep",
+   "percent": 0.182
+  },
+  {
+   "name": "Death's Hand",
+   "percent": 0.182
+  },
+  {
+   "name": "Candlemaker",
+   "percent": 0.174
+  },
+  {
+   "name": "Hateforge",
+   "percent": 0.173
+  },
+  {
+   "name": "Atsak's Sight",
+   "percent": 0.171
+  },
+  {
+   "name": "Serle's Grit",
+   "percent": 0.168
+  },
+  {
+   "name": "Duality",
+   "percent": 0.166
+  },
+  {
+   "name": "The Surrender",
+   "percent": 0.165
+  },
+  {
+   "name": "Berek's Pass",
+   "percent": 0.156
+  },
+  {
+   "name": "Melting Maelstrom",
+   "percent": 0.151
+  },
+  {
+   "name": "Dunkelhalt",
+   "percent": 0.148
+  },
+  {
+   "name": "Riptide",
+   "percent": 0.146
+  },
+  {
+   "name": "The Burden of Shadows",
+   "percent": 0.144
+  },
+  {
+   "name": "Thunderstep",
+   "percent": 0.144
+  },
+  {
+   "name": "Black Sun Crest",
+   "percent": 0.142
+  },
+  {
+   "name": "Dreamer's Benediction",
+   "percent": 0.131
+  },
+  {
+   "name": "Serpent's Egg",
+   "percent": 0.13
+  },
+  {
+   "name": "Murkshaft",
+   "percent": 0.129
+  },
+  {
+   "name": "Gifts from Above",
+   "percent": 0.128
+  },
+  {
+   "name": "Crown of the Victor",
+   "percent": 0.125
+  },
+  {
+   "name": "Rathpith Globe",
+   "percent": 0.125
+  },
+  {
+   "name": "Silverthorne",
+   "percent": 0.122
+  },
+  {
+   "name": "Hand of Wisdom and Action",
+   "percent": 0.121
+  },
+  {
+   "name": "The Flesh Poppet",
+   "percent": 0.117
+  },
+  {
+   "name": "Siegebreaker",
+   "percent": 0.116
+  },
+  {
+   "name": "The Unborn Lich",
+   "percent": 0.116
+  },
+  {
+   "name": "Nightfall",
+   "percent": 0.111
+  },
+  {
+   "name": "The Thaumic Draw",
+   "percent": 0.111
+  },
+  {
+   "name": "Redflare Conduit",
+   "percent": 0.107
+  },
+  {
+   "name": "Carnage Heart",
+   "percent": 0.107
+  },
+  {
+   "name": "Sculpted Suffering",
+   "percent": 0.107
+  },
+  {
+   "name": "Wake of Destruction",
+   "percent": 0.107
+  },
+  {
+   "name": "Irongrasp",
+   "percent": 0.106
+  },
+  {
+   "name": "Starkonja's Head",
+   "percent": 0.105
+  },
+  {
+   "name": "The Leviathan",
+   "percent": 0.105
+  },
+  {
+   "name": "Nighthowl",
+   "percent": 0.104
+  }
+ ]
+}

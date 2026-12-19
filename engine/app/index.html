@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Лут-фильтр PoE2</title>
+<style>
+:root{--bg:#0f0d0b;--panel:#1a1713;--panel2:#231f1a;--line:#3a332a;--txt:#e9e0d2;--dim:#9c8f7c;--gold:#d8b36a;--ok:#6fd38a;--bad:#ff6b6b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:14px/1.4 "Segoe UI",system-ui,sans-serif}
+button,select,input{font:inherit;color:inherit}
+button{background:var(--panel2);border:1px solid var(--line);border-radius:6px;padding:6px 12px;cursor:pointer}
+button:hover{border-color:var(--gold)}
+button.primary{background:#7a1a2c;border-color:#b0103a;color:#fff;font-weight:600}
+button.primary:hover{background:#94203a}
+select,input[type=text],input[type=number]{background:#0c0b09;border:1px solid var(--line);border-radius:5px;padding:5px 8px}
+input[type=color]{width:42px;height:30px;border:1px solid var(--line);border-radius:5px;background:none;padding:1px;cursor:pointer}
+header{position:sticky;top:0;z-index:20;background:linear-gradient(#1d1915,#14110e);border-bottom:1px solid var(--line);padding:10px 18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header h1{margin:0;font-size:19px;color:var(--gold);letter-spacing:.5px;white-space:nowrap}
+header h1 small{color:var(--dim);font-weight:400;font-size:12px;margin-left:6px}
+nav{display:flex;gap:4px}
+nav button{background:none;border-color:transparent}
+nav button.on{background:var(--panel2);border-color:var(--gold);color:var(--gold)}
+.grow{flex:1}
+#status{color:var(--dim);font-size:13px;min-width:140px;text-align:right}
+#status.dirty{color:#ffb347}
+main{padding:16px 18px 60px}
+.pane{display:none}.pane.on{display:block}
+.toolbar{position:sticky;top:57px;z-index:10;background:var(--bg);padding:8px 0 10px;border-bottom:1px solid var(--line);margin-bottom:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.brush{display:flex;gap:6px}
+.brush button{min-width:62px;font-weight:700;position:relative}
+.brush button .n{font-weight:400;font-size:11px;opacity:.8;margin-left:4px}
+.brush button.on{outline:2px solid #fff;outline-offset:1px}
+.hint{color:var(--dim);font-size:12.5px}
+details.auto{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+details.auto summary{cursor:pointer;color:var(--gold)}
+details.auto .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:8px 0 4px}
+details.auto input{width:72px}
+section.cat{margin:0 0 22px}
+section.cat h2{font-size:15px;margin:0 0 2px;color:var(--gold)}
+section.cat h2 .c{color:var(--dim);font-weight:400;font-size:12px;margin-left:8px}
+section.cat .sub{color:var(--dim);font-size:12px;margin-bottom:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.it{position:relative;background:var(--panel);border:2px solid var(--line);border-radius:8px;padding:8px 4px 6px;text-align:center;cursor:pointer;user-select:none;transition:transform .06s}
+.it:hover{transform:translateY(-1px);border-color:#6b5d48}
+.it img{width:48px;height:48px;object-fit:contain;display:block;margin:0 auto 4px}
+.it .nm{font-size:11.5px;line-height:1.2;min-height:28px;word-break:break-word}
+.it .pr{font-size:11px;color:var(--dim);margin-top:2px}
+.it .tg{position:absolute;top:3px;left:4px;font-size:10.5px;font-weight:800;padding:0 5px;border-radius:4px}
+.it .tg.ns{background:#3a332a;color:#c9b99a;font-weight:600}
+.it .noimg{width:48px;height:48px;margin:6px auto 2px;border-radius:6px;background:#231f1a;display:flex;align-items:center;justify-content:center;color:#6b604f;font-size:22px}
+.it .snd{position:absolute;top:2px;right:3px;font-size:13px;opacity:0;padding:0 4px;border-radius:4px;background:#000a}
+.it:hover .snd{opacity:.75}.it .snd.has{opacity:1;color:#7fffb0}
+.it.dim{opacity:.35}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin-bottom:14px}
+.card h3{margin:0 0 10px;font-size:16px}
+.styles{display:grid;grid-template-columns:repeat(auto-fill,minmax(440px,1fr));gap:14px}
+.f{display:flex;align-items:center;gap:8px;margin:6px 0;flex-wrap:wrap}
+.f>label:first-child{width:120px;color:var(--dim)}
+.ground{height:118px;border-radius:8px;background:radial-gradient(ellipse at 50% 85%,#3b3329 0,#1b1712 60%,#0d0b09 100%);position:relative;overflow:hidden;margin-bottom:10px;display:flex;align-items:flex-start;justify-content:center;padding-top:26px}
+.beam{position:absolute;bottom:0;left:50%;width:10px;height:100%;transform:translateX(-50%);filter:blur(3px);opacity:.85}
+.lbl{position:relative;z-index:2;border:2px solid;padding:1px 8px;white-space:nowrap;font-family:"Fontin SmallCaps",Georgia,serif}
+.mm{position:absolute;right:10px;top:8px;font-size:22px;z-index:3;text-shadow:0 0 3px #000}
+.sndrow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.sndname{color:var(--ok)}.sndname.none{color:var(--dim)}
+pre#log{background:#090807;border:1px solid var(--line);border-radius:8px;padding:12px;white-space:pre-wrap;min-height:200px;max-height:65vh;overflow:auto;font:12.5px/1.45 Consolas,monospace}
+.checks label{display:block;margin:4px 0}
+.muted{color:var(--dim)}
+#pop{position:fixed;z-index:50;background:var(--panel2);border:1px solid var(--gold);border-radius:8px;padding:8px;display:none;flex-direction:column;gap:6px;min-width:190px;box-shadow:0 6px 24px #000c}
+#pop b{font-size:12px;color:var(--gold)}
+#busy{position:fixed;inset:0;background:#000a;z-index:100;display:none;align-items:center;justify-content:center;font-size:18px;color:var(--gold)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:1000px){.two{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title">Лут-фильтр PoE2<small>загрузка…</small></h1>
+  <nav>
+    <button data-tab="items" class="on">Предметы</button>
+    <button data-tab="looks">Оформление и звуки</button>
+    <button data-tab="rules">Правила</button>
+    <button data-tab="build">Сборка</button>
+  </nav>
+  <div class="grow"></div>
+  <span id="status">—</span>
+  <button id="saveBtn">Сохранить</button>
+  <button id="buildBtn" class="primary">Собрать фильтр ▶</button>
+</header>
+
+<main>
+<!-- ================= ПРЕДМЕТЫ ================= -->
+<div class="pane on" id="pane-items">
+  <div class="toolbar">
+    <div class="brush" id="brush"></div>
+    <input type="text" id="search" placeholder="Поиск по названию…" style="width:220px">
+    <select id="show">
+      <option value="all">Показывать все</option>
+      <option value="tiered">Только с тиром</option>
+      <option value="none">Только без тира</option>
+    </select>
+    <span class="hint">Выбери тир-кисть и кликай по предметам. Клик тем же тиром — снять. ♪ — свой звук на предмет.</span>
+  </div>
+  <details class="auto">
+    <summary>Разметить автоматически по ценам poe.ninja</summary>
+    <div class="row">
+      SSS от <input type="number" id="aSSS" value="100" step="any"> div,
+      S от <input type="number" id="aS" value="1" step="any"> div,
+      A от <input type="number" id="aA" value="0.1" step="any"> div,
+      B от <input type="number" id="aB" value="" step="any" placeholder="—"> div
+      <button id="autoBtn">Разметить</button>
+    </div>
+    <div class="hint">Пустое поле — тир не ставится. Перезапишет тиры у всех предметов, у которых есть цена; предметы без цены не тронет. <span id="priceInfo"></span></div>
+  </details>
+  <div id="cats" style="margin-top:14px"></div>
+</div>
+
+<!-- ================= ОФОРМЛЕНИЕ ================= -->
+<div class="pane" id="pane-looks">
+  <p class="hint">Так предмет будет выглядеть на земле. Свой звук (файл) важнее встроенного звука игры. Подходят mp3, wav, ogg, m4a, flac (не mp3/wav — нужен ffmpeg).</p>
+  <div class="styles" id="styles"></div>
+</div>
+
+<!-- ================= ПРАВИЛА ================= -->
+<div class="pane" id="pane-rules">
+  <div class="two">
+    <div>
+      <div class="card">
+        <h3>Фильтр</h3>
+        <div class="f"><label>Название в игре</label><input type="text" id="sFilterName" style="width:260px"></div>
+        <div class="f"><label>Папка звуков</label><input type="text" id="sSoundFolder" style="width:260px"><span class="hint">латиницей</span></div>
+        <div class="f"><label>Фильтр-основа</label><select id="sBaseFilter" style="max-width:320px"></select></div>
+        <div class="f"><label>Лига</label><input type="text" id="sLeague" style="width:260px"></div>
+      </div>
+      <div class="card">
+        <h3>Что прятать</h3>
+        <div class="f"><label><input type="checkbox" id="sStrict"> Строгий режим</label></div>
+        <div class="hint">Включён — видно только то, что выбрано здесь: валюта с тирами, дорогие уники и базы для крафта. Всё остальное спрятано. Выключен — невыбранное показывает основа (NeverSink).</div>
+        <div class="checks" style="margin:10px 0 6px">
+          <div class="muted">В строгом режиме всё равно показывать (как в основе):</div>
+          <label><input type="checkbox" class="keep" value="gold/*"> Золото</label>
+          <label><input type="checkbox" class="keep" value="waystones/*"> Вейстоуны (карты)</label>
+          <label><input type="checkbox" class="keep" value="questlikeexception/*"> Квестовые предметы</label>
+          <label><input type="checkbox" class="keep" value="fragments->generic/*"> Таблички и фрагменты (Delirium / Breach / Ritual … Tablet, Triskelion)</label>
+          <label><input type="checkbox" class="keep" value="miscmapitemsextra/*"> Ключи испытаний (Djinn Barya, Inscribed Ultimatum …)</label>
+          <label><input type="checkbox" class="keep" value="maplike->special/*"> Ключи хранилищ, ключи пиннаклов, логбуки</label>
+          <label><input type="checkbox" class="keep" value="currency->omen/*"> Омены</label>
+          <label><input type="checkbox" class="keep" value="currency->splinter/*"> Сплинтеры Breach / Simulacrum (стаки)</label>
+          <label><input type="checkbox" class="keep" value="currency/*|currency->catalysts/*|currency->emotions/*|currency->essence/*"> Валюта, катализаторы, ликвиды и эссенции, которых нет в каталоге (по тирам NeverSink)</label>
+          <label><input type="checkbox" class="keep" value="sockets->general/*"> Руны, ядра душ, идолы</label>
+          <label><input type="checkbox" class="keep" value="specialcurrency->wombgifts/*"> Wombgifts</label>
+          <label><input type="checkbox" class="keep" value="xenotiering/*|legacytemp/*|verisium/*"> Материалы лиги (Gold / Iron / Hide / Bloodvial…), Legacy, стаки Verisium</label>
+          <label><input type="checkbox" class="keep" value="gems/*|gems->*"> Камни: родословные (Lineage), особые, неогранённые, дважды осквернённые</label>
+          <label><input type="checkbox" class="keep" value="jewels->generic/*"> Самоцветы (редкие, Time-Lost, осквернённые)</label>
+          <label><input type="checkbox" class="keep" value="relics->generic/*"> Реликвии Санктума</label>
+          <label><input type="checkbox" class="keep" value="endgame->flasks/*|endgame->charms/*"> Топовые фласки и чармы</label>
+          <label><input type="checkbox" class="keep" value="exotic->exceptional/*|exotic->state/*|exoticmods/*|exoticbases/assassincoins|artifact/*|special->alwaysshow/*"> Особые вещи: лишнее качество и гнёзда, дважды осквернённые, редкие моды, монеты, удочка</label>
+          <label><input type="checkbox" class="keep" value="uniques/sekhemaring|uniques/twicecorrupteduniques|uniques/vaalmodunique|uniques/multispecial*|uniques/overqualityuniques|uniques/oversocketuniques*|uniques/loreweaverecipe|uniques/corrupteduniques|uniques/vaaltypeuniques"> Особые уники (дважды осквернённые, vaal, качество и гнёзда, Sekhema, кольца для Loreweave) — даже на дешёвых базах</label>
+          <label><input type="checkbox" class="keep" value="ut->rare/*|ut->magic/*"> Редкие и синие вещи — только с высоким тиром модов (обычные прячутся)</label>
+          <label><input type="checkbox" class="keep" value="leveling*|currency->leveling/*"> Прокачка в кампании (до 65 уровня зоны): фласки, вещи, валюта</label>
+        </div>
+        <div class="f"><label>Золото</label>показывать кучки от <input type="number" id="sGold" step="100" min="0" style="width:80px"> монет (0 — все)</div>
+        <div class="f"><label>Валюта без тира</label>
+          <select id="sUntiered"><option value="hide">прятать</option><option value="plain">мелким текстом без звука</option><option value="base">как в основе</option></select></div>
+      </div>
+    </div>
+    <div>
+      <div class="card">
+        <h3>Уникальные предметы</h3>
+        <div class="f"><label>Порог</label><input type="number" id="uMinPrice" step="any" style="width:90px"> div — уники дороже показываются со звуком «UNIQUE»</div>
+        <div class="f"><label>SSS-уники</label>от <input type="number" id="uSSS" step="any" style="width:90px"> div — база с таким уником получает оформление и звук SSS (Headhunter, Mageblood…)</div>
+        <div class="f"><label>Дешёвые</label>от <input type="number" id="uShowChaos" step="any" style="width:70px"> chaos — показывать тихо, без звука; дешевле — прятать (0 — выкл)</div>
+        <div class="f"><label>Популярные</label>от <input type="number" id="uPopular" step="any" style="width:70px"> % игроков в билдах — тоже со звуком (0 — выкл)</div>
+        <div class="f"><label><input type="checkbox" id="uHideCheaper"> Прятать дешёвые</label></div>
+        <div class="f"><label>Рунные версии</label>
+          <select id="uRune"><option value="show">показывать тихо, без звука</option><option value="sound">со звуком, как дорогие</option><option value="ignore">считать по обычным (можно потерять дорогое)</option></select></div>
+        <div class="hint">Фильтр видит только базу уника, не его название. Если на базе бывает дорогой уник — со звуком будут все уники этой базы.</div>
+        <div class="f" style="margin-top:10px"><span id="uInfo" class="muted"></span><button id="pricesBtn">Обновить все цены (poe.ninja)</button></div>
+      </div>
+      <div class="card">
+        <h3>Базы для крафта</h3>
+        <div class="f"><label>Белые под шанс</label><input type="text" id="sChance" style="width:260px"> <span class="hint">через запятую, любого уровня, зелёным (Heavy Belt → Headhunter)</span></div>
+        <div class="f"><label>Уровень баз</label>белые от <input type="number" id="sCraftN" style="width:60px">, синие от <input type="number" id="sCraftM" style="width:60px">, ярко-зелёные от <input type="number" id="sCraftB" style="width:60px"> (ниже яркого — тёмно-зелёные, ещё ниже — спрятаны; 0 — как в основе)</div>
+        <div class="checks">
+          <label><input type="checkbox" class="craft" value="endgame->jewellery/*"> Лучшие кольца и амулеты (Amethyst / Breach / Prismatic Ring, Solar Amulet и др.)</label>
+          <label><input type="checkbox" class="craft" value="endgame->normalcraft->economy/*"> Дорогие белые базы под крафт (нужный уровень предмета)</label>
+          <label><input type="checkbox" class="craft" value="exoticbases/superexoticbases"> Редкие базы, которые почти не падают</label>
+          <label><input type="checkbox" class="craft" value="exoticbases/kalandrabases"> Базы Калландры (Dusk / Gloam / Penumbra / Tenebrous)</label>
+          <label><input type="checkbox" class="craft" value="exoticbases/pseudocrafts*"> Особые кольца, амулеты и пояса</label>
+          <label><input type="checkbox" class="craft" value="exoticbases/commonexoticbaseshigh"> Breach Ring 82+</label>
+          <label><input type="checkbox" class="craft" value="endgame->normalcraft->any/t1ideallevel"> Топовые базы 82+ (лучшие базы каждого слота, белые и синие)</label>
+          <label><input type="checkbox" class="craft" value="endgame->normalcraft->any/t2ideallevel"> Хорошие базы 82+ (второй эшелон — их много)</label>
+          <label><input type="checkbox" class="craft" value="endgame->normalcraft->extra/*"> Топовые жезлы 81+ (Dueling / Galvanic / Withered Wand)</label>
+        </div>
+        <div class="hint">Списки баз берутся из фильтра-основы — FilterBlade считает их по ценам трейда. Скачал свежий NeverSink — базы обновятся сами.</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ================= СБОРКА ================= -->
+<div class="pane" id="pane-build">
+  <div class="card">
+    <h3>Собрать фильтр</h3>
+    <div class="f"><button class="primary" id="buildBtn2">Собрать фильтр ▶</button>
+      <button data-open="game">Открыть папку игры</button>
+      <button data-open="root">Открыть папку программы</button>
+      <button data-open="sounds">Открыть папку звуков</button></div>
+    <div class="hint">После сборки в игре: Esc → Options → UI → Item Filter → <b id="fnHint"></b> → кнопка перезагрузки рядом. Готовый фильтр со звуками также лежит в папке программы, в «READY FILTER» — его можно просто отдать другу.</div>
+  </div>
+  <pre id="log">Здесь будет отчёт о сборке.</pre>
+</div>
+</main>
+
+<div id="pop"></div>
+<div id="busy">Работаю…</div>
+<input type="file" id="filePick" accept="audio/*,.mp3,.wav,.ogg,.m4a,.flac,.aac,.wma,.opus" style="display:none">
+
+<script>
+const TIERS = ['SSS','S','A','B'];
+const COLORS = ['Red','Orange','Yellow','Green','Cyan','Blue','Purple','Pink','Brown','White','Grey'];
+const CSSCOL = {Red:'#ff3030',Orange:'#ff9a1f',Yellow:'#ffe04a',Green:'#4be36a',Cyan:'#3ff0f0',Blue:'#3f7cff',Purple:'#b04bff',Pink:'#ff6ec7',Brown:'#a8693a',White:'#ffffff',Grey:'#9a9a9a'};
+const SHAPES = {Circle:'●',Diamond:'◆',Hexagon:'⬢',Square:'■',Star:'★',Triangle:'▲',Cross:'✚',Moon:'☾',Raindrop:'⬮',Kite:'⬥',Pentagon:'⬟',UpsideDownHouse:'⯆'};
+const SLOT_NAMES = {SSS:'SSS — ультра',S:'S — топ',A:'A — средний',B:'B — мелкий',UNIQUE:'Уники (дороже порога)',BASE:'Базы для крафта — ярко (82+)',BASE81:'Базы для крафта — тёмно (81)'};
+
+let ITEMS=null, S=null, TF=null, TIER={}, SLOT={}, ITEMSND=[], STATE=null, brush='S', dirty=false;
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const arr = v => v==null ? [] : Array.isArray(v) ? v : [v];
+const rgb2hex = s => '#'+String(s||'0 0 0').trim().split(/\s+/).slice(0,3).map(n=>Math.max(0,Math.min(255,+n||0)).toString(16).padStart(2,'0')).join('');
+const hex2rgb = h => [1,3,5].map(i=>parseInt(h.substr(i,2),16)).join(' ');
+const css = s => 'rgb('+String(s||'0 0 0').trim().split(/\s+/).slice(0,3).join(',')+')';
+function clean(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');}
+function styleOf(slot){return slot==='UNIQUE'?S.Uniques:slot==='BASE'?S.Craft:slot==='BASE81'?S.CraftDark:S.Tiers[slot];}
+
+function setDirty(v=true){dirty=v;const st=$('#status');st.textContent=v?'● есть несохранённые изменения':'всё сохранено';st.className=v?'dirty':'';}
+function busy(on,txt){$('#busy').style.display=on?'flex':'none';if(txt)$('#busy').textContent=txt;}
+async function api(path,opt={}){const r=await fetch(path,opt);const t=await r.text();if(!r.ok)throw new Error(t||r.status);try{return JSON.parse(t)}catch{return t}}
+
+// ---------- загрузка ----------
+async function load(){
+  const [items,st]=await Promise.all([api('/data/items.json'),api('/api/state')]);
+  ITEMS=items; STATE=st; S=st.settings; TF=JSON.parse(st.tiersFile);
+  TIER=Object.assign({},TF.tiers||{}); SLOT=st.slotSounds||{}; ITEMSND=arr(st.itemSounds);
+  S.KeepFromBase=arr(S.KeepFromBase); S.CraftBases=arr(S.CraftBases);
+  $('#priceInfo').textContent=`Цены валюты: ${items.league}, ${items.date}.`;
+  renderAll(); setDirty(false);
+}
+function renderAll(){renderHeader();renderBrush();renderItems();renderStyles();renderRules();}
+function renderHeader(){$('#title').innerHTML=esc(S.FilterName||'Лут-фильтр')+'<small>лут-фильтр PoE2</small>';$('#fnHint').textContent=S.FilterName;document.title=S.FilterName+' — лут-фильтр PoE2';}
+
+// ---------- кисть ----------
+function counts(){const c={SSS:0,S:0,A:0,B:0};for(const t of Object.values(TIER))if(c[t]!=null)c[t]++;return c;}
+function renderBrush(){
+  const c=counts();
+  $('#brush').innerHTML=TIERS.map(t=>{const s=S.Tiers[t];return `<button data-b="${t}" class="${brush===t?'on':''}" style="background:${css(s.Background)};color:${css(s.Text)};border-color:${css(s.Border)}">${t}<span class="n">${c[t]}</span></button>`}).join('')
+   +`<button data-b="" class="${brush===''?'on':''}">✕ Снять</button>`;
+}
+$('#brush').onclick=e=>{const b=e.target.closest('button');if(!b)return;brush=b.dataset.b;renderBrush();};
+
+// ---------- предметы ----------
+function priceLabel(p){if(p==null)return 'нет цены';if(p>=1)return (p>=100?Math.round(p):+p.toFixed(p>=10?1:2))+' div';const ex=p*(ITEMS.exPerDiv||280);return '≈'+(ex>=10?Math.round(ex):+ex.toFixed(ex>=1?1:2))+' ex';}
+function itemSoundFile(name){const k=clean(name);return ITEMSND.find(f=>clean(f.replace(/\.[^.]+$/,''))===k);}
+function tileHtml(it){
+  const t=TIER[it.name]; const s=t?S.Tiers[t]:null; const snd=itemSoundFile(it.name);
+  const st=s?`border-color:${css(s.Background)};box-shadow:0 0 0 1px ${css(s.Border)} inset`:'';
+  return `<div class="it" data-n="${esc(it.name)}" style="${st}">
+    ${t?`<span class="tg" style="background:${css(s.Background)};color:${css(s.Text)}">${t}</span>`:''}${!t&&it.neversink?`<span class="tg ns" title="Без тира — показывается как в NeverSink (Uber-strict, тир ${it.neversink})">NS</span>`:''}
+    <span class="snd ${snd?'has':''}" data-snd="1" title="${snd?'Свой звук: '+esc(snd):'Поставить свой звук на этот предмет'}">♪</span>
+    ${it.icon?`<img loading="lazy" src="/icons/${encodeURIComponent(it.icon)}" alt="">`:'<div class="noimg">?</div>'}
+    <div class="nm">${esc(it.name)}</div><div class="pr">${priceLabel(it.price)}</div></div>`;
+}
+function renderItems(){
+  const q=$('#search').value.trim().toLowerCase(), show=$('#show').value;
+  $('#cats').innerHTML=ITEMS.categories.map(c=>{
+    const list=c.items.filter(it=>(!q||it.name.toLowerCase().includes(q))&&(show==='all'||(show==='tiered')===!!TIER[it.name]));
+    if(!list.length)return '';
+    const n=c.items.filter(it=>TIER[it.name]).length;
+    return `<section class="cat"><h2>${esc(c.title)}<span class="c">${n} из ${c.items.length} с тиром</span></h2><div class="sub">${esc(c.sub||'')}</div><div class="grid">${list.map(tileHtml).join('')}</div></section>`;
+  }).join('')||'<p class="muted">Ничего не нашлось.</p>';
+}
+$('#search').oninput=renderItems; $('#show').onchange=renderItems;
+$('#cats').onclick=e=>{
+  const tile=e.target.closest('.it'); if(!tile)return;
+  const name=tile.dataset.n;
+  if(e.target.dataset.snd){openItemSound(name,e.target);return;}
+  if(brush===''||TIER[name]===brush)delete TIER[name]; else TIER[name]=brush;
+  const it=ITEMS.categories.flatMap(c=>c.items).find(x=>x.name===name);
+  tile.outerHTML=tileHtml(it); renderBrush(); setDirty();
+  // обновить счётчик категории
+  const sec=[...$$('section.cat')].find(s=>s.contains(document.querySelector(`.it[data-n="${CSS.escape(name)}"]`)));
+  if(sec){const cat=ITEMS.categories.find(c=>c.title===sec.querySelector('h2').firstChild.textContent);if(cat)sec.querySelector('.c').textContent=`${cat.items.filter(i=>TIER[i.name]).length} из ${cat.items.length} с тиром`;}
+};
+$('#autoBtn').onclick=()=>{
+  const th=TIERS.map(t=>[t,parseFloat($('#a'+t).value)]).filter(x=>!isNaN(x[1])).sort((a,b)=>b[1]-a[1]);
+  if(!th.length)return;
+  if(!confirm('Перезаписать тиры у всех предметов с ценой?'))return;
+  for(const it of ITEMS.categories.flatMap(c=>c.items)){if(it.price==null)continue;const hit=th.find(x=>it.price>=x[1]);if(hit)TIER[it.name]=hit[0];else delete TIER[it.name];}
+  renderBrush();renderItems();setDirty();
+};
+
+// ---------- свой звук на предмет ----------
+let pick=null;
+$('#filePick').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(f&&pick)await pick(f);};
+function pickFile(cb){pick=cb;$('#filePick').click();}
+const extOf=f=>(f.name.match(/\.[^.]+$/)||[''])[0].toLowerCase();
+function openItemSound(name,el){
+  const pop=$('#pop'), snd=itemSoundFile(name), r=el.getBoundingClientRect();
+  pop.innerHTML=`<b>${esc(name)}</b>`+(TIER[name]?'':'<span class="hint">Сначала дай предмету тир — звук работает только у предметов с тиром.</span>')
+   +(snd?`<span class="sndname">♪ ${esc(snd)}</span><button data-a="play">▶ Послушать</button>`:'<span class="sndname none">звука нет — играет звук тира</span>')
+   +`<button data-a="up">${snd?'Заменить звук…':'Выбрать звук…'}</button>`+(snd?'<button data-a="del">Убрать звук</button>':'')+'<button data-a="x">Закрыть</button>';
+  pop.style.display='flex'; pop.style.left=Math.min(r.left,innerWidth-220)+'px'; pop.style.top=Math.min(r.bottom+4,innerHeight-220)+'px';
+  pop.onclick=async e=>{const a=e.target.dataset.a;if(!a)return;
+    if(a==='play')play('/sound/items/'+encodeURIComponent(snd));
+    if(a==='x')pop.style.display='none';
+    if(a==='del'){await api('/api/itemsound/'+encodeURIComponent(snd),{method:'DELETE'});ITEMSND=ITEMSND.filter(f=>f!==snd);pop.style.display='none';renderItems();}
+    if(a==='up')pickFile(async f=>{const res=await api('/api/itemsound',{method:'POST',headers:{'X-Name':encodeURIComponent(name),'X-Ext':extOf(f),'X-Old':snd?encodeURIComponent(snd):''},body:f});ITEMSND=ITEMSND.filter(x=>x!==snd);ITEMSND.push(res.file);pop.style.display='none';renderItems();});
+  };
+}
+document.addEventListener('mousedown',e=>{if(!e.target.closest('#pop')&&!e.target.dataset.snd)$('#pop').style.display='none';});
+let audio=null; function play(src){if(audio)audio.pause();audio=new Audio(src+'?t='+Date.now());audio.play().catch(err=>alert('Не получилось проиграть: '+err.message));}
+
+// ---------- оформление ----------
+function parseBeam(b){b=String(b||'').trim();if(!b)return{c:'',temp:false};const p=b.split(/\s+/);return{c:p[0],temp:p[1]==='Temp'};}
+function parseIcon(i){i=String(i||'').trim();if(!i)return null;const p=i.split(/\s+/);return{size:p[0],c:p[1],shape:p[2]};}
+function preview(slot){
+  const s=styleOf(slot),b=parseBeam(s.Beam),ic=parseIcon(s.Icon),fs=Math.round((+s.FontSize||32)*0.5+5);
+  return `${b.c?`<div class="beam" style="background:linear-gradient(to top,${CSSCOL[b.c]},transparent)"></div>`:''}
+   ${ic?`<span class="mm" style="color:${CSSCOL[ic.c]||'#fff'};font-size:${[26,20,15][+ic.size]||20}px">${SHAPES[ic.shape]||'●'}</span>`:''}
+   <span class="lbl" style="color:${css(s.Text)};border-color:${css(s.Border)};background:${css(s.Background)};font-size:${fs}px">${slot==='BASE81'?'Vaal Mitts':slot==='BASE'?'Heavy Belt':slot==='UNIQUE'?'Mageblood':slot==='SSS'?'Mirror of Kalandra':slot==='S'?'Divine Orb':slot==='A'?'Chaos Orb':'Exalted Orb'}</span>`;
+}
+const opts=(list,cur,blank)=>(blank!=null?`<option value="">${blank}</option>`:'')+list.map(v=>`<option ${v===cur?'selected':''}>${v}</option>`).join('');
+function styleCard(slot){
+  const s=styleOf(slot),b=parseBeam(s.Beam),ic=parseIcon(s.Icon)||{size:'1',c:'',shape:'Circle'},snd=SLOT[slot];
+  return `<div class="card" data-slot="${slot}"><h3>${SLOT_NAMES[slot]}</h3>
+   <div class="ground">${preview(slot)}</div>
+   <div class="f"><label>Цвета</label>текст <input type="color" data-k="Text" value="${rgb2hex(s.Text)}"> рамка <input type="color" data-k="Border" value="${rgb2hex(s.Border)}"> фон <input type="color" data-k="Background" value="${rgb2hex(s.Background)}"></div>
+   <div class="f"><label>Размер текста</label><input type="range" min="18" max="45" data-k="FontSize" value="${s.FontSize}"><span>${s.FontSize}</span></div>
+   <div class="f"><label>Луч</label><select data-k="beamC">${opts(COLORS,b.c,'без луча')}</select><label><input type="checkbox" data-k="beamT" ${b.temp?'checked':''}> гаснет после подбора</label></div>
+   <div class="f"><label>Значок на карте</label><select data-k="icC">${opts(COLORS,ic.c,'без значка')}</select><select data-k="icShape">${opts(Object.keys(SHAPES),ic.shape)}</select><select data-k="icSize">${['0','1','2'].map(v=>`<option value="${v}" ${v==ic.size?'selected':''}>${['большой','средний','маленький'][v]}</option>`).join('')}</select></div>
+   <div class="f"><label>Звук</label><div class="sndrow">
+     <span class="sndname ${snd?'':'none'}">${snd?'♪ '+esc(snd):'свой звук не выбран'}</span>
+     ${snd?'<button data-act="play">▶</button>':''}<button data-act="up">${snd?'Заменить…':'Выбрать файл…'}</button>${snd?'<button data-act="del">Убрать</button>':''}</div></div>
+   <div class="f"><label>Громкость</label><input type="range" min="0" max="300" data-k="Volume" value="${s.Volume}"><span>${s.Volume}</span></div>
+   <div class="f"><label>Встроенный звук</label><select data-k="FallbackSound">${Array.from({length:16},(_,i)=>`<option ${i+1==s.FallbackSound?'selected':''}>${i+1}</option>`).join('')}</select><span class="hint">играет, если своего файла нет</span></div>
+  </div>`;
+}
+function renderStyles(){$('#styles').innerHTML=[...TIERS,'UNIQUE','BASE','BASE81'].map(styleCard).join('');}
+$('#styles').addEventListener('input',e=>{
+  const card=e.target.closest('.card'),slot=card.dataset.slot,s=styleOf(slot),k=e.target.dataset.k;if(!k)return;
+  if(['Text','Border','Background'].includes(k))s[k]=hex2rgb(e.target.value);
+  else if(k==='FontSize'||k==='Volume'||k==='FallbackSound'){s[k]=+e.target.value;if(e.target.nextElementSibling&&e.target.type==='range')e.target.nextElementSibling.textContent=e.target.value;}
+  else if(k==='beamC'||k==='beamT'){const c=card.querySelector('[data-k=beamC]').value;s.Beam=c?c+(card.querySelector('[data-k=beamT]').checked?' Temp':''):'';}
+  else if(k.startsWith('ic')){const c=card.querySelector('[data-k=icC]').value;s.Icon=c?`${card.querySelector('[data-k=icSize]').value} ${c} ${card.querySelector('[data-k=icShape]').value}`:'';}
+  card.querySelector('.ground').innerHTML=preview(slot);
+  if(slot!=='UNIQUE'){renderBrush();}
+  setDirty();
+});
+$('#styles').addEventListener('click',async e=>{
+  const a=e.target.dataset.act;if(!a)return;const slot=e.target.closest('.card').dataset.slot;
+  if(a==='play')play('/sound/'+encodeURIComponent(SLOT[slot]));
+  if(a==='del'){if(!confirm('Убрать свой звук «'+slot+'»? Будет играть встроенный звук игры.'))return;await api('/api/sound/'+slot,{method:'DELETE'});delete SLOT[slot];renderStyles();}
+  if(a==='up')pickFile(async f=>{try{const r=await api('/api/sound/'+slot,{method:'POST',headers:{'X-Ext':extOf(f)},body:f});SLOT[slot]=r.file;renderStyles();}catch(err){alert(err.message);}});
+});
+
+// ---------- правила ----------
+function renderRules(){
+  $('#sFilterName').value=S.FilterName||'';$('#sSoundFolder').value=S.SoundFolder||'';$('#sLeague').value=S.League||'';
+  const bases=[...new Set([...arr(STATE.baseFilters),S.BaseFilter].filter(Boolean))];
+  $('#sBaseFilter').innerHTML=bases.map(b=>`<option ${b===S.BaseFilter?'selected':''}>${esc(b)}</option>`).join('');
+  $('#sStrict').checked=!!S.Strict;$('#sUntiered').value=S.Untiered||'hide';$('#sGold').value=S.GoldMinStack??0;
+  $$('.keep').forEach(c=>c.checked=c.value.split('|').every(v=>arr(S.KeepFromBase).includes(v)));
+  $$('.craft').forEach(c=>c.checked=S.CraftBases.includes(c.value));
+  $('#sChance').value=arr(S.ChanceBases).join(', ');
+  $('#uMinPrice').value=S.Uniques.MinPrice;$('#uSSS').value=S.Uniques.SSSMinPrice??0;$('#uPopular').value=S.Uniques.PopularMinPercent??0;$('#uShowChaos').value=S.Uniques.ShowMinChaos??0;$('#sCraftN').value=S.CraftNormalLevel??0;$('#sCraftM').value=S.CraftMagicLevel??0;$('#sCraftB').value=S.CraftBrightLevel??0;$('#uHideCheaper').checked=!!S.Uniques.HideCheaper;$('#uRune').value=S.Uniques.RuneVersions||'show';
+  const u=STATE.uniques;$('#uInfo').textContent=u?`Цены уников: ${u.count} шт., ${u.date}, ${u.league}.`:'Цен уников ещё нет.';
+}
+$('#pane-rules').addEventListener('input',()=>{
+  S.FilterName=$('#sFilterName').value.trim()||'Мой фильтр';S.SoundFolder=($('#sSoundFolder').value.trim().replace(/[^A-Za-z0-9_ -]/g,''))||'FilterSounds';
+  S.League=$('#sLeague').value.trim();S.BaseFilter=$('#sBaseFilter').value;S.Strict=$('#sStrict').checked;S.Untiered=$('#sUntiered').value;S.GoldMinStack=parseInt($('#sGold').value)||0;
+  S.KeepFromBase=$$('.keep').filter(c=>c.checked).flatMap(c=>c.value.split('|'));S.CraftBases=$$('.craft').filter(c=>c.checked).map(c=>c.value);S.ChanceBases=$('#sChance').value.split(',').map(x=>x.trim()).filter(Boolean);
+  S.Uniques.MinPrice=parseFloat($('#uMinPrice').value)||0;S.Uniques.SSSMinPrice=parseFloat($('#uSSS').value)||0;S.Uniques.PopularMinPercent=parseFloat($('#uPopular').value)||0;S.Uniques.ShowMinChaos=parseFloat($('#uShowChaos').value)||0;S.CraftNormalLevel=parseInt($('#sCraftN').value)||0;S.CraftMagicLevel=parseInt($('#sCraftM').value)||0;S.CraftBrightLevel=parseInt($('#sCraftB').value)||0;S.Uniques.HideCheaper=$('#uHideCheaper').checked;S.Uniques.RuneVersions=$('#uRune').value;
+  renderHeader();setDirty();
+});
+
+// ---------- сохранение и сборка ----------
+async function save(){
+  TF.tiers=TIER; TF.source='app';
+  await api('/api/save',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({tiersFile:JSON.stringify(TF,null,1),settings:S})});
+  setDirty(false);
+}
+async function build(){
+  busy(true,'Собираю фильтр…');
+  try{await save();const r=await api('/api/build',{method:'POST'});$('#log').textContent=r.log;showTab('build');}
+  catch(e){alert('Ошибка: '+e.message);} finally{busy(false);}
+}
+$('#saveBtn').onclick=async()=>{try{await save();}catch(e){alert('Не сохранилось: '+e.message);}};
+$('#buildBtn').onclick=build;$('#buildBtn2').onclick=build;
+$('#pricesBtn').onclick=async()=>{busy(true,'Качаю цены уников с poe.ninja и собираю фильтр…');
+  try{await save();const r=await api('/api/prices',{method:'POST'});$('#log').textContent=r.log;STATE=await api('/api/state');renderRules();showTab('build');}
+  catch(e){alert('Ошибка: '+e.message);}finally{busy(false);}};
+$$('[data-open]').forEach(b=>b.onclick=()=>api('/api/open',{method:'POST',body:b.dataset.open}));
+
+function showTab(t){$$('nav button').forEach(b=>b.classList.toggle('on',b.dataset.tab===t));$$('.pane').forEach(p=>p.classList.toggle('on',p.id==='pane-'+t));scrollTo(0,0);}
+$$('nav button').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
+addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+addEventListener('keydown',e=>{if(e.ctrlKey&&e.key==='s'){e.preventDefault();save();}});
+
+load().catch(e=>{document.body.innerHTML='<p style="padding:30px;color:#ff6b6b">Не загрузилось: '+esc(e.message)+'<br>Запусти программу через «OPEN APP.bat».</p>';});
+</script>
+</body>
+</html>

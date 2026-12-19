@@ -1,0 +1,40 @@
+# Every day: fresh poe.ninja prices -> rebuild filter + builder -> commit.
+# No AI involved: engine/update-prices.py reads the public poe.ninja API.
+# Tiers (data/tiers.json) are never changed here, only prices.
+# Can also be started by hand: Actions -> Daily prices -> Run workflow.
+name: Daily prices
+
+on:
+  schedule:
+    - cron: '0 4 * * *'   # 04:00 UTC = 08:00 Dubai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-prices
+  cancel-in-progress: false
+
+jobs:
+  prices:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Update prices and rebuild
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          & .\engine\update-prices.ps1 -NoGame
+
+      - name: Commit if anything changed
+        shell: bash
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -q -m "Prices $(date -u +%Y-%m-%d)"
+          git push -q

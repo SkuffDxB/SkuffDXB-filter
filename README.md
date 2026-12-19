@@ -1,0 +1,77 @@
+# SkuffDXB filter — Path of Exile 2 loot filter
+
+**[🇬🇧 English](#english) · [🇷🇺 Русский](#русский)**
+
+---
+
+## English
+
+A strict Path of Exile 2 loot filter built on top of NeverSink's Uber-strict filter, with its own tiers (SSS / S / A / B), custom meme sounds and an in-browser builder you can tweak however you like.
+
+### 🛠 Online builder — open, change, download
+
+**➡ https://skuffdxb.github.io/SkuffDXB-filter/**
+
+* Click items with a tier brush (SSS / S / A / B), or auto-tier everything by poe.ninja prices.
+* Change colors, beams, minimap icons and sounds for every tier.
+* **🎵 Upload your sounds** — name a file `SSS.mp3`, `S.mp3`, `A.mp3`, `B.mp3`, `UNIQUE.mp3`, `BASE.mp3` or `BASE81.mp3` and it goes onto that tier; name it after an item (`Divine Orb.mp3`) and it goes onto that item.
+* Download your own filter with all the sounds (or write it straight into the game folder in Chrome / Edge).
+* Your changes are saved in your browser and survive new versions of the builder.
+* Language: English / Russian — button in the top bar.
+
+### ⚡ Ready-made filter in one click (Windows)
+
+1. **[Download the latest version (zip)](https://github.com/SkuffDxB/SkuffDXB-filter/archive/refs/heads/main.zip)** and extract the whole archive.
+2. Close the game and double-click **`INSTALL.bat`**. It finds your game folder (OneDrive too), copies the filter with its sounds, selects the filter in the game settings and turns item filter sounds on (your old settings are backed up).
+3. Start the game. Later, **`UPDATE FROM GITHUB.bat`** downloads the newest version and installs it.
+
+**Prices update themselves every day** from [poe.ninja](https://poe.ninja) (a GitHub Action, no manual work): the builder link and the download always have today's prices. Only prices change — the tier picks stay as they are.
+
+No sound in game? Check *Options → Audio*: master, effects and *Item Filter* volume. The installer writes `install-log.txt` with everything it did.
+
+### What the filter does
+
+* **Currency by tiers** SSS / S / A / B — each with its own color, beam and sound. SSS: Mirror of Kalandra and anything worth 100+ divines.
+* **Uniques**: bases that can drop a unique worth 1+ div (or one popular in builds) get the unique sound; the most expensive ones (Headhunter, Mageblood, Temporalis…) are SSS; cheap ones are hidden.
+* **Crafting bases** (white and magic): item level 82+ — bright green, 81 — dark green, lower — hidden. White Heavy Belt / Utility Belt are shown for chancing.
+* **Tablets and fragments** are always shown. Runes, soul cores and idols worth 10+ exalted are tier A.
+* **Strict mode**: everything you did not choose is hidden; gold (5000+), waystones, quest items and other NeverSink essentials stay.
+
+Prices: [poe.ninja](https://poe.ninja). Base filter: [NeverSink's filter](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2) via [FilterBlade](https://www.filterblade.xyz). The default sounds are Russian memes — upload your own if you prefer.
+
+---
+
+## Русский
+
+Строгий лут-фильтр для Path of Exile 2 на основе Uber-strict от NeverSink: свои тиры SSS / S / A / B, мемные звуки и конструктор в браузере, где можно всё поменять под себя.
+
+### 🛠 Конструктор по ссылке — открыл, поменял, скачал
+
+**➡ https://skuffdxb.github.io/SkuffDXB-filter/**
+
+* Кликай по предметам кистью тира (SSS / S / A / B) или разметь всё автоматически по ценам poe.ninja.
+* Меняй цвета, лучи, значки на миникарте и звуки для каждого тира.
+* **🎵 Загрузить свои звуки** — назови файл `SSS.mp3`, `S.mp3`, `A.mp3`, `B.mp3`, `UNIQUE.mp3`, `BASE.mp3` или `BASE81.mp3`, и он сам встанет на этот тир; назови как предмет (`Divine Orb.mp3`) — встанет на этот предмет.
+* Скачай свой фильтр со всеми звуками (или запиши прямо в папку игры в Chrome / Edge).
+* Твои правки хранятся в браузере и не пропадают, когда выходит новая версия.
+* Язык: русский / английский — кнопка вверху.
+
+### ⚡ Готовый фильтр в один клик (Windows)
+
+1. **[Скачай последнюю версию (zip)](https://github.com/SkuffDxB/SkuffDXB-filter/archive/refs/heads/main.zip)** и распакуй архив целиком.
+2. Закрой игру и дважды кликни **`INSTALL.bat`**. Он сам найдёт папку игры (и в OneDrive), положит фильтр со звуками, выберет фильтр в настройках игры и включит звуки фильтра (прежние настройки сохраняются).
+3. Запускай игру. Потом **`UPDATE FROM GITHUB.bat`** скачает свежую версию и поставит её.
+
+**Цены обновляются сами каждый день** с [poe.ninja](https://poe.ninja) (GitHub Action, без ручной работы): по ссылке на конструктор и в архиве всегда сегодняшние цены. Меняются только цены — разметка тиров остаётся как есть.
+
+Нет звуков в игре? Проверь *Options → Audio*: общая громкость, эффекты и *Item Filter*. Установщик пишет отчёт `install-log.txt`.
+
+### Что делает фильтр
+
+* **Валюта по тирам** SSS / S / A / B — у каждого свой цвет, луч и звук. SSS — Mirror of Kalandra и всё дороже 100 div.
+* **Уники**: база, на которой бывает уник от 1 div (или популярный в билдах), — со звуком уников; самые дорогие (Headhunter, Mageblood, Temporalis…) — SSS; дешёвые спрятаны.
+* **Базы для крафта** (белые и синие): ilvl 82+ — ярко-зелёные, 81 — тёмно-зелёные, ниже — спрятаны. Белые Heavy Belt / Utility Belt — под шанс.
+* **Таблички и фрагменты** — всегда видно. Руны, ядра душ и идолы от 10 ex — тир A.
+* **Строгий режим**: всё невыбранное спрятано; золото (от 5000), вейстоуны, квестовые и другие важные вещи NeverSink остаются.
+
+Цены — [poe.ninja](https://poe.ninja). Основа — [фильтр NeverSink](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2) через [FilterBlade](https://www.filterblade.xyz).

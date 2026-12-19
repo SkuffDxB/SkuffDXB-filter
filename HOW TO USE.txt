@@ -1,0 +1,135 @@
+﻿SkuffDXB filter — Path of Exile 2 loot filter
+=============================================
+(English first; по-русски — ниже)
+
+
+QUICK START
+-----------
+1) Extract the whole archive.
+2) CLOSE THE GAME. Double-click «INSTALL.bat». It will:
+   - find your game folder (OneDrive too) and copy the filter together with its sounds;
+   - select this filter in the game settings and turn item filter sounds on if they were off
+     (old settings are backed up next to them: poe2_production_Config.ini.before-4sons);
+   - play a test sound and write a report to «install-log.txt».
+   Other filters are left alone.
+3) Start the game — everything is already selected. If the game was open during install:
+   Esc → Options → UI → Item Filter → «SkuffDXB filter v0.1», and Options → Audio → Item Filter volume.
+   No sounds? Send «install-log.txt» — it shows where everything went and the volume settings.
+
+«UPDATE FROM GITHUB.bat» — downloads the newest version and installs it.
+Prices come from poe.ninja automatically every day (on GitHub), so the newest version always has fresh prices.
+
+By hand: copy EVERYTHING from «READY FILTER» — the file «SkuffDXB filter v0.1.filter»
+AND the folder «FourSonsSounds» — into Documents\My Games\Path of Exile 2.
+Sounds must end up as Path of Exile 2\FourSonsSounds\SSS.mp3 (no extra nested folder).
+Error «Invalid sound file path "FourSonsSounds/SSS.mp3"» = the FourSonsSounds folder is missing next to the filter.
+
+BUILDER — ONE FILE
+------------------
+«SkuffDXB filter builder.html» — open it in Chrome or Edge (or use the online link from GitHub).
+Pick tiers by clicking pictures, change looks, upload your own sounds («🎵 Upload your sounds»),
+then «Download filter». Everything is saved in your browser. English / Russian — button in the top bar.
+
+WHAT IS WHERE
+-------------
+  INSTALL.bat                     — install the ready filter into the game
+  UPDATE FROM GITHUB.bat          — download the newest version and install it
+  SkuffDXB filter builder.html    — the builder (open in a browser)
+  READY FILTER\                   — the latest built filter with sounds
+  OPEN APP.bat, REBUILD FILTER.bat, UPDATE PRICES.bat, PUBLISH TO GITHUB (Oryx only).bat,
+  SCHEDULE DAILY PRICES ON THIS PC (Oryx only).bat
+                                  — Oryx's own tools (Russian)
+  settings.psd1, sounds\, data\, engine\ — settings, sounds, data and the engine
+
+
+=============================================
+ПО-РУССКИ
+=============================================
+
+САМЫЙ БЫСТРЫЙ ПУТЬ
+------------------
+1) Распакуй архив целиком.
+2) ЗАКРОЙ ИГРУ. Двойной клик по «INSTALL.bat». Он сам:
+   - найдёт папку игры (и в OneDrive тоже) и положит туда фильтр вместе со звуками;
+   - выберет этот фильтр в настройках игры и включит громкость звуков фильтра, если она была выключена
+     (прежние настройки сохраняются рядом: poe2_production_Config.ini.before-4sons);
+   - проиграет звук для проверки и запишет отчёт в «install-log.txt».
+   Другие фильтры не трогает. Сообщения — на языке Windows.
+3) Запусти игру — всё уже выбрано. Если игра была открыта во время установки:
+   Esc → Options → UI → Item Filter → «SkuffDXB filter v0.1» и Options → Audio → громкость Item Filter.
+   Нет звуков — пришли «install-log.txt», там видно, куда что легло и какая стоит громкость.
+
+«UPDATE FROM GITHUB.bat» — скачать свежую версию с GitHub и поставить в игру.
+Цены с poe.ninja обновляются сами каждый день (на GitHub), так что в свежей версии всегда свежие цены.
+
+Вручную: скопируй ВСЁ из папки «READY FILTER» — файл «SkuffDXB filter v0.1.filter»
+И папку «FourSonsSounds» — в Документы\My Games\Path of Exile 2.
+Звуки должны лежать так: Path of Exile 2\FourSonsSounds\SSS.mp3 (без лишней вложенной папки).
+Ошибка «Неверный путь к звуковому файлу "FourSonsSounds/SSS.mp3"» = рядом с фильтром
+нет папки FourSonsSounds. Запусти «INSTALL.bat».
+
+
+КОНСТРУКТОР — ОДИН ФАЙЛ
+-----------------------
+«SkuffDXB filter builder.html» — открой в Chrome или Edge (или по ссылке с GitHub).
+Ничего ставить не нужно. Внутри: выбор по картинкам, звуки Oryx уже встроены,
+«🎵 Загрузить свои звуки», кнопки «Записать прямо в папку игры» и «Скачать архив».
+Выбор сохраняется в браузере; «Правила → Сохранить проект в файл» — чтобы поделиться своей настройкой.
+Язык — кнопка «🌐 English / Русский» вверху.
+
+
+ПРОГРАММА ORYX (выбрать всё самому по картинкам)
+-----------------------------------------------
+Дважды кликни «OPEN APP.bat». Откроется окно программы
+и чёрное окно рядом — пока оно открыто, программа работает. Закрыл чёрное окно — программа выключилась.
+
+Вкладки:
+  • Предметы — вся валюта с иконками и ценами. Выбери кисть (SSS / S / A / B / Снять)
+    и кликай по предметам. Можно разметить всё автоматически по ценам poe.ninja.
+    ♪ на картинке — поставить свой звук на конкретный предмет.
+  • Оформление и звуки — цвета, размер текста, луч, значок на миникарте, громкость
+    и свой звук для каждого тира, уников и баз. Видно, как это будет выглядеть на земле.
+  • Правила — название фильтра, строгий режим, уники, базы для крафта.
+  • Сборка — кнопка «Собрать фильтр» и отчёт.
+
+«Собрать фильтр ▶» сохраняет всё и сразу кладёт фильтр со звуками в папку игры.
+В игре нажми кнопку перезагрузки фильтра рядом с его названием.
+
+
+ЧТО ДЕЛАЕТ ФИЛЬТР
+-----------------
+  • Валюта по тирам SSS / S / A / B — каждый тир со своим цветом, лучом и звуком.
+  • Уники: на базе бывает уник от 1 div — со звуком уников; самые дорогие (от 100 div) — SSS;
+    все уники на базе дешевле 5 chaos — спрятаны. Фильтр видит только базу уника, не его название.
+  • Базы для крафта (белые и синие): ilvl 82+ — ярко-зелёные, 81 — тёмно-зелёные, ниже — спрятаны.
+    Белые Heavy Belt и Utility Belt — под шанс, любого уровня.
+  • Таблички и фрагменты — всегда видно. Руны, ядра, идолы от 10 ex — тир A.
+  • Строгий режим: всё остальное спрятано. Золото от 5000, вейстоуны, квестовые — как в NeverSink.
+
+
+ОБНОВЛЕНИЯ
+----------
+  • Цены: обновляются сами каждый день на GitHub (без ИИ, с poe.ninja; тиры не меняются).
+    Вручную: в программе «Правила → Обновить все цены» или «UPDATE PRICES.bat».
+    Если GitHub не сможет качать с poe.ninja — «SCHEDULE DAILY PRICES ON THIS PC (Oryx only).bat»:
+    то же самое каждый день в 09:00 с твоего компьютера.
+  • Новый NeverSink: скачай с FilterBlade, положи файл в папку data и выбери его в «Правила → Фильтр-основа».
+  • Новая лига / новая валюта — список предметов (data\items.json, data\catalog.json) обновляет Альтрон.
+  • Без программы: поменял settings.psd1 руками — дважды кликни «REBUILD FILTER.bat».
+  • Выложить новую версию друзьям — «PUBLISH TO GITHUB (Oryx only).bat».
+
+
+ЧТО ГДЕ ЛЕЖИТ
+-------------
+  INSTALL.bat                      — поставить готовый фильтр в игру
+  UPDATE FROM GITHUB.bat           — скачать свежую версию и поставить
+  SkuffDXB filter builder.html     — конструктор (открыть в браузере)
+  OPEN APP.bat                     — программа Oryx
+  REBUILD FILTER.bat               — собрать фильтр без программы
+  UPDATE PRICES.bat                — скачать все цены с poe.ninja и собрать
+  PUBLISH TO GITHUB (Oryx only).bat — выложить новую версию на GitHub
+  settings.psd1                    — все настройки (цвета, звуки, правила)
+  sounds\                          — звуки тиров: SSS, S, A, B, UNIQUE, BASE, BASE81; sounds\items\ — на отдельные предметы
+  READY FILTER\                    — последний собранный фильтр со звуками
+  data\                            — выбор тиров, список предметов, иконки, цены, фильтр-основа NeverSink
+  engine\                          — сама программа и сборщик (трогать не нужно)
