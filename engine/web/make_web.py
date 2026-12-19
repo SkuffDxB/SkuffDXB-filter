@@ -56,6 +56,8 @@ lib = [{'id': i, 'title': t, 'file': i + '.mp3', 'data': b64(os.path.join(ROOT, 
 data = {
     'league': items['league'], 'date': items['date'], 'exPerDiv': items['exPerDiv'],
     'categories': items['categories'], 'icons': icons,
+    'campaign': rj(os.path.join(DATA, 'campaign.json')),
+    'campaignImg': {f: 'data:image/webp;base64,' + b64(os.path.join(DATA, 'icons', 'campaign', f)) for f in sorted(os.listdir(os.path.join(DATA, 'icons', 'campaign')))},
     'catalog': rj(os.path.join(DATA, 'catalog.json'))['items'],
     'nsDecides': rj(os.path.join(DATA, 'catalog.json')).get('nsDecides', []),
     'defaultTiers': rj(os.path.join(DATA, 'tiers.json'))['tiers'],

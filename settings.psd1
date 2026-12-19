@@ -15,6 +15,10 @@
     # «SkuffDXB filter v0.1 Very-strict.filter». '' — без пресета, основа из BaseFilter, имя без типа.
     Preset = 'very-strict'
 
+    # АВТОНАСТРОЙКА ДЛЯ КАМПАНИИ (конструктор: «Предметы» → «Автонастройка»): класс и типы предметов из data\campaign.json.
+    # Показывает оружие, броню и вещи на продажу, пока не начались карты. Class = '' — выключено.
+    Campaign = @{ Class = ''; Types = @() }
+
     # Фильтр-основа, если пресета нет (Preset = ''). Ищется в папке data, потом в папке игры.
     BaseFilter = 'NeverSink uber-strict.filter'
 

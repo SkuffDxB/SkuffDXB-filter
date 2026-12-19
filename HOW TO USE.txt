@@ -31,9 +31,14 @@ BUILDER — ONE FILE
 «SkuffDXB filter builder.html» — open it in Chrome or Edge (or use the online link from GitHub).
 Pick tiers by clicking pictures, change looks, upload your own sounds («🎵 Upload your sounds»),
 then «Download filter». Everything is saved in your browser. English / Russian — button in the top bar.
+«Auto-adjust» — the button under the tiers: pick your class, and until maps the filter lights up its weapons,
+off-hands and armour type (you can add or remove types, plus rares and magic items to sell to a vendor).
 «Filter strictness» — the big slider above the tiers (or the switch in the top bar), from Soft to Uber-plus-strict
 (NeverSink's levels), Very-strict by default. Your tiers (with your colors and sounds), expensive uniques,
-crafting bases, tablets and fragments stay on top at any level. The level is part of the file name,
+crafting bases, tablets and fragments stay on top at any level. Softer = more lit up: untiered items get a simple
+highlight in tier B colors without sound (Soft: all, Regular: from 1 ex, Semi-strict: 3 ex, Strict: 10 ex).
+Stricter = less lit up: on Uber-strict tier B,
+on Uber-plus-strict tiers A and B are plain small text without sound. The level is part of the file name,
 so the in-game list shows it: «SkuffDXB filter v0.1 Strict», «SkuffDXB filter v0.1 Uber-strict»…
 
 WHAT IS WHERE
@@ -84,10 +89,15 @@ WHAT IS WHERE
 «🎵 Загрузить свои звуки», кнопки «Записать прямо в папку игры» и «Скачать архив».
 Выбор сохраняется в браузере; «Правила → Сохранить проект в файл» — чтобы поделиться своей настройкой.
 Язык — кнопка «🌐 English / Русский» вверху.
+«Автонастройка» — кнопка под тирами: выбери класс, и до карт фильтр подсветит его оружие, щиты и тип брони
+(типы можно добавить или убрать, плюс редкие и магические вещи на продажу торговцу).
 «Строгость фильтра» — большой ползунок над тирами (или переключатель вверху): от Мягкого (Soft) до Убер-плюс
 (Uber-plus-strict), это уровни NeverSink. По умолчанию — Очень строгий (Very-strict).
 Твои тиры (с твоей подсветкой и звуками), дорогие уники, базы для крафта, таблички и фрагменты
-остаются поверх при любой строгости.
+остаются поверх при любой строгости. Чем мягче, тем больше подсветки: предметы без тира
+получают простую подсветку в цветах B без звука (Мягкий — все, Обычный — от 1 ex, Полустрогий — от 3 ex,
+Строгий — от 10 ex). Чем строже, тем меньше подсветки: на Убер-строгом тир B, а на Убер-плюс
+тиры A и B показываются мелким текстом без звука.
 Строгость дописывается к имени файла, и в игре в списке видно, какой это фильтр:
 «SkuffDXB filter v0.1 Strict», «SkuffDXB filter v0.1 Uber-strict»…
 
@@ -161,5 +171,5 @@ edits poe2_production_Config.ini (a backup .before-4sons is made). Use at your o
 и не обязан исправлять ошибки или помогать с настройкой. INSTALL.bat меняет poe2_production_Config.ini
 (копия .before-4sons сохраняется рядом). Используешь на свой страх и риск.
 
-License: MIT (see LICENSE). NeverSink base filters in data\ belong to their authors.
-Лицензия: MIT (файл LICENSE). Основы NeverSink в data\ принадлежат их авторам.
+License: MIT (see LICENSE). NeverSink base filters in data\ belong to their authors; class and item art in data\icons belongs to Grinding Gear Games.
+Лицензия: MIT (файл LICENSE). Основы NeverSink в data\ принадлежат их авторам, картинки классов и предметов в data\icons — Grinding Gear Games.

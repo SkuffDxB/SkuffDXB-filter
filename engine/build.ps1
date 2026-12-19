@@ -183,14 +183,16 @@ foreach ($name in $itemSound.Keys | Sort-Object) {
         [void]$sb.AppendLine((Style-Block $t "Show # $t personal sound: $name" $c $itemSound[$name]))
     }
 }
-# 2) тиры
+# 2) тиры. На самых строгих уровнях (presets.json -> Plain) младшие тиры без подсветки: мелкий текст, без звука
+$plainTiers = @{}; if ($pre -and $pre.Plain) { foreach ($x in @($pre.Plain)) { $plainTiers[[string]$x] = 1 } }
 $counts = @{}
 foreach ($t in $order) {
     $names = @($tierOf.Keys | Where-Object { $tierOf[$_] -eq $t -and -not $itemSound.ContainsKey($_) })
     $counts[$t] = @($tierOf.Keys | Where-Object { $tierOf[$_] -eq $t }).Count
     if (-not $names.Count) { continue }
     foreach ($c in (Cond-Lines $names)) {
-        [void]$sb.AppendLine((Style-Block $t "Show # tier $t" $c $tierSound[$t]))
+        if ($plainTiers.ContainsKey($t)) { [void]$sb.AppendLine("Show # tier ${t}: plain at $($pre.label)`r`n$c`r`n`tSetFontSize 32`r`n`tDisableDropSound True`r`n") }
+        else { [void]$sb.AppendLine((Style-Block $t "Show # tier $t" $c $tierSound[$t])) }
     }
 }
 # 2б) базы для крафта: берём экономические списки из основы (их FilterBlade считает по трейду) и красим зелёным (стиль Craft)
@@ -344,6 +346,33 @@ if ($cfg.Uniques -and (Test-Path -LiteralPath $uniqPath)) {
 } elseif ($cfg.Uniques) { $warnings.Add("Нет uniques.json — уники пока решает основа. Запусти «UPDATE PRICES.bat»") }
 if (-not $specialDone) { Emit-Special }
 
+# 3б) автонастройка для кампании (data\campaign.json, настройка Campaign): оружие и броня класса, вещи на продажу — только до карт
+$campCount = 0
+if ($cfg.Campaign -and $cfg.Campaign.Class -and @($cfg.Campaign.Types).Count) {
+    $camp = Read-Json (Join-Path $data 'campaign.json'); $sel = @{}; foreach ($x in @($cfg.Campaign.Types)) { if ($x) { $sel[[string]$x] = 1 } }
+    $ma = [int]$camp.maxArea
+    $rareSt = "`tSetFontSize 40`r`n`tSetTextColor 255 220 140 255`r`n`tSetBorderColor 216 179 106 255`r`n`tSetBackgroundColor 40 32 20 230`r`n`tMinimapIcon 2 Yellow Diamond"
+    $normSt = "`tSetFontSize 36`r`n`tSetBorderColor 140 120 90 255`r`n`tSetBackgroundColor 25 21 16 200"
+    $wcls = @(); foreach ($g in $camp.groups) { if ($g.id -eq 'weapons' -or $g.id -eq 'offhand') { foreach ($ct in $g.types) { if ($sel.ContainsKey([string]$ct.id)) { $wcls += [string]$ct.class } } } }
+    if ($wcls.Count) {
+        [void]$sb.AppendLine("Show # campaign: rare weapons and off-hands`r`n`tRarity Rare`r`n`tClass == $(Quote-List $wcls)`r`n`tAreaLevel <= $ma`r`n$rareSt`r`n")
+        [void]$sb.AppendLine("Show # campaign: normal and magic weapons and off-hands`r`n`tRarity Normal Magic`r`n`tClass == $(Quote-List $wcls)`r`n`tAreaLevel <= $ma`r`n$normSt`r`n")
+        $campCount += $wcls.Count
+    }
+    $acls = Quote-List @($camp.armourClasses)
+    foreach ($ct in @(($camp.groups | Where-Object { $_.id -eq 'armour' }).types)) { if ($sel.ContainsKey([string]$ct.id)) {
+        $def = (@($ct.defense) | ForEach-Object { "`t$_" }) -join "`r`n"
+        [void]$sb.AppendLine("Show # campaign: rare armour $($ct.id)`r`n`tRarity Rare`r`n`tClass == $acls`r`n$def`r`n`tAreaLevel <= $ma`r`n$rareSt`r`n")
+        [void]$sb.AppendLine("Show # campaign: normal and magic armour $($ct.id)`r`n`tRarity Normal Magic`r`n`tClass == $acls`r`n$def`r`n`tAreaLevel <= $ma`r`n$normSt`r`n")
+        $campCount++
+    } }
+    $gcls = Quote-List @($camp.gearClasses)
+    foreach ($ct in @(($camp.groups | Where-Object { $_.id -eq 'vendor' }).types)) { if ($sel.ContainsKey([string]$ct.id)) {
+        [void]$sb.AppendLine("Show # campaign: vendor $($ct.id)`r`n`tRarity $($ct.rarity)`r`n`tClass == $gcls`r`n`tAreaLevel <= $([int]$ct.maxArea)`r`n`tSetFontSize 32`r`n`tSetBackgroundColor 35 35 35 200`r`n")
+        $campCount++
+    } }
+}
+
 # 4) валюта без тира
 # новые предметы из Uber-strict (catalog.json -> nsDecides): пока без тира, их показывает NeverSink, а не прячем мы
 $nsDecides = @{}; foreach ($n in @((Read-Json (Join-Path $data 'catalog.json')).nsDecides)) { if ($n) { $nsDecides[$n] = 1 } }
@@ -357,6 +386,17 @@ if ($cfg.Untiered -ne 'base' -and $untieredOut.Count) {
         if ($cfg.Untiered -eq 'hide') { [void]$sb.AppendLine("Hide # no tier`r`n$c`r`n") }
         else { [void]$sb.AppendLine("Show # no tier: plain`r`n$c`r`n`tSetFontSize 32`r`n`tDisableDropSound True`r`n") }
     }
+}
+# 4а) мягкие уровни (presets.json -> LightFromEx): предметы без тира от этой цены — простая подсветка в цветах B, без звука
+if ($pre -and $null -ne $pre.LightFromEx -and $untieredOut.Count) {
+    $lightEx = [double]$pre.LightFromEx
+    $itemsJson = Read-Json (Join-Path $data 'items.json'); $exPerDiv = [double]$itemsJson.exPerDiv
+    $priceOf = @{}; foreach ($cat in $itemsJson.categories) { foreach ($i in $cat.items) { if ($null -ne $i.price) { $priceOf[$i.name] = [double]$i.price } } }
+    $lightNames = @($untieredOut | Where-Object { $lightEx -le 0 -or ($priceOf.ContainsKey($_) -and $priceOf[$_] * $exPerDiv -ge $lightEx) })
+    $bs = $cfg.Tiers['B']
+    if ($lightNames.Count) { foreach ($c in (Cond-Lines $lightNames)) {
+        [void]$sb.AppendLine("Show # no tier: light at $($pre.label) (from $lightEx ex)`r`n$c`r`n`tSetFontSize 36`r`n`tSetTextColor $($bs.Text) 255`r`n`tSetBorderColor $($bs.Border) 255`r`n`tSetBackgroundColor $($bs.Background) 120`r`n`tDisableDropSound True`r`n")
+    } }
 }
 # 4б) золото: мелкие кучки прячем, остаются только большие
 if ([int]$cfg.GoldMinStack -gt 0) {
@@ -413,6 +453,7 @@ if ($uniqInfo) {
     Write-Host ("  уники от $($cfg.Uniques.ShowMinChaos) chaos до порога звука: $($uniqMid.Count) баз — показаны тихо")
     Write-Host ("  уники: {0} баз со звуком, {1} баз спрятано, {2} баз с дорогой только рунической версией — показаны тихо, без звука (порог {3} div, цены от {4})  {5}" -f $uniqHigh.Count, $(if ($cfg.Uniques.HideCheaper) { $uniqLow.Count } else { 0 }), $uniqRune.Count, $cfg.Uniques.MinPrice, $uniqInfo.date, $usnd)
 }
+if ($campCount) { Write-Host "  автонастройка кампании: $($cfg.Campaign.Class) — типов: $campCount" }
 Write-Host "  без тира: $($untiered.Count) шт. (режим: $($cfg.Untiered))"
 if ($cfg.CraftBases) { Write-Host "  базы для крафта: $($craftBases.Count) баз в $craftCount блоках — от $($cfg.CraftBrightLevel) ярко-зелёным, ниже ($($cfg.CraftNormalLevel)) тёмно-зелёным, ещё ниже спрятаны; белые под шанс: $(@($cfg.ChanceBases) -join ', ')" }
 if ($uniqSSS.Count) { Write-Host "  уники от $($cfg.Uniques.SSSMinPrice) div -> SSS: $(($uniqSSS | Sort-Object) -join ', ')" }

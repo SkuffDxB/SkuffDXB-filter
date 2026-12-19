@@ -1,0 +1,61 @@
+{
+ "about": "Auto-adjust for the campaign (builder: Items tab -> Auto-adjust). A class picks default item types; the player can add or remove types. Blocks apply only while AreaLevel <= maxArea (campaign). Images: data/icons/campaign (class portraits and base art from poe2db.tw, game art by Grinding Gear Games). Used by engine/build.ps1 and engine/web/make_web.py.",
+ "maxArea": 64,
+ "gearClasses": ["Body Armours", "Gloves", "Boots", "Helmets", "Tower Shields", "Crest Shields", "Targes", "Foci", "Bucklers", "Staves", "Sceptres", "Wands", "One Hand Maces", "Spears", "One Hand Swords", "Daggers", "Quarterstaves", "Two Hand Maces", "Two Hand Swords", "Bows", "Crossbows", "Talismans", "Traps", "Quivers", "Amulets", "Belts", "Rings"],
+ "armourClasses": ["Body Armours", "Boots", "Gloves", "Helmets"],
+ "classes": [
+  {"id": "monk",      "label": "Monk",      "ru": "Монах",     "img": "class-monk.webp",      "types": ["quarterstaves", "ev", "eves"]},
+  {"id": "shadow",    "label": "Shadow",    "ru": "Тень",      "img": "class-shadow.webp",    "types": ["daggers", "traps", "ev", "eves"]},
+  {"id": "ranger",    "label": "Ranger",    "ru": "Следопыт",  "img": "class-ranger.webp",    "types": ["bows", "quivers", "ev", "arev"]},
+  {"id": "huntress",  "label": "Huntress",  "ru": "Охотница",  "img": "class-huntress.webp",  "types": ["spears", "bucklers", "ev", "arev"]},
+  {"id": "mercenary", "label": "Mercenary", "ru": "Наёмник",   "img": "class-mercenary.webp", "types": ["crossbows", "arev", "ev"]},
+  {"id": "duelist",   "label": "Duelist",   "ru": "Дуэлянт",   "img": "class-duelist.webp",   "types": ["1h-swords", "2h-swords", "targes", "ar", "arev", "ev"]},
+  {"id": "warrior",   "label": "Warrior",   "ru": "Воин",      "img": "class-warrior.webp",   "types": ["1h-maces", "2h-maces", "tower-shields", "ar", "ares"]},
+  {"id": "druid",     "label": "Druid",     "ru": "Друид",     "img": "class-druid.webp",     "types": ["talismans", "staves", "ar", "ares"]},
+  {"id": "witch",     "label": "Witch",     "ru": "Ведьма",    "img": "class-witch.webp",     "types": ["sceptres", "wands", "foci", "es", "ares"]},
+  {"id": "sorceress", "label": "Sorceress", "ru": "Чародейка", "img": "class-sorceress.webp", "types": ["staves", "wands", "foci", "es", "eves"]}
+ ],
+ "vendorDefault": ["r1", "r2", "r3", "m1"],
+ "groups": [
+  {"id": "weapons", "label": "Weapons", "ru": "Оружие", "types": [
+   {"id": "1h-maces",      "label": "One hand maces",  "ru": "Одноручные булавы", "img": "w-1h-maces.webp",      "class": "One Hand Maces"},
+   {"id": "2h-maces",      "label": "Two hand maces",  "ru": "Двуручные булавы",  "img": "w-2h-maces.webp",      "class": "Two Hand Maces"},
+   {"id": "crossbows",     "label": "Crossbows",       "ru": "Арбалеты",          "img": "w-crossbows.webp",     "class": "Crossbows"},
+   {"id": "bows",          "label": "Bows",            "ru": "Луки",              "img": "w-bows.webp",          "class": "Bows"},
+   {"id": "spears",        "label": "Spears",          "ru": "Копья",             "img": "w-spears.webp",        "class": "Spears"},
+   {"id": "quarterstaves", "label": "Quarterstaves",   "ru": "Боевые посохи",     "img": "w-quarterstaves.webp", "class": "Quarterstaves"},
+   {"id": "talismans",     "label": "Talismans",       "ru": "Талисманы",         "img": "w-talismans.webp",     "class": "Talismans"},
+   {"id": "sceptres",      "label": "Sceptres",        "ru": "Скипетры",          "img": "w-sceptres.webp",      "class": "Sceptres"},
+   {"id": "staves",        "label": "Staves",          "ru": "Посохи",            "img": "w-staves.webp",        "class": "Staves"},
+   {"id": "wands",         "label": "Wands",           "ru": "Жезлы",             "img": "w-wands.webp",         "class": "Wands"},
+   {"id": "1h-swords",     "label": "One hand swords", "ru": "Одноручные мечи",   "img": "w-1h-swords.webp",     "class": "One Hand Swords"},
+   {"id": "2h-swords",     "label": "Two hand swords", "ru": "Двуручные мечи",    "img": "w-2h-swords.webp",     "class": "Two Hand Swords"},
+   {"id": "daggers",       "label": "Daggers",         "ru": "Кинжалы",           "img": "w-daggers.webp",       "class": "Daggers"},
+   {"id": "traps",         "label": "Traps",           "ru": "Ловушки",           "img": "w-traps.webp",         "class": "Traps"}
+  ]},
+  {"id": "offhand", "label": "Shields and quivers", "ru": "Щиты и колчаны", "types": [
+   {"id": "tower-shields", "label": "Tower shields", "ru": "Башенные щиты", "img": "o-tower-shields.webp", "class": "Tower Shields"},
+   {"id": "targes",        "label": "Targes",        "ru": "Тарчи",         "img": "o-targes.webp",        "class": "Targes"},
+   {"id": "crest-shields", "label": "Crest shields", "ru": "Гербовые щиты", "img": "o-crest-shields.webp", "class": "Crest Shields"},
+   {"id": "foci",          "label": "Foci",          "ru": "Фокусы",        "img": "o-foci.webp",          "class": "Foci"},
+   {"id": "bucklers",      "label": "Bucklers",      "ru": "Баклеры",       "img": "o-bucklers.webp",      "class": "Bucklers"},
+   {"id": "quivers",       "label": "Quivers",       "ru": "Колчаны",       "img": "o-quivers.webp",       "class": "Quivers"}
+  ]},
+  {"id": "armour", "label": "Armour (body, helmet, gloves, boots)", "ru": "Броня (доспех, шлем, перчатки, сапоги)", "types": [
+   {"id": "ar",   "label": "Armour",                 "ru": "Броня",                 "img": "a-ar.webp",   "defense": ["BaseArmour > 0", "BaseEvasion 0", "BaseEnergyShield 0"]},
+   {"id": "arev", "label": "Armour / evasion",       "ru": "Броня и уклонение",     "img": "a-arev.webp", "defense": ["BaseArmour > 0", "BaseEvasion > 0", "BaseEnergyShield 0"]},
+   {"id": "ev",   "label": "Evasion",                "ru": "Уклонение",             "img": "a-ev.webp",   "defense": ["BaseArmour 0", "BaseEvasion > 0", "BaseEnergyShield 0"]},
+   {"id": "eves", "label": "Evasion / energy shield","ru": "Уклонение и энергощит", "img": "a-eves.webp", "defense": ["BaseArmour 0", "BaseEvasion > 0", "BaseEnergyShield > 0"]},
+   {"id": "es",   "label": "Energy shield",          "ru": "Энергощит",             "img": "a-es.webp",   "defense": ["BaseArmour 0", "BaseEvasion 0", "BaseEnergyShield > 0"]},
+   {"id": "ares", "label": "Armour / energy shield", "ru": "Броня и энергощит",     "img": "a-ares.webp", "defense": ["BaseArmour > 0", "BaseEvasion 0", "BaseEnergyShield > 0"]}
+  ]},
+  {"id": "vendor", "label": "Anything to sell to a vendor", "ru": "Всё на продажу торговцу", "types": [
+   {"id": "r1", "label": "Rares, act 1",       "ru": "Редкие, акт 1",        "img": "v-rare.webp",  "rarity": "Rare",  "maxArea": 16},
+   {"id": "r2", "label": "Rares, act 2",       "ru": "Редкие, акт 2",        "img": "v-rare.webp",  "rarity": "Rare",  "maxArea": 24},
+   {"id": "r3", "label": "Rares, later",       "ru": "Редкие, дальше",       "img": "v-rare.webp",  "rarity": "Rare",  "maxArea": 64},
+   {"id": "m1", "label": "Magic items, act 1", "ru": "Магические, акт 1",    "img": "v-magic.webp", "rarity": "Magic", "maxArea": 16},
+   {"id": "m2", "label": "Magic items, act 2", "ru": "Магические, акт 2",    "img": "v-magic.webp", "rarity": "Magic", "maxArea": 24},
+   {"id": "m3", "label": "Magic items, later", "ru": "Магические, дальше",   "img": "v-magic.webp", "rarity": "Magic", "maxArea": 64}
+  ]}
+ ]
+}

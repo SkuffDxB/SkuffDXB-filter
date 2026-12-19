@@ -62,6 +62,15 @@ section.cat .sub{color:var(--dim);font-size:12px;margin-bottom:8px}
 .it .pr{font-size:11px;color:var(--dim);margin-top:2px}
 .it .tg{position:absolute;top:3px;left:4px;font-size:10.5px;font-weight:800;padding:0 5px;border-radius:4px}
 .it .tg.ns{background:#3a332a;color:#c9b99a;font-weight:600}
+#aaBtn{width:100%;display:flex;align-items:center;gap:16px;background:var(--panel);border:1px solid #6b5d48;border-radius:10px;padding:10px 18px;margin:0 0 12px;text-align:left}#aaBtn:hover{border-color:var(--gold)}#aaBtn b{color:var(--gold);font-size:16px}
+#aaBtn .ic{display:flex;flex:none}#aaBtn .ic img{width:54px;height:54px;border-radius:7px;border:2px solid var(--panel);margin-right:-16px}#aaBtn .ic img:last-child{margin-right:0}.aa-off{color:var(--dim);font-size:12.5px;text-decoration:underline;flex:none}.aa-off:hover{color:var(--txt)}
+.aa-ov{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.72);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:36px 12px}.aa-ov[hidden]{display:none}
+.aa-md{background:var(--panel);border:1px solid #6b5d48;border-radius:12px;padding:16px 18px;max-width:1120px;width:100%}.aa-hd{display:flex;align-items:center;gap:10px;margin-bottom:10px}.aa-hd b{color:var(--gold);font-size:18px}
+.aa-cls{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px}.aa-c{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:8px 4px 6px;text-align:center;cursor:pointer;font-weight:600}.aa-c img{width:88px;height:88px;display:block;margin:0 auto 4px;border-radius:6px}.aa-c:hover{border-color:var(--gold);color:var(--gold)}
+.aa-g h3{color:var(--gold);font-size:14px;margin:14px 0 6px}.aa-ts{display:grid;grid-template-columns:repeat(auto-fill,minmax(108px,1fr));gap:6px}
+.aa-t{background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 4px;text-align:center;cursor:pointer;color:var(--dim);font-size:12px;opacity:.5;user-select:none}.aa-t img{width:60px;height:60px;object-fit:contain;display:block;margin:0 auto 2px}.aa-t:hover{opacity:.85}
+.aa-t.on{opacity:1;color:var(--txt);border-color:var(--gold);background:#2c2519;box-shadow:0 0 0 1px var(--gold) inset}
+.it.dim{opacity:.38;filter:grayscale(.7)}.it.lit{border-style:dashed}.it.dim:hover{opacity:.8}
 .it .noimg{width:48px;height:48px;margin:6px auto 2px;border-radius:6px;background:#231f1a;display:flex;align-items:center;justify-content:center;color:#6b604f;font-size:22px}
 .it .snd{position:absolute;top:2px;right:3px;font-size:13px;opacity:0;padding:0 4px;border-radius:4px;background:#000a}
 .it:hover .snd{opacity:.75}.it .snd.has{opacity:1;color:#7fffb0}
@@ -120,6 +129,7 @@ ol.steps{margin:6px 0 0;padding-left:20px}ol.steps li{margin:4px 0}
     <select id="show"><option value="all">Показывать все</option><option value="tiered">Только с тиром</option><option value="none">Только без тира</option></select>
     <span class="hint">Выбери тир-кисть и кликай по предметам. Клик тем же тиром — снять. ♪ — свой звук на предмет.</span>
   </div>
+  <div id="aaBox"></div><div id="aaModal" class="aa-ov" hidden></div>
   <details class="box">
     <summary>Разметить автоматически по ценам poe.ninja</summary>
     <div class="row">
@@ -294,6 +304,7 @@ if(!ST||!ST.tiers)ST=fresh();
 (()=>{const d=DATA.defaultSettings,s=ST.settings;for(const k of ['Craft','CraftDark','CraftBrightLevel','ChanceBases','AlwaysShowClasses','GoldMinStack','CraftNormalLevel','CraftMagicLevel'])if(s[k]===undefined)s[k]=clone(d[k]);
   for(const k of ['SSSMinPrice','ShowMinChaos','PopularMinPercent'])if(s.Uniques[k]===undefined)s.Uniques[k]=d.Uniques[k];
   if(s.FilterName==='4 Сына Доставка'||/^SkuffDXB filter v[\d.]+( [A-Za-z-]+)?$/.test(s.FilterName||''))s.FilterName=d.FilterName; // тип фильтра теперь дописывается сам
+  if(!s.Campaign||typeof s.Campaign!=='object')s.Campaign={Class:'',Types:[]};
   if(!PRESETS[s.Preset])s.Preset=PRESETS[d.Preset]?d.Preset:DATA.defaultPreset;
   ST.sounds=ST.sounds||{};for(const k of SLOTS)if(!ST.sounds[k])ST.sounds[k]={kind:'lib',id:DATA.defaultSounds[k]};})();
 let S=ST.settings, brush='S';
@@ -351,13 +362,18 @@ function renderHeader(){$('#title').innerHTML=esc(S.FilterName||'Лут-филь
 // ---------- пресеты строгости (data\presets.json): основа NeverSink + строгий режим, без звука для мелочи ----------
 $('#presetSel').innerHTML=DATA.presets.map(p=>`<option value="${p.id}">${LANG==='en'?esc(p.label):esc(p.ru)+' ('+esc(p.label)+')'}</option>`).join('');
 function applyPreset(id){const p=presetOf(id);S.Preset=p.id;S.BaseFilter=p.file;S.Strict=!!p.Strict;S.Untiered=p.Untiered;S.GoldMinStack=+p.GoldMinStack|0;S.Uniques.HideCheaper=!!p.HideCheaper;
-  persist();renderHeader();renderRules();baseTextOf(p.id).catch(e=>toast(e.message,8000));
+  persist();renderHeader();renderRules();renderItems();baseTextOf(p.id).catch(e=>toast(e.message,8000));
   toast(LANG==='en'?`Strictness: ${p.label}. Base: NeverSink ${p.label}; ${p.Strict?'strict mode on — only what you picked is shown':'anything you did not pick is handled by NeverSink'}. Filter file: ${fullName()}.filter`
     :`Строгость: ${p.ru}. Основа — NeverSink ${p.label}; ${p.Strict?'строгий режим включён — видно только выбранное':'невыбранное показывает NeverSink'}. Файл фильтра: ${fullName()}.filter`,7000);}
 $('#presetSel').onchange=e=>applyPreset(e.target.value);
 // большой ползунок строгости над тирами (вкладка «Предметы»): те же пресеты, что и в шапке
 var PL=DATA.presets;
-function strictDesc(p){const g=+p.GoldMinStack|0,gs=g?g.toLocaleString('ru-RU').replace(/\s/g,' '):'';
+function strictDesc(p){const g=+p.GoldMinStack|0,gs=g?g.toLocaleString('ru-RU').replace(/\s/g,' '):'',pl=p.Plain||[],full=TIERS.filter(t=>!pl.includes(t));
+  const hl=LANG==='en'?`Highlighted: ${full.join(', ')}${pl.length?`; ${pl.join(' and ')} — small text, no sound`:''}. `:`Подсветка: ${full.join(', ')}${pl.length?`; ${pl.join(' и ')} — без подсветки, мелким текстом и без звука`:''}. `;
+  const lt=p.LightFromEx==null?'':LANG==='en'?(+p.LightFromEx>0?`Untiered from ${p.LightFromEx} ex: simple highlight in B colors, no sound. `:`Every untiered item: simple highlight in B colors, no sound. `)
+    :(+p.LightFromEx>0?`Без тира от ${p.LightFromEx} ex — простая подсветка в цветах B, без звука. `:`Всё без тира — простая подсветка в цветах B, без звука. `);
+  return hl+lt+strictDesc0(p,g,gs);}
+function strictDesc0(p,g,gs){
   if(LANG==='en')return p.Strict?`Only your picks are shown: your tiers with your colors and sounds, expensive uniques, crafting bases and what is ticked under “Rules → in strict mode still show”${g?`, gold from ${g}`:''}. Everything else is hidden. Base: NeverSink ${p.label}.`
     :`Your tiers keep your colors and sounds on top. Everything you did not pick is shown as NeverSink ${p.label} does${g?`, gold from ${g}`:''}${p.HideCheaper?', cheap uniques hidden':''}.`;
   return p.Strict?`Видно только твоё: тиры с твоей подсветкой и звуками, дорогие уники, базы для крафта и то, что отмечено в «Правила → в строгом режиме всё равно показывать»${g?`, золото от ${gs}`:''}. Остальное спрятано. Основа — NeverSink ${p.label}.`
@@ -374,8 +390,12 @@ function renderBrush(){const c=counts();
   $('#brush').innerHTML=TIERS.map(t=>{const s=S.Tiers[t];return `<button data-b="${t}" class="${brush===t?'on':''}" style="background:${css(s.Background)};color:${css(s.Text)};border-color:${css(s.Border)}">${t}<span class="n">${c[t]}</span></button>`}).join('')+`<button data-b="" class="${brush===''?'on':''}">✕ Снять</button>`;}
 $('#brush').onclick=e=>{const b=e.target.closest('button');if(!b)return;brush=b.dataset.b;renderBrush();};
 function priceLabel(p){if(p==null)return 'нет цены';if(p>=1)return (p>=100?Math.round(p):+p.toFixed(p>=10?1:2))+' div';const ex=p*(DATA.exPerDiv||280);return '≈'+(ex>=10?Math.round(ex):+ex.toFixed(ex>=1?1:2))+' ex';}
-function tileHtml(it){const t=ST.tiers[it.name],s=t?S.Tiers[t]:null,snd=ST.itemSounds[it.name];
-  return `<div class="it" data-n="${esc(it.name)}" style="${s?`border-color:${css(s.Background)};box-shadow:0 0 0 1px ${css(s.Border)} inset`:''}">
+function tileHtml(it){const t=ST.tiers[it.name],s=t?S.Tiers[t]:null,snd=ST.itemSounds[it.name],P=presetOf(S.Preset);
+  const lit=!t&&P.LightFromEx!=null&&!NSD_SET.has(it.name)&&KNOWN_ALL.has(getMatch(it.name).base)&&lightOn(it.name,+P.LightFromEx,+DATA.exPerDiv);
+  const dim=t?(P.Plain||[]).includes(t)&&!snd:(P.Strict&&!it.neversink);
+  const why=lit?(LANG==='en'?`${P.label}: untiered — simple highlight in tier B colors, no sound`:`${P.ru}: без тира — простая подсветка в цветах B, без звука`):!dim?'':t?(LANG==='en'?`${P.label}: tier ${t} is not highlighted here — small text, no sound`:`${P.ru}: тир ${t} здесь без подсветки — мелкий текст, без звука`)
+    :(LANG==='en'?`${P.label}: untiered items are hidden here`:`${P.ru}: без тира здесь скрыто`);
+  return `<div class="it${dim?' dim':''}${lit?' lit':''}"${lit?` style="border-style:dashed;border-color:${css(S.Tiers.B.Border)}"`:''}${why?` title="${esc(why)}"`:''} data-n="${esc(it.name)}" style="${s?`border-color:${css(s.Background)};box-shadow:0 0 0 1px ${css(s.Border)} inset`:''}">
   ${t?`<span class="tg" style="background:${css(s.Background)};color:${css(s.Text)}">${t}</span>`:''}${!t&&it.neversink?`<span class="tg ns" title="Без тира — показывается как в NeverSink (Uber-strict, тир ${it.neversink})">NS</span>`:''}
   <span class="snd ${snd?'has':''}" data-snd="1" title="Свой звук на этот предмет">♪</span>
   ${it.icon&&DATA.icons[it.icon]?`<img loading="lazy" src="${DATA.icons[it.icon]}" alt="">`:'<div class="noimg">?</div>'}<div class="nm">${esc(it.name)}</div><div class="pr">${priceLabel(it.price)}</div></div>`;}
@@ -474,7 +494,10 @@ function parseBase(text){const blocks=[];let cur=null;for(const line of text.spl
   if(cur){if(/^\s*$/.test(line)||/^#/.test(line)){blocks.push(cur);cur=null;}else cur.lines.push(line);}}if(cur)blocks.push(cur);return blocks;}
 const likeRe=p=>new RegExp('^'+p.replace(/[.+^${}()|[\]\\]/g,'\\$&').replace(/\*/g,'.*').replace(/\?/g,'.')+'$','i');
 const testKey=(k,pats)=>arr(pats).some(p=>likeRe(p).test(k));
-const KNOWN_ALL=new Set(DATA.knownNames); // всё, что знают основы NeverSink всех пресетов
+const KNOWN_ALL=new Set(DATA.knownNames);
+const NSD_SET=new Set(DATA.nsDecides||[]),PRICE_OF=new Map(ALL_ITEMS.filter(i=>i.price!=null).map(i=>[i.name,+i.price]));
+function lightOn(n,lx,ex){return lx<=0||(PRICE_OF.has(n)&&PRICE_OF.get(n)*ex>=lx);} // мягкие уровни: подсветка без тира от цены (ex)
+ // всё, что знают основы NeverSink всех пресетов
 const BASES={[DATA.defaultPreset]:DATA.baseText};
 async function baseTextOf(id){if(BASES[id]!=null)return BASES[id];const gz=DATA.basesGz[id];if(!gz)return DATA.baseText;
   if(!window.DecompressionStream)throw new Error('Этот браузер не умеет распаковать основу NeverSink — обнови Chrome / Edge / Firefox или выбери строгость Very-strict');
@@ -515,9 +538,10 @@ async function buildFilter(){
   sb.push('#===============================================================================',`# ${fname} - built ${new Date().toLocaleString('ru')} with the SkuffDXB filter maker`,`# Base: ${baseName} (NeverSink's filter, FilterBlade.xyz), preset: ${P.label}`,'#===============================================================================','');
   // 1) свои звуки на предметы
   for(const name of Object.keys(itemFile).sort())for(const c of condLines([name]))sb.push(styleBlock(T[name],`Show # ${T[name]} personal sound: ${name}`,c,itemFile[name]));
-  // 2) тиры
+  // 2) тиры (на самых строгих уровнях младшие тиры без подсветки — presets.json -> Plain)
+  const PLAIN=new Set(P.Plain||[]);
   const counts={};for(const t of TIERS){const names=Object.keys(T).filter(n=>T[n]===t&&!itemFile[n]);counts[t]=Object.keys(T).filter(n=>T[n]===t).length;
-    for(const c of condLines(names))sb.push(styleBlock(t,`Show # tier ${t}`,c,slotFile[t]));}
+    for(const c of condLines(names))sb.push(PLAIN.has(t)?`Show # tier ${t}: plain at ${P.label}\r\n${c}\r\n\tSetFontSize 32\r\n\tDisableDropSound True\r\n`:styleBlock(t,`Show # tier ${t}`,c,slotFile[t]));}
   // 2б) базы для крафта
   const blocks=parseBase(baseText);let craftN=0;const craftBases=new Set(),craftSeen=new Set();
   if(arr(S.CraftBases).length){const ct='BASE';for(const b of blocks){if(!b.key||!testKey(b.key,S.CraftBases)||!/^Show/.test(b.head))continue;
@@ -556,11 +580,27 @@ async function buildFilter(){
   if(mid.length)sb.push(`Show # uniques: worth >= ${U.ShowMinChaos} chaos - shown quietly\r\n\tRarity Unique\r\n\tBaseType == ${quoteList(mid)}\r\n\tSetFontSize 38\r\n\tSetTextColor ${U.Text} 255\r\n\tSetBorderColor ${U.Border} 255\r\n\tSetBackgroundColor ${U.Background} 160\r\n\tDisableDropSound True\r\n`);
   const lowLabel=showThr<thr?`${U.ShowMinChaos} chaos`:`${thr} div`;
   if(U.HideCheaper&&low.length)sb.push(`Hide # uniques: every unique on these bases is cheaper than ${lowLabel}\r\n\tRarity Unique\r\n\tBaseType == ${quoteList(low)}\r\n`);
+  // 3б) автонастройка для кампании (data\campaign.json) — так же в engine\build.ps1
+  const CP=S.Campaign||{};if(CP.Class&&(CP.Types||[]).length){const CJ=DATA.campaign,sel=new Set(CP.Types),ma=CJ.maxArea|0,grp=id=>CJ.groups.find(g=>g.id===id).types;
+    const rareSt=`\tSetFontSize 40\r\n\tSetTextColor 255 220 140 255\r\n\tSetBorderColor 216 179 106 255\r\n\tSetBackgroundColor 40 32 20 230\r\n\tMinimapIcon 2 Yellow Diamond`,normSt=`\tSetFontSize 36\r\n\tSetBorderColor 140 120 90 255\r\n\tSetBackgroundColor 25 21 16 200`;
+    const wcls=[...grp('weapons'),...grp('offhand')].filter(t=>sel.has(t.id)).map(t=>t.class);
+    if(wcls.length){sb.push(`Show # campaign: rare weapons and off-hands\r\n\tRarity Rare\r\n\tClass == ${quoteList(wcls)}\r\n\tAreaLevel <= ${ma}\r\n${rareSt}\r\n`);
+      sb.push(`Show # campaign: normal and magic weapons and off-hands\r\n\tRarity Normal Magic\r\n\tClass == ${quoteList(wcls)}\r\n\tAreaLevel <= ${ma}\r\n${normSt}\r\n`);}
+    const acls=quoteList(CJ.armourClasses);
+    for(const t of grp('armour'))if(sel.has(t.id)){const def=t.defense.map(d=>'\t'+d).join('\r\n');
+      sb.push(`Show # campaign: rare armour ${t.id}\r\n\tRarity Rare\r\n\tClass == ${acls}\r\n${def}\r\n\tAreaLevel <= ${ma}\r\n${rareSt}\r\n`);
+      sb.push(`Show # campaign: normal and magic armour ${t.id}\r\n\tRarity Normal Magic\r\n\tClass == ${acls}\r\n${def}\r\n\tAreaLevel <= ${ma}\r\n${normSt}\r\n`);}
+    const gcls=quoteList(CJ.gearClasses);
+    for(const t of grp('vendor'))if(sel.has(t.id))sb.push(`Show # campaign: vendor ${t.id}\r\n\tRarity ${t.rarity}\r\n\tClass == ${gcls}\r\n\tAreaLevel <= ${t.maxArea|0}\r\n\tSetFontSize 32\r\n\tSetBackgroundColor 35 35 35 200\r\n`);}
   // 4) валюта без тира
   const NSD=new Set(DATA.nsDecides||[]);const untiered=DATA.catalog.filter(n=>!T[n]&&!NSD.has(n)); // новые из Uber-strict без тира решает NeverSink
   const KNOWN=KNOWN_ALL;
   const untieredOut=untiered.filter(n=>KNOWN.has(getMatch(n).base)); // незнакомое игре название ломает весь фильтр
   if(S.Untiered!=='base'&&untieredOut.length)for(const c of condLines(untieredOut))sb.push(S.Untiered==='hide'?`Hide # no tier\r\n${c}\r\n`:`Show # no tier: plain\r\n${c}\r\n\tSetFontSize 32\r\n\tDisableDropSound True\r\n`);
+  // 4а) мягкие уровни (presets.json -> LightFromEx): без тира от этой цены — простая подсветка в цветах B, без звука
+  if(P.LightFromEx!=null&&untieredOut.length){const lx=+P.LightFromEx,ex=+DATA.exPerDiv,b=S.Tiers.B;
+    const ln=untieredOut.filter(n=>lightOn(n,lx,ex));
+    if(ln.length)for(const c of condLines(ln))sb.push(`Show # no tier: light at ${P.label} (from ${lx} ex)\r\n${c}\r\n\tSetFontSize 36\r\n\tSetTextColor ${b.Text} 255\r\n\tSetBorderColor ${b.Border} 255\r\n\tSetBackgroundColor ${b.Background} 120\r\n\tDisableDropSound True\r\n`);}
   // 4б) золото
   if((+S.GoldMinStack|0)>0)sb.push(`Hide # gold: piles smaller than ${S.GoldMinStack|0}\r\n\tBaseType == "Gold"\r\n\tStackSize < ${S.GoldMinStack|0}\r\n`);
   // 5) основа
@@ -616,7 +656,31 @@ $('#buildBtn').onclick=()=>showTab('build');
 
 function showTab(t){$$('nav button').forEach(b=>b.classList.toggle('on',b.dataset.tab===t));$$('.pane').forEach(p=>p.classList.toggle('on',p.id==='pane-'+t));scrollTo(0,0);}
 $$('nav button').forEach(b=>b.onclick=()=>showTab(b.dataset.tab));
-function renderAll(){renderHeader();renderBrush();renderItems();renderStyles();renderRules();}
+// ---------- автонастройка для кампании (data\campaign.json, картинки data\icons\campaign) ----------
+const CJ=DATA.campaign,CIMG=DATA.campaignImg||{},cl=id=>CJ.classes.find(c=>c.id===id),tl=x=>LANG==='en'?x.label:x.ru;
+let aaSel=null,aaOn=new Set();
+function renderAA(){const cp=S.Campaign||{},c=cp.Class&&cl(cp.Class),n=(cp.Types||[]).length;
+  const pics=(c?[c]:CJ.classes.slice(0,4)).map(x=>`<img src="${CIMG[x.img]}" alt="">`).join('');
+  const sub=c?(LANG==='en'?`Campaign: ${n} item types are shown until maps. Click to change.`:`Кампания: показываются выбранные типы предметов (${n}), пока не начались карты. Нажми, чтобы изменить.`)
+    :(LANG==='en'?'Campaign: pick your class and the filter shows its weapons and armour until maps':'Кампания: выбери класс, и фильтр покажет его оружие и броню, пока не начались карты');
+  $('#aaBox').innerHTML=`<button id="aaBtn" type="button"><span class="ic">${pics}</span><span class="grow"><b>${LANG==='en'?'Auto-adjust':'Автонастройка'}${c?': '+esc(tl(c)):''}</b><br><span class="hint">${sub}</span></span>${c?`<span class="aa-off" id="aaOff">${LANG==='en'?'Turn off':'Выключить'}</span>`:''}</button>`;
+  $('#aaBtn').onclick=e=>{if(e.target.id==='aaOff'){S.Campaign={Class:'',Types:[]};persist();renderAA();toast(LANG==='en'?'Auto-adjust is off':'Автонастройка выключена');return;}
+    if(c){aaSel=c.id;aaOn=new Set(cp.Types);aaTypes();}else aaClasses();};}
+function aaShow(html){const m=$('#aaModal');m.innerHTML=`<div class="aa-md">${html}</div>`;m.hidden=false;}
+function aaClose(){$('#aaModal').hidden=true;}
+$('#aaModal').onclick=e=>{if(e.target.id==='aaModal')aaClose();};
+function aaClasses(){aaShow(`<div class="aa-hd"><b>${LANG==='en'?'Auto-adjust: campaign':'Автонастройка: кампания'}</b><span class="grow"></span><button id="aaX">${LANG==='en'?'Cancel':'Отмена'}</button></div><div class="hint" style="margin-bottom:10px">${LANG==='en'?'Pick your class':'Выбери класс'}</div><div class="aa-cls">${CJ.classes.map(c=>`<div class="aa-c" data-c="${c.id}"><img src="${CIMG[c.img]}" alt="">${esc(tl(c))}</div>`).join('')}</div>`);
+  $('#aaX').onclick=aaClose;$$('#aaModal .aa-c').forEach(e=>e.onclick=()=>{aaSel=e.dataset.c;aaOn=new Set([...cl(aaSel).types,...CJ.vendorDefault]);aaTypes();});}
+function aaTypes(){const c=cl(aaSel);
+  aaShow(`<div class="aa-hd"><img src="${CIMG[c.img]}" alt="" style="width:48px;height:48px;border-radius:6px"><b>${LANG==='en'?'Auto-adjust':'Автонастройка'}: ${esc(tl(c))}</b><span class="grow"></span><button id="aaBack">← ${LANG==='en'?'Classes':'Классы'}</button><button id="aaX">${LANG==='en'?'Cancel':'Отмена'}</button></div>
+  <div class="hint">${LANG==='en'?`Lit up: what a ${c.label} usually uses. Click to add or remove. Works in the campaign only (area level up to ${CJ.maxArea}).`:`Подсвечено то, что обычно носит ${c.ru.toLowerCase()}. Нажми, чтобы добавить или убрать. Работает только в кампании (уровень зоны до ${CJ.maxArea}).`}</div>
+  ${CJ.groups.map(g=>`<div class="aa-g"><h3>${esc(tl(g))}</h3><div class="aa-ts">${g.types.map(t=>`<div class="aa-t${aaOn.has(t.id)?' on':''}" data-t="${t.id}"><img src="${CIMG[t.img]}" alt="">${esc(tl(t))}</div>`).join('')}</div></div>`).join('')}
+  <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:14px"><button id="aaOk" class="primary">${LANG==='en'?'Apply':'Применить'}</button></div>`);
+  $('#aaBack').onclick=aaClasses;$('#aaX').onclick=aaClose;
+  $$('#aaModal .aa-t').forEach(e=>e.onclick=()=>{const k=e.dataset.t;aaOn.has(k)?aaOn.delete(k):aaOn.add(k);e.classList.toggle('on');});
+  $('#aaOk').onclick=()=>{const order=CJ.groups.flatMap(g=>g.types.map(t=>t.id));S.Campaign={Class:aaSel,Types:order.filter(id=>aaOn.has(id))};persist();aaClose();renderAA();
+    toast(LANG==='en'?`Auto-adjust: ${c.label}, ${S.Campaign.Types.length} item types. Download the filter again.`:`Автонастройка: ${c.ru}, типов предметов: ${S.Campaign.Types.length}. Скачай фильтр заново.`,6000);};}
+function renderAll(){renderAA();renderHeader();renderBrush();renderItems();renderStyles();renderRules();}
 $('#priceInfo').textContent=`Цены: ${DATA.league}, ${DATA.date}.`;$('#pinfo').textContent=`${DATA.league}, ${DATA.date}; уники — ${DATA.uniques.date}`;
 renderAll();
 idbOpen().then(async db=>{idb=db;await idbAll();renderStyles();});

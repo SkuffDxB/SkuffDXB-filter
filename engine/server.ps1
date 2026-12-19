@@ -53,6 +53,10 @@ function Render-Settings($s) {
     # «SkuffDXB filter v0.1 Very-strict.filter». '' — без пресета, основа из BaseFilter, имя без типа.
     Preset = $(Q $s.Preset)
 
+    # АВТОНАСТРОЙКА ДЛЯ КАМПАНИИ (конструктор: «Предметы» → «Автонастройка»): класс и типы предметов из data\campaign.json.
+    # Показывает оружие, броню и вещи на продажу, пока не начались карты. Class = '' — выключено.
+    Campaign = @{ Class = $(Q $s.Campaign.Class); Types = @($((@($s.Campaign.Types) | Where-Object { $_ } | ForEach-Object { Q $_ }) -join ', ')) }
+
     # Фильтр-основа, если пресета нет (Preset = ''). Ищется в папке data, потом в папке игры.
     BaseFilter = $(Q $s.BaseFilter)
 

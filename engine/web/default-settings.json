@@ -101,6 +101,7 @@
                     "SSSMinPrice":  100
                 },
     "Preset":  "very-strict",
+    "Campaign":  {"Class": "", "Types": []},
     "BaseFilter":  "NeverSink uber-strict.filter",
     "CraftNormalLevel":  81,
     "KeepFromBase":  [
