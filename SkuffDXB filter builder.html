@@ -4,6 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SkuffDXB filter — конструктор лут-фильтра PoE2</title>
+<meta name="description" content="Строгий лут-фильтр PoE2 с мемными звуками · Strict PoE2 loot filter with meme sounds. Конструктор в браузере (RU/EN), цены с poe.ninja каждый день.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SkuffDXB filter">
+<meta property="og:title" content="SkuffDXB filter — Path of Exile 2 loot filter">
+<meta property="og:description" content="Строгий лут-фильтр PoE2 с мемными звуками · Strict PoE2 loot filter with meme sounds. Конструктор в браузере (RU/EN), цены с poe.ninja каждый день.">
+<meta property="og:url" content="https://skuffdxb.github.io/SkuffDXB-filter/">
+<meta property="og:image" content="https://skuffdxb.github.io/SkuffDXB-filter/assets/preview.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://skuffdxb.github.io/SkuffDXB-filter/assets/preview.png">
+<meta name="theme-color" content="#ffec00">
 <style>
 :root{--bg:#0f0d0b;--panel:#1a1713;--panel2:#231f1a;--line:#3a332a;--txt:#e9e0d2;--dim:#9c8f7c;--gold:#d8b36a;--ok:#6fd38a;--bad:#ff6b6b}
 *{box-sizing:border-box}
@@ -18,6 +30,7 @@ select,input[type=text],input[type=number]{background:#0c0b09;border:1px solid v
 input[type=color]{width:42px;height:30px;border:1px solid var(--line);border-radius:5px;background:none;padding:1px;cursor:pointer}
 header{position:sticky;top:0;z-index:20;background:linear-gradient(#1d1915,#14110e);border-bottom:1px solid var(--line);padding:10px 18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 header h1{margin:0;font-size:19px;color:var(--gold);letter-spacing:.5px;white-space:nowrap}
+#twitchLink{background:#9146ff;color:#fff;text-decoration:none;font-weight:700;padding:7px 12px;border-radius:6px;white-space:nowrap}#twitchLink:hover{background:#a970ff}
 header h1 small{color:var(--dim);font-weight:400;font-size:12px;margin-left:6px}
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav button{background:none;border-color:transparent}
@@ -85,6 +98,7 @@ ol.steps{margin:6px 0 0;padding-left:20px}ol.steps li{margin:4px 0}
     <button data-tab="build">Скачать фильтр</button>
   </nav>
   <div class="grow"></div>
+  <a id="twitchLink" href="https://www.twitch.tv/skuffdxbgaming" target="_blank" rel="noopener" title="twitch.tv/skuffdxbgaming">📺 Twitch</a>
   <button id="langBtn"></button>
   <button id="mySndBtn">🎵 Загрузить свои звуки</button>
   <button id="buildBtn" class="primary">Скачать фильтр ▶</button>

@@ -1,5 +1,7 @@
 # SkuffDXB filter — Path of Exile 2 loot filter
 
+[![SkuffDXB filter](assets/preview.png)](https://skuffdxb.github.io/SkuffDXB-filter/)
+
 **[🇬🇧 English](#english) · [🇷🇺 Русский](#русский)**
 
 ---
@@ -28,6 +30,10 @@ A strict Path of Exile 2 loot filter built on top of NeverSink's Uber-strict fil
 **Prices update themselves every day** from [poe.ninja](https://poe.ninja) (a GitHub Action, no manual work): the builder link and the download always have today's prices. Only prices change — the tier picks stay as they are.
 
 No sound in game? Check *Options → Audio*: master, effects and *Item Filter* volume. The installer writes `install-log.txt` with everything it did.
+
+### 📺 Twitch — [twitch.tv/skuffdxbgaming](https://www.twitch.tv/skuffdxbgaming)
+
+The filter is made by **Skuff**: Path of Exile 2 streams every evening, playing from Dubai. Watch it in action, ask questions about the filter or suggest what to add — **[come to the stream](https://www.twitch.tv/skuffdxbgaming)**.
 
 ### What the filter does
 
@@ -65,6 +71,10 @@ Prices: [poe.ninja](https://poe.ninja). Base filter: [NeverSink's filter](https:
 **Цены обновляются сами каждый день** с [poe.ninja](https://poe.ninja) (GitHub Action, без ручной работы): по ссылке на конструктор и в архиве всегда сегодняшние цены. Меняются только цены — разметка тиров остаётся как есть.
 
 Нет звуков в игре? Проверь *Options → Audio*: общая громкость, эффекты и *Item Filter*. Установщик пишет отчёт `install-log.txt`.
+
+### 📺 Twitch — [twitch.tv/skuffdxbgaming](https://www.twitch.tv/skuffdxbgaming)
+
+Фильтр делает **Skuff**: стримы Path of Exile 2 каждый вечер, играю из Дубая. Заходи посмотреть фильтр в деле, спросить или предложить, что добавить — **[на стрим](https://www.twitch.tv/skuffdxbgaming)**.
 
 ### Что делает фильтр
 
