@@ -2,7 +2,7 @@
  "league": "Conquerors of Wraeclast",
  "date": "2026-12-19",
  "note": "price — в Divine Orb, по poe.ninja",
- "chaosPerDiv": 19.52,
+ "chaosPerDiv": 19.32,
  "items": [
   {
    "name": "Runeseeker's Call",
@@ -1457,16 +1457,16 @@
    "base": "Maji Platemail",
    "filterBase": "Maji Platemail",
    "type": "UniqueArmours",
-   "price": 41.0,
-   "listings": 275
+   "price": 53.0,
+   "listings": 326
   },
   {
    "name": "The Fallen Formation",
    "base": "Lamellar Mail",
    "filterBase": "Lamellar Mail",
    "type": "UniqueArmours",
-   "price": 26.0,
-   "listings": 394
+   "price": 22.0,
+   "listings": 616
   },
   {
    "name": "Tabula Rasa",
@@ -1497,8 +1497,8 @@
    "base": "Grand Manchettes",
    "filterBase": "Grand Manchettes",
    "type": "UniqueArmours",
-   "price": 13.0,
-   "listings": 196
+   "price": 13.63,
+   "listings": 210
   },
   {
    "name": "The Vertex",
@@ -1597,6 +1597,14 @@
    "listings": 2
   },
   {
+   "name": "The Wanderer",
+   "base": "Leather Vest",
+   "filterBase": "Leather Vest",
+   "type": "UniqueArmours",
+   "price": 3.1,
+   "listings": 118
+  },
+  {
    "name": "Sandstorm Visage",
    "base": "Chain Tiara",
    "filterBase": "Chain Tiara",
@@ -1610,7 +1618,7 @@
    "filterBase": "Grand Regalia",
    "type": "UniqueArmours",
    "price": 3.0,
-   "listings": 1262
+   "listings": 1653
   },
   {
    "name": "Constricting Command",
@@ -1635,14 +1643,6 @@
    "type": "UniqueArmours",
    "price": 3.0,
    "listings": 9
-  },
-  {
-   "name": "Cadiro's Gambit",
-   "base": "Primed Quiver",
-   "filterBase": "Primed Quiver",
-   "type": "UniqueArmours",
-   "price": 2.39,
-   "listings": 832
   },
   {
    "name": "Sierran Inheritance",
@@ -1682,7 +1682,7 @@
    "filterBase": "Ornate Gauntlets",
    "type": "UniqueArmours",
    "price": 2.0,
-   "listings": 95
+   "listings": 114
   },
   {
    "name": "Myris Uxor",
@@ -1741,22 +1741,6 @@
    "listings": 8
   },
   {
-   "name": "The Wanderer",
-   "base": "Leather Vest",
-   "filterBase": "Leather Vest",
-   "type": "UniqueArmours",
-   "price": 1.83,
-   "listings": 359
-  },
-  {
-   "name": "Prism Guardian",
-   "base": "Intricate Crest Shield",
-   "filterBase": "Intricate Crest Shield",
-   "type": "UniqueArmours",
-   "price": 1.63,
-   "listings": 1579
-  },
-  {
    "name": "Hand of Wisdom and Action",
    "base": "Runemastered Spiral Wraps",
    "filterBase": "Spiral Wraps",
@@ -1813,6 +1797,14 @@
    "listings": 59
   },
   {
+   "name": "Prism Guardian",
+   "base": "Intricate Crest Shield",
+   "filterBase": "Intricate Crest Shield",
+   "type": "UniqueArmours",
+   "price": 1.27,
+   "listings": 1917
+  },
+  {
    "name": "Seven-League Step",
    "base": "Featherweight Boots",
    "filterBase": "Featherweight Boots",
@@ -1851,6 +1843,14 @@
    "type": "UniqueArmours",
    "price": 1.03,
    "listings": 4
+  },
+  {
+   "name": "Cadiro's Gambit",
+   "base": "Primed Quiver",
+   "filterBase": "Primed Quiver",
+   "type": "UniqueArmours",
+   "price": 1.02,
+   "listings": 1146
   },
   {
    "name": "Arvil's Wheel",
@@ -1994,7 +1994,7 @@
    "filterBase": "Ornate Ringmail",
    "type": "UniqueArmours",
    "price": 1.0,
-   "listings": 805
+   "listings": 965
   },
   {
    "name": "Irongrasp",
@@ -2109,14 +2109,6 @@
    "listings": 8
   },
   {
-   "name": "Hateforge",
-   "base": "Moulded Mitts",
-   "filterBase": "Moulded Mitts",
-   "type": "UniqueArmours",
-   "price": 0.763,
-   "listings": 357
-  },
-  {
    "name": "Deathblow",
    "base": "Runemastered Doubled Gauntlets",
    "filterBase": "Doubled Gauntlets",
@@ -2157,12 +2149,12 @@
    "listings": 9
   },
   {
-   "name": "Alpha's Howl",
-   "base": "Plumed Cap",
-   "filterBase": "Plumed Cap",
+   "name": "The Hallowed Monarch",
+   "base": "Lavish Crown",
+   "filterBase": "Lavish Crown",
    "type": "UniqueArmours",
    "price": 0.763,
-   "listings": 1917
+   "listings": 1744
   },
   {
    "name": "Lightning Coil",
@@ -2245,14 +2237,6 @@
    "listings": 1
   },
   {
-   "name": "The Hallowed Monarch",
-   "base": "Lavish Crown",
-   "filterBase": "Lavish Crown",
-   "type": "UniqueArmours",
-   "price": 0.611,
-   "listings": 1848
-  },
-  {
    "name": "Blackbraid",
    "base": "Runeforged Fur Plate",
    "filterBase": "Fur Plate",
@@ -2317,14 +2301,6 @@
    "listings": 2
   },
   {
-   "name": "Tabula Rasa",
-   "base": "Garment",
-   "filterBase": "Garment",
-   "type": "UniqueArmours",
-   "price": 0.509,
-   "listings": 175
-  },
-  {
    "name": "Belly of the Beast",
    "base": "Runemastered Explorer Armour",
    "filterBase": "Explorer Armour",
@@ -2379,6 +2355,22 @@
    "type": "UniqueArmours",
    "price": 0.509,
    "listings": 3244
+  },
+  {
+   "name": "Tabula Rasa",
+   "base": "Garment",
+   "filterBase": "Garment",
+   "type": "UniqueArmours",
+   "price": 0.509,
+   "listings": 176
+  },
+  {
+   "name": "Alpha's Howl",
+   "base": "Plumed Cap",
+   "filterBase": "Plumed Cap",
+   "type": "UniqueArmours",
+   "price": 0.509,
+   "listings": 2385
   },
   {
    "name": "Bushwhack",
@@ -2453,6 +2445,14 @@
    "listings": 1726
   },
   {
+   "name": "Zerphi's Serape",
+   "base": "Reckoner Jacket",
+   "filterBase": "Reckoner Jacket",
+   "type": "UniqueArmours",
+   "price": 0.407,
+   "listings": 855
+  },
+  {
    "name": "Threaded Light",
    "base": "Runemastered Woven Focus",
    "filterBase": "Woven Focus",
@@ -2517,14 +2517,6 @@
    "listings": 10
   },
   {
-   "name": "Irongrasp",
-   "base": "Knight Armour",
-   "filterBase": "Knight Armour",
-   "type": "UniqueArmours",
-   "price": 0.351,
-   "listings": 322
-  },
-  {
    "name": "The Knight-errant",
    "base": "Runemastered Mail Sabatons",
    "filterBase": "Mail Sabatons",
@@ -2571,6 +2563,14 @@
    "type": "UniqueArmours",
    "price": 0.305,
    "listings": 1129
+  },
+  {
+   "name": "Irongrasp",
+   "base": "Knight Armour",
+   "filterBase": "Knight Armour",
+   "type": "UniqueArmours",
+   "price": 0.305,
+   "listings": 607
   },
   {
    "name": "Dustbloom",
@@ -2717,6 +2717,14 @@
    "listings": 1332
   },
   {
+   "name": "Hateforge",
+   "base": "Moulded Mitts",
+   "filterBase": "Moulded Mitts",
+   "type": "UniqueArmours",
+   "price": 0.254,
+   "listings": 467
+  },
+  {
    "name": "Painter's Servant",
    "base": "Runemastered Torn Gloves",
    "filterBase": "Torn Gloves",
@@ -2837,14 +2845,6 @@
    "listings": 33
   },
   {
-   "name": "Zerphi's Serape",
-   "base": "Reckoner Jacket",
-   "filterBase": "Reckoner Jacket",
-   "type": "UniqueArmours",
-   "price": 0.204,
-   "listings": 1018
-  },
-  {
    "name": "Sunsplinter",
    "base": "Array Buckler",
    "filterBase": "Array Buckler",
@@ -2859,6 +2859,14 @@
    "type": "UniqueArmours",
    "price": 0.203,
    "listings": 305
+  },
+  {
+   "name": "Essentia Sanguis",
+   "base": "Furtive Wraps",
+   "filterBase": "Furtive Wraps",
+   "type": "UniqueArmours",
+   "price": 0.203,
+   "listings": 1681
   },
   {
    "name": "Keeper of the Arc",
@@ -2907,14 +2915,6 @@
    "type": "UniqueArmours",
    "price": 0.154,
    "listings": 9
-  },
-  {
-   "name": "Cornathaum",
-   "base": "Heavy Crown",
-   "filterBase": "Heavy Crown",
-   "type": "UniqueArmours",
-   "price": 0.153,
-   "listings": 478
   },
   {
    "name": "Treefingers",
@@ -3061,30 +3061,6 @@
    "listings": 2
   },
   {
-   "name": "Essentia Sanguis",
-   "base": "Furtive Wraps",
-   "filterBase": "Furtive Wraps",
-   "type": "UniqueArmours",
-   "price": 0.102,
-   "listings": 1784
-  },
-  {
-   "name": "Skin of the Loyal",
-   "base": "Garment",
-   "filterBase": "Garment",
-   "type": "UniqueArmours",
-   "price": 0.102,
-   "listings": 235
-  },
-  {
-   "name": "Perfidy",
-   "base": "Knight Armour",
-   "filterBase": "Knight Armour",
-   "type": "UniqueArmours",
-   "price": 0.102,
-   "listings": 1224
-  },
-  {
    "name": "Hand of Wisdom and Action",
    "base": "Spiral Wraps",
    "filterBase": "Spiral Wraps",
@@ -3117,28 +3093,12 @@
    "listings": 1558
   },
   {
-   "name": "Bones of Ullr",
-   "base": "Lattice Sandals",
-   "filterBase": "Lattice Sandals",
-   "type": "UniqueArmours",
-   "price": 0.102,
-   "listings": 7811
-  },
-  {
    "name": "The Prisoner's Manacles",
    "base": "Runemastered Verisium Cuffs",
    "filterBase": "Verisium Cuffs",
    "type": "UniqueArmours",
    "price": 0.102,
    "listings": 20
-  },
-  {
-   "name": "Nightfall",
-   "base": "Glacial Fortress",
-   "filterBase": "Glacial Fortress",
-   "type": "UniqueArmours",
-   "price": 0.102,
-   "listings": 672
   },
   {
    "name": "Necromantle",
@@ -3165,6 +3125,38 @@
    "listings": 2606
   },
   {
+   "name": "Skin of the Loyal",
+   "base": "Garment",
+   "filterBase": "Garment",
+   "type": "UniqueArmours",
+   "price": 0.102,
+   "listings": 250
+  },
+  {
+   "name": "Cornathaum",
+   "base": "Heavy Crown",
+   "filterBase": "Heavy Crown",
+   "type": "UniqueArmours",
+   "price": 0.102,
+   "listings": 596
+  },
+  {
+   "name": "Perfidy",
+   "base": "Knight Armour",
+   "filterBase": "Knight Armour",
+   "type": "UniqueArmours",
+   "price": 0.102,
+   "listings": 1539
+  },
+  {
+   "name": "Nightfall",
+   "base": "Glacial Fortress",
+   "filterBase": "Glacial Fortress",
+   "type": "UniqueArmours",
+   "price": 0.102,
+   "listings": 738
+  },
+  {
    "name": "Hyrri's Ire",
    "base": "Adorned Coat",
    "filterBase": "Adorned Coat",
@@ -3179,6 +3171,14 @@
    "type": "UniqueArmours",
    "price": 0.102,
    "listings": 1197
+  },
+  {
+   "name": "Blackbraid",
+   "base": "Fur Plate",
+   "filterBase": "Fur Plate",
+   "type": "UniqueArmours",
+   "price": 0.097,
+   "listings": 1447
   },
   {
    "name": "Glimpse of Chaos",
@@ -3245,102 +3245,6 @@
    "listings": 12
   },
   {
-   "name": "Maligaro's Virtuosity",
-   "base": "Fine Bracers",
-   "filterBase": "Fine Bracers",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 1413
-  },
-  {
-   "name": "Blackbraid",
-   "base": "Fur Plate",
-   "filterBase": "Fur Plate",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 1180
-  },
-  {
-   "name": "Plaguefinger",
-   "base": "Gauze Wraps",
-   "filterBase": "Gauze Wraps",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 3002
-  },
-  {
-   "name": "Ab Aeterno",
-   "base": "Grand Cuisses",
-   "filterBase": "Grand Cuisses",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 127
-  },
-  {
-   "name": "Solus Ipse",
-   "base": "Grand Visage",
-   "filterBase": "Grand Visage",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 255
-  },
-  {
-   "name": "Redblade Banner",
-   "base": "Heraldric Tower Shield",
-   "filterBase": "Heraldric Tower Shield",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 3003
-  },
-  {
-   "name": "The Coming Calamity",
-   "base": "Heroic Armour",
-   "filterBase": "Heroic Armour",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 4522
-  },
-  {
-   "name": "Crown of the Victor",
-   "base": "Iron Crown",
-   "filterBase": "Iron Crown",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 698
-  },
-  {
-   "name": "Scold's Bridle",
-   "base": "Jade Tiara",
-   "filterBase": "Jade Tiara",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 1623
-  },
-  {
-   "name": "Aurseize",
-   "base": "Layered Gauntlets",
-   "filterBase": "Layered Gauntlets",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 955
-  },
-  {
-   "name": "Atziri's Acuity",
-   "base": "Moulded Mitts",
-   "filterBase": "Moulded Mitts",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 1885
-  },
-  {
-   "name": "Drillneck",
-   "base": "Penetrating Quiver",
-   "filterBase": "Penetrating Quiver",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 8009
-  },
-  {
    "name": "The Lethal Draw",
    "base": "Sacral Quiver",
    "filterBase": "Sacral Quiver",
@@ -3403,14 +3307,6 @@
    "type": "UniqueArmours",
    "price": 0.051,
    "listings": 1186
-  },
-  {
-   "name": "Forgotten Warden",
-   "base": "Primal Markings",
-   "filterBase": "Primal Markings",
-   "type": "UniqueArmours",
-   "price": 0.051,
-   "listings": 8768
   },
   {
    "name": "Eyes of the Runefather",
@@ -3501,6 +3397,94 @@
    "listings": 3761
   },
   {
+   "name": "Maligaro's Virtuosity",
+   "base": "Fine Bracers",
+   "filterBase": "Fine Bracers",
+   "type": "UniqueArmours",
+   "price": 0.051,
+   "listings": 1526
+  },
+  {
+   "name": "Plaguefinger",
+   "base": "Gauze Wraps",
+   "filterBase": "Gauze Wraps",
+   "type": "UniqueArmours",
+   "price": 0.051,
+   "listings": 3633
+  },
+  {
+   "name": "Ab Aeterno",
+   "base": "Grand Cuisses",
+   "filterBase": "Grand Cuisses",
+   "type": "UniqueArmours",
+   "price": 0.051,
+   "listings": 162
+  },
+  {
+   "name": "Solus Ipse",
+   "base": "Grand Visage",
+   "filterBase": "Grand Visage",
+   "type": "UniqueArmours",
+   "price": 0.051,
+   "listings": 292
+  },
+  {
+   "name": "Arvil's Wheel",
+   "base": "Hardwood Targe",
+   "filterBase": "Hardwood Targe",
+   "type": "UniqueArmours",
+   "price": 0.051,
+   "listings": 6816
+  },
+  {
+   "name": "Redblade Banner",
+   "base": "Heraldric Tower Shield",
+   "filterBase": "Heraldric Tower Shield",
+   "type": "UniqueArmours",
+   "price": 0.051,
+   "listings": 3016
+  },
+  {
+   "name": "The Coming Calamity",
+   "base": "Heroic Armour",
+   "filterBase": "Heroic Armour",
+   "type": "UniqueArmours",
+   "price": 0.051,
+   "listings": 5420
+  },
+  {
+   "name": "Crown of the Victor",
+   "base": "Iron Crown",
+   "filterBase": "Iron Crown",
+   "type": "UniqueArmours",
+   "price": 0.051,
+   "listings": 903
+  },
+  {
+   "name": "Radiant Grief",
+   "base": "Lace Hood",
+   "filterBase": "Lace Hood",
+   "type": "UniqueArmours",
+   "price": 0.051,
+   "listings": 5831
+  },
+  {
+   "name": "Atziri's Acuity",
+   "base": "Moulded Mitts",
+   "filterBase": "Moulded Mitts",
+   "type": "UniqueArmours",
+   "price": 0.051,
+   "listings": 1923
+  },
+  {
+   "name": "Bones of Ullr",
+   "base": "Lattice Sandals",
+   "filterBase": "Lattice Sandals",
+   "type": "UniqueArmours",
+   "price": 0.051,
+   "listings": 8308
+  },
+  {
    "name": "Decree of Flight",
    "base": "Ancient Leggings",
    "filterBase": "Ancient Leggings",
@@ -3533,6 +3517,14 @@
    "listings": 1
   },
   {
+   "name": "Forgotten Warden",
+   "base": "Primal Markings",
+   "filterBase": "Primal Markings",
+   "type": "UniqueArmours",
+   "price": 0.048,
+   "listings": 10000
+  },
+  {
    "name": "Wandering Reliquary",
    "base": "Runemastered Steel Plate",
    "filterBase": "Steel Plate",
@@ -3557,28 +3549,12 @@
    "listings": 6205
   },
   {
-   "name": "Abyssus",
-   "base": "Goliath Greathelm",
-   "filterBase": "Goliath Greathelm",
-   "type": "UniqueArmours",
-   "price": 0.019,
-   "listings": 3376
-  },
-  {
    "name": "The Covenant",
    "base": "Altar Robe",
    "filterBase": "Altar Robe",
    "type": "UniqueArmours",
    "price": 0.018,
    "listings": 871
-  },
-  {
-   "name": "Arvil's Wheel",
-   "base": "Hardwood Targe",
-   "filterBase": "Hardwood Targe",
-   "type": "UniqueArmours",
-   "price": 0.015,
-   "listings": 6115
   },
   {
    "name": "Doryani's Prototype",
@@ -3621,44 +3597,28 @@
    "listings": 2513
   },
   {
-   "name": "Blueflame Bracers",
-   "base": "Goldcast Cuffs",
-   "filterBase": "Goldcast Cuffs",
-   "type": "UniqueArmours",
-   "price": 0.012,
-   "listings": 4918
-  },
-  {
-   "name": "Cloak of Defiance",
-   "base": "Havoc Raiment",
-   "filterBase": "Havoc Raiment",
-   "type": "UniqueArmours",
-   "price": 0.012,
-   "listings": 2852
-  },
-  {
    "name": "Elevore",
    "base": "Hunter Hood",
    "filterBase": "Hunter Hood",
    "type": "UniqueArmours",
-   "price": 0.012,
-   "listings": 1145
+   "price": 0.015,
+   "listings": 1177
   },
   {
-   "name": "Powertread",
-   "base": "Hunting Shoes",
-   "filterBase": "Hunting Shoes",
+   "name": "Drillneck",
+   "base": "Penetrating Quiver",
+   "filterBase": "Penetrating Quiver",
    "type": "UniqueArmours",
-   "price": 0.012,
-   "listings": 2041
+   "price": 0.015,
+   "listings": 8816
   },
   {
-   "name": "Radiant Grief",
-   "base": "Lace Hood",
-   "filterBase": "Lace Hood",
+   "name": "Abyssus",
+   "base": "Goliath Greathelm",
+   "filterBase": "Goliath Greathelm",
    "type": "UniqueArmours",
-   "price": 0.012,
-   "listings": 6959
+   "price": 0.015,
+   "listings": 3690
   },
   {
    "name": "Gravebind",
@@ -3675,14 +3635,6 @@
    "type": "UniqueArmours",
    "price": 0.012,
    "listings": 10000
-  },
-  {
-   "name": "Kaom's Roots",
-   "base": "Monument Greaves",
-   "filterBase": "Monument Greaves",
-   "type": "UniqueArmours",
-   "price": 0.012,
-   "listings": 1502
   },
   {
    "name": "Ghostmarch",
@@ -3717,6 +3669,38 @@
    "listings": 2223
   },
   {
+   "name": "Blueflame Bracers",
+   "base": "Goldcast Cuffs",
+   "filterBase": "Goldcast Cuffs",
+   "type": "UniqueArmours",
+   "price": 0.011,
+   "listings": 5102
+  },
+  {
+   "name": "Cloak of Defiance",
+   "base": "Havoc Raiment",
+   "filterBase": "Havoc Raiment",
+   "type": "UniqueArmours",
+   "price": 0.011,
+   "listings": 3190
+  },
+  {
+   "name": "Scold's Bridle",
+   "base": "Jade Tiara",
+   "filterBase": "Jade Tiara",
+   "type": "UniqueArmours",
+   "price": 0.011,
+   "listings": 2363
+  },
+  {
+   "name": "Aurseize",
+   "base": "Layered Gauntlets",
+   "filterBase": "Layered Gauntlets",
+   "type": "UniqueArmours",
+   "price": 0.011,
+   "listings": 1341
+  },
+  {
    "name": "The Auspex",
    "base": "Exquisite Vest",
    "filterBase": "Exquisite Vest",
@@ -3741,60 +3725,20 @@
    "listings": 3614
   },
   {
+   "name": "Kaom's Roots",
+   "base": "Monument Greaves",
+   "filterBase": "Monument Greaves",
+   "type": "UniqueArmours",
+   "price": 0.011,
+   "listings": 1552
+  },
+  {
    "name": "Mind of the Council",
    "base": "Death Mask",
    "filterBase": "Death Mask",
    "type": "UniqueArmours",
    "price": 0.011,
    "listings": 718
-  },
-  {
-   "name": "Leer Cast",
-   "base": "Hooded Mask",
-   "filterBase": "Hooded Mask",
-   "type": "UniqueArmours",
-   "price": 0.008,
-   "listings": 6126
-  },
-  {
-   "name": "Icetomb",
-   "base": "Mail Vestments",
-   "filterBase": "Mail Vestments",
-   "type": "UniqueArmours",
-   "price": 0.008,
-   "listings": 696
-  },
-  {
-   "name": "Veil of the Night",
-   "base": "Martyr Crown",
-   "filterBase": "Martyr Crown",
-   "type": "UniqueArmours",
-   "price": 0.008,
-   "listings": 577
-  },
-  {
-   "name": "Ashrend",
-   "base": "Pathfinder Coat",
-   "filterBase": "Pathfinder Coat",
-   "type": "UniqueArmours",
-   "price": 0.008,
-   "listings": 889
-  },
-  {
-   "name": "Enfolding Dawn",
-   "base": "Pilgrim Vestments",
-   "filterBase": "Pilgrim Vestments",
-   "type": "UniqueArmours",
-   "price": 0.008,
-   "listings": 10000
-  },
-  {
-   "name": "Voll's Protector",
-   "base": "Plated Vestments",
-   "filterBase": "Plated Vestments",
-   "type": "UniqueArmours",
-   "price": 0.008,
-   "listings": 916
   },
   {
    "name": "Jarngreipr",
@@ -3869,6 +3813,46 @@
    "listings": 3546
   },
   {
+   "name": "Powertread",
+   "base": "Hunting Shoes",
+   "filterBase": "Hunting Shoes",
+   "type": "UniqueArmours",
+   "price": 0.007,
+   "listings": 2060
+  },
+  {
+   "name": "Starkonja's Head",
+   "base": "Leatherbound Hood",
+   "filterBase": "Leatherbound Hood",
+   "type": "UniqueArmours",
+   "price": 0.007,
+   "listings": 962
+  },
+  {
+   "name": "Icetomb",
+   "base": "Mail Vestments",
+   "filterBase": "Mail Vestments",
+   "type": "UniqueArmours",
+   "price": 0.007,
+   "listings": 683
+  },
+  {
+   "name": "Ashrend",
+   "base": "Pathfinder Coat",
+   "filterBase": "Pathfinder Coat",
+   "type": "UniqueArmours",
+   "price": 0.007,
+   "listings": 898
+  },
+  {
+   "name": "Enfolding Dawn",
+   "base": "Pilgrim Vestments",
+   "filterBase": "Pilgrim Vestments",
+   "type": "UniqueArmours",
+   "price": 0.007,
+   "listings": 9817
+  },
+  {
    "name": "Pledge of Absolution",
    "base": "Burnished Gauntlets",
    "filterBase": "Burnished Gauntlets",
@@ -3891,46 +3875,6 @@
    "type": "UniqueArmours",
    "price": 0.007,
    "listings": 672
-  },
-  {
-   "name": "Sierran Inheritance",
-   "base": "Marabout Garb",
-   "filterBase": "Marabout Garb",
-   "type": "UniqueArmours",
-   "price": 0.007,
-   "listings": 784
-  },
-  {
-   "name": "Grip of Winter",
-   "base": "Firm Bracers",
-   "filterBase": "Firm Bracers",
-   "type": "UniqueArmours",
-   "price": 0.006,
-   "listings": 7650
-  },
-  {
-   "name": "Corpsewade",
-   "base": "Iron Greaves",
-   "filterBase": "Iron Greaves",
-   "type": "UniqueArmours",
-   "price": 0.006,
-   "listings": 5546
-  },
-  {
-   "name": "Widow's Reign",
-   "base": "Knight Armour",
-   "filterBase": "Knight Armour",
-   "type": "UniqueArmours",
-   "price": 0.006,
-   "listings": 899
-  },
-  {
-   "name": "Valako's Vice",
-   "base": "Plate Gauntlets",
-   "filterBase": "Plate Gauntlets",
-   "type": "UniqueArmours",
-   "price": 0.006,
-   "listings": 5067
   },
   {
    "name": "Soul Mantle",
@@ -3973,14 +3917,6 @@
    "listings": 4093
   },
   {
-   "name": "Daresso's Defiance",
-   "base": "Gladiator Armour",
-   "filterBase": "Gladiator Armour",
-   "type": "UniqueArmours",
-   "price": 0.006,
-   "listings": 8861
-  },
-  {
    "name": "Visage of Ayah",
    "base": "Beaded Circlet",
    "filterBase": "Beaded Circlet",
@@ -3997,6 +3933,22 @@
    "listings": 5055
   },
   {
+   "name": "Grip of Winter",
+   "base": "Firm Bracers",
+   "filterBase": "Firm Bracers",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 8092
+  },
+  {
+   "name": "Nightscale",
+   "base": "Pauascale Gloves",
+   "filterBase": "Pauascale Gloves",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 7927
+  },
+  {
    "name": "Decree of Loyalty",
    "base": "Ancient Mail",
    "filterBase": "Ancient Mail",
@@ -4005,100 +3957,12 @@
    "listings": 2908
   },
   {
-   "name": "Couture of Crimson",
-   "base": "Gilded Vestments",
-   "filterBase": "Gilded Vestments",
+   "name": "Spinehail",
+   "base": "Penetrating Quiver",
+   "filterBase": "Penetrating Quiver",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 1677
-  },
-  {
-   "name": "Atziri's Disdain",
-   "base": "Gold Circlet",
-   "filterBase": "Gold Circlet",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 8771
-  },
-  {
-   "name": "Apron of Emiran",
-   "base": "Hermit Garb",
-   "filterBase": "Hermit Garb",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 2595
-  },
-  {
-   "name": "The Hollow Mask",
-   "base": "Hewn Mask",
-   "filterBase": "Hewn Mask",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 2457
-  },
-  {
-   "name": "Bloodbarrier",
-   "base": "Iron Buckler",
-   "filterBase": "Iron Buckler",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 707
-  },
-  {
-   "name": "Edyrn's Tusks",
-   "base": "Iron Cuirass",
-   "filterBase": "Iron Cuirass",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 9698
-  },
-  {
-   "name": "Starkonja's Head",
-   "base": "Leatherbound Hood",
-   "filterBase": "Leatherbound Hood",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 1317
-  },
-  {
-   "name": "Bushwhack",
-   "base": "Lizardscale Boots",
-   "filterBase": "Lizardscale Boots",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 10000
-  },
-  {
-   "name": "Indigon",
-   "base": "Magus Tiara",
-   "filterBase": "Magus Tiara",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 497
-  },
-  {
-   "name": "Mahuxotl's Machination",
-   "base": "Omen Crest Shield",
-   "filterBase": "Omen Crest Shield",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 928
-  },
-  {
-   "name": "Rise of the Phoenix",
-   "base": "Omen Crest Shield",
-   "filterBase": "Omen Crest Shield",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 3580
-  },
-  {
-   "name": "Foxshade",
-   "base": "Quilted Vest",
-   "filterBase": "Quilted Vest",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 6360
+   "listings": 1746
   },
   {
    "name": "Quatl's Molt",
@@ -4229,14 +4093,6 @@
    "listings": 1495
   },
   {
-   "name": "Nightwalker",
-   "base": "Frayed Shoes",
-   "filterBase": "Frayed Shoes",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 9685
-  },
-  {
    "name": "Vis Mortis",
    "base": "Scholar's Raiment",
    "filterBase": "Scholar's Raiment",
@@ -4251,14 +4107,6 @@
    "type": "UniqueArmours",
    "price": 0.004,
    "listings": 6170
-  },
-  {
-   "name": "Spinehail",
-   "base": "Penetrating Quiver",
-   "filterBase": "Penetrating Quiver",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 1714
   },
   {
    "name": "Dreamer's Benediction",
@@ -4413,12 +4261,212 @@
    "listings": 3328
   },
   {
+   "name": "Blackgleam",
+   "base": "Fire Quiver",
+   "filterBase": "Fire Quiver",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 4185
+  },
+  {
+   "name": "Erian's Cobble",
+   "base": "Guarded Helm",
+   "filterBase": "Guarded Helm",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 6047
+  },
+  {
+   "name": "The Hollow Mask",
+   "base": "Hewn Mask",
+   "filterBase": "Hewn Mask",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 2755
+  },
+  {
+   "name": "The Black Doubt",
+   "base": "Hexer's Robe",
+   "filterBase": "Hexer's Robe",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 3603
+  },
+  {
+   "name": "Bronzebeard",
+   "base": "Horned Crown",
+   "filterBase": "Horned Crown",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 2716
+  },
+  {
+   "name": "Demon Stitcher",
+   "base": "Intricate Gloves",
+   "filterBase": "Intricate Gloves",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 3755
+  },
+  {
+   "name": "Corpsewade",
+   "base": "Iron Greaves",
+   "filterBase": "Iron Greaves",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 5702
+  },
+  {
+   "name": "Kitoko's Current",
+   "base": "Jewelled Gloves",
+   "filterBase": "Jewelled Gloves",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 4238
+  },
+  {
+   "name": "Crest of Ardura",
+   "base": "Jingling Crest Shield",
+   "filterBase": "Jingling Crest Shield",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 3095
+  },
+  {
+   "name": "Prayers for Rain",
+   "base": "Keth Raiment",
+   "filterBase": "Keth Raiment",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 3254
+  },
+  {
+   "name": "Briarpatch",
+   "base": "Laced Boots",
+   "filterBase": "Laced Boots",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 2804
+  },
+  {
+   "name": "Dunkelhalt",
+   "base": "Leather Buckler",
+   "filterBase": "Leather Buckler",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 3863
+  },
+  {
+   "name": "Bristleboar",
+   "base": "Leather Vest",
+   "filterBase": "Leather Vest",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 5110
+  },
+  {
+   "name": "The Knight-errant",
+   "base": "Mail Sabatons",
+   "filterBase": "Mail Sabatons",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 4056
+  },
+  {
+   "name": "Titanrot Cataphract",
+   "base": "Maraketh Cuirass",
+   "filterBase": "Maraketh Cuirass",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 7342
+  },
+  {
+   "name": "Calgyra's Arc",
+   "base": "Ornate Buckler",
+   "filterBase": "Ornate Buckler",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 2834
+  },
+  {
+   "name": "Wulfsbane",
+   "base": "Painted Tower Shield",
+   "filterBase": "Painted Tower Shield",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 2508
+  },
+  {
+   "name": "Valako's Vice",
+   "base": "Plate Gauntlets",
+   "filterBase": "Plate Gauntlets",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 5349
+  },
+  {
+   "name": "Rondel de Ezo",
+   "base": "Plated Buckler",
+   "filterBase": "Plated Buckler",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 2254
+  },
+  {
+   "name": "Lycosidae",
+   "base": "Rampart Tower Shield",
+   "filterBase": "Rampart Tower Shield",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 2923
+  },
+  {
+   "name": "The Prisoner's Manacles",
+   "base": "Kalguuran Cuffs",
+   "filterBase": "Kalguuran Cuffs",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 3646
+  },
+  {
+   "name": "The Sunken Vessel",
+   "base": "Knight Armour",
+   "filterBase": "Knight Armour",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 5895
+  },
+  {
+   "name": "The Biting Gale",
+   "base": "Full Plate",
+   "filterBase": "Full Plate",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 4126
+  },
+  {
    "name": "Killjoy",
    "base": "Buckled Wraps",
    "filterBase": "Buckled Wraps",
    "type": "UniqueArmours",
    "price": 0.004,
    "listings": 1343
+  },
+  {
+   "name": "Daresso's Defiance",
+   "base": "Gladiator Armour",
+   "filterBase": "Gladiator Armour",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 8850
+  },
+  {
+   "name": "Stalwart Ode",
+   "base": "Laminate Buckler",
+   "filterBase": "Laminate Buckler",
+   "type": "UniqueArmours",
+   "price": 0.004,
+   "listings": 3075
   },
   {
    "name": "Duskblight",
@@ -4501,148 +4549,132 @@
    "listings": 892
   },
   {
-   "name": "Blackgleam",
-   "base": "Fire Quiver",
-   "filterBase": "Fire Quiver",
+   "name": "Couture of Crimson",
+   "base": "Gilded Vestments",
+   "filterBase": "Gilded Vestments",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 3929
+   "listings": 1716
   },
   {
-   "name": "Erian's Cobble",
-   "base": "Guarded Helm",
-   "filterBase": "Guarded Helm",
+   "name": "Atziri's Disdain",
+   "base": "Gold Circlet",
+   "filterBase": "Gold Circlet",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 5531
+   "listings": 8943
   },
   {
-   "name": "The Black Doubt",
-   "base": "Hexer's Robe",
-   "filterBase": "Hexer's Robe",
+   "name": "Apron of Emiran",
+   "base": "Hermit Garb",
+   "filterBase": "Hermit Garb",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 3324
+   "listings": 2712
   },
   {
-   "name": "Bronzebeard",
-   "base": "Horned Crown",
-   "filterBase": "Horned Crown",
+   "name": "Leer Cast",
+   "base": "Hooded Mask",
+   "filterBase": "Hooded Mask",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 2382
+   "listings": 5993
   },
   {
-   "name": "Demon Stitcher",
-   "base": "Intricate Gloves",
-   "filterBase": "Intricate Gloves",
+   "name": "Bloodbarrier",
+   "base": "Iron Buckler",
+   "filterBase": "Iron Buckler",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 3417
+   "listings": 720
   },
   {
-   "name": "Kitoko's Current",
-   "base": "Jewelled Gloves",
-   "filterBase": "Jewelled Gloves",
+   "name": "Edyrn's Tusks",
+   "base": "Iron Cuirass",
+   "filterBase": "Iron Cuirass",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 3998
+   "listings": 9847
   },
   {
-   "name": "Crest of Ardura",
-   "base": "Jingling Crest Shield",
-   "filterBase": "Jingling Crest Shield",
+   "name": "Widow's Reign",
+   "base": "Knight Armour",
+   "filterBase": "Knight Armour",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 2794
+   "listings": 971
   },
   {
-   "name": "Prayers for Rain",
-   "base": "Keth Raiment",
-   "filterBase": "Keth Raiment",
+   "name": "Bushwhack",
+   "base": "Lizardscale Boots",
+   "filterBase": "Lizardscale Boots",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 2971
+   "listings": 10000
   },
   {
-   "name": "Briarpatch",
-   "base": "Laced Boots",
-   "filterBase": "Laced Boots",
+   "name": "Indigon",
+   "base": "Magus Tiara",
+   "filterBase": "Magus Tiara",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 2509
+   "listings": 516
   },
   {
-   "name": "Dunkelhalt",
-   "base": "Leather Buckler",
-   "filterBase": "Leather Buckler",
+   "name": "Sierran Inheritance",
+   "base": "Marabout Garb",
+   "filterBase": "Marabout Garb",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 3498
+   "listings": 872
   },
   {
-   "name": "Bristleboar",
-   "base": "Leather Vest",
-   "filterBase": "Leather Vest",
+   "name": "Veil of the Night",
+   "base": "Martyr Crown",
+   "filterBase": "Martyr Crown",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 4562
+   "listings": 578
   },
   {
-   "name": "The Knight-errant",
-   "base": "Mail Sabatons",
-   "filterBase": "Mail Sabatons",
+   "name": "Mahuxotl's Machination",
+   "base": "Omen Crest Shield",
+   "filterBase": "Omen Crest Shield",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 3927
+   "listings": 1061
   },
   {
-   "name": "Titanrot Cataphract",
-   "base": "Maraketh Cuirass",
-   "filterBase": "Maraketh Cuirass",
+   "name": "Rise of the Phoenix",
+   "base": "Omen Crest Shield",
+   "filterBase": "Omen Crest Shield",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 7040
+   "listings": 3496
   },
   {
-   "name": "Calgyra's Arc",
-   "base": "Ornate Buckler",
-   "filterBase": "Ornate Buckler",
+   "name": "Voll's Protector",
+   "base": "Plated Vestments",
+   "filterBase": "Plated Vestments",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 2728
+   "listings": 983
   },
   {
-   "name": "Wulfsbane",
-   "base": "Painted Tower Shield",
-   "filterBase": "Painted Tower Shield",
+   "name": "Foxshade",
+   "base": "Quilted Vest",
+   "filterBase": "Quilted Vest",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 2276
+   "listings": 6231
   },
   {
-   "name": "Nightscale",
-   "base": "Pauascale Gloves",
-   "filterBase": "Pauascale Gloves",
+   "name": "Nightwalker",
+   "base": "Frayed Shoes",
+   "filterBase": "Frayed Shoes",
    "type": "UniqueArmours",
    "price": 0.004,
-   "listings": 8017
-  },
-  {
-   "name": "Rondel de Ezo",
-   "base": "Plated Buckler",
-   "filterBase": "Plated Buckler",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 2058
-  },
-  {
-   "name": "Lycosidae",
-   "base": "Rampart Tower Shield",
-   "filterBase": "Rampart Tower Shield",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 2764
+   "listings": 9842
   },
   {
    "name": "Briskwrap",
@@ -4845,44 +4877,12 @@
    "listings": 7659
   },
   {
-   "name": "The Prisoner's Manacles",
-   "base": "Kalguuran Cuffs",
-   "filterBase": "Kalguuran Cuffs",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 3542
-  },
-  {
-   "name": "The Sunken Vessel",
-   "base": "Knight Armour",
-   "filterBase": "Knight Armour",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 5209
-  },
-  {
-   "name": "The Biting Gale",
-   "base": "Full Plate",
-   "filterBase": "Full Plate",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 3882
-  },
-  {
    "name": "Vow of Naoma",
    "base": "Wayfarer Jacket",
    "filterBase": "Wayfarer Jacket",
    "type": "UniqueArmours",
    "price": 0.004,
    "listings": 3725
-  },
-  {
-   "name": "Stalwart Ode",
-   "base": "Laminate Buckler",
-   "filterBase": "Laminate Buckler",
-   "type": "UniqueArmours",
-   "price": 0.004,
-   "listings": 2945
   },
   {
    "name": "Torchoak Step",
