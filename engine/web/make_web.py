@@ -1,6 +1,6 @@
 # Собирает однофайловую программу «конструктор фильтра» (HTML) из данных папки.
 # Запуск: python make_web.py   (это делает Альтрон при обновлении лиги/цен)
-import base64, io, json, os
+import base64, gzip, io, json, os, re
 
 WEB = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(WEB))
@@ -29,8 +29,20 @@ for u in uq['items']:
     if u['base'] == u['filterBase']: b[0] = max(b[0], u['price'])
     b[1] = max(b[1], u['price'])
 
-base_name = settings['BaseFilter']
+# пресеты строгости: основа по умолчанию — обычным текстом, остальные — gzip+base64
+# (каждая ~300 КБ текста, сжатая ~40 КБ; браузер распаковывает DecompressionStream при выборе пресета)
+presets = rj(os.path.join(DATA, 'presets.json'))
+pmap = {p['id']: p for p in presets['presets']}
+settings.setdefault('Preset', presets['default'])
+if settings['Preset'] not in pmap: settings['Preset'] = presets['default']
+base_name = pmap[settings['Preset']]['file']
 base_text = io.open(os.path.join(DATA, base_name), encoding='utf-8-sig').read()
+bases_gz, known = {}, set()
+for p in presets['presets']:
+    t = io.open(os.path.join(DATA, p['file']), encoding='utf-8-sig').read()
+    known.update(re.findall(r'"([^"]+)"', t))
+    if p['id'] != settings['Preset']:
+        bases_gz[p['id']] = base64.b64encode(gzip.compress(t.encode('utf-8'), 9, mtime=0)).decode()
 
 LIB = [  # звуки Oryx, зашитые в программу
     ('oryx-vadim',   '«Вадим, у тебя будильник хуярит» (16 с)', 'SSS.mp3'),
@@ -54,6 +66,8 @@ data = {
                 'chaosPerDiv': uq.get('chaosPerDiv') or next((1 / i['price'] for c in items['categories'] for i in c['items'] if i['name'] == 'Chaos Orb' and i.get('price')), None)},
     'popular': (lambda p: {'date': p['date'], 'items': [[i['name'], i['percent']] for i in p['items']]})(rj(os.path.join(DATA, 'popular-uniques.json'))),
     'baseName': base_name, 'baseText': base_text,
+    'presets': presets['presets'], 'defaultPreset': settings['Preset'], 'basesGz': bases_gz,
+    'knownNames': sorted(known),  # всё, что знают основы NeverSink: незнакомое игре название ломает фильтр
     'lib': lib,
 }
 js = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')

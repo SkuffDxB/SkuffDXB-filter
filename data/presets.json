@@ -1,0 +1,13 @@
+{
+ "about": "Strictness presets. Each one picks a NeverSink base (data/<file>) and sets a few rules. label goes into the filter file name. Used by engine/build.ps1, engine/web/make_web.py and engine/server.ps1.",
+ "default": "uber-strict",
+ "presets": [
+  {"id": "soft",             "label": "Soft",             "ru": "Мягкий",         "file": "NeverSink soft.filter",             "Strict": false, "Untiered": "base", "GoldMinStack": 0,    "HideCheaper": false},
+  {"id": "regular",          "label": "Regular",          "ru": "Обычный",        "file": "NeverSink regular.filter",          "Strict": false, "Untiered": "base", "GoldMinStack": 0,    "HideCheaper": false},
+  {"id": "semi-strict",      "label": "Semi-strict",      "ru": "Полустрогий",    "file": "NeverSink semi-strict.filter",      "Strict": false, "Untiered": "base", "GoldMinStack": 0,    "HideCheaper": false},
+  {"id": "strict",           "label": "Strict",           "ru": "Строгий",        "file": "NeverSink strict.filter",           "Strict": false, "Untiered": "base", "GoldMinStack": 0,    "HideCheaper": true},
+  {"id": "very-strict",      "label": "Very-strict",      "ru": "Очень строгий",  "file": "NeverSink very-strict.filter",      "Strict": false, "Untiered": "base", "GoldMinStack": 2000, "HideCheaper": true},
+  {"id": "uber-strict",      "label": "Uber-strict",      "ru": "Убер-строгий",   "file": "NeverSink uber-strict.filter",      "Strict": true,  "Untiered": "hide", "GoldMinStack": 5000, "HideCheaper": true},
+  {"id": "uber-plus-strict", "label": "Uber-plus-strict", "ru": "Убер-плюс",      "file": "NeverSink uber-plus-strict.filter", "Strict": true,  "Untiered": "hide", "GoldMinStack": 5000, "HideCheaper": true}
+ ]
+}

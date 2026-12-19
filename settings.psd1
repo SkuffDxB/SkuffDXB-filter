@@ -10,7 +10,12 @@
     # Папка со звуками в папке игры (латиницей — так игра надёжнее их находит)
     SoundFolder = 'FourSonsSounds'
 
-    # Фильтр-основа (обычно NeverSink с FilterBlade). Ищется в папке data, потом в папке игры.
+    # ПРЕСЕТ СТРОГОСТИ (как переключатель в шапке конструктора): soft, regular, semi-strict, strict, very-strict,
+    # uber-strict, uber-plus-strict — см. data\presets.json. Выбирает основу NeverSink и дописывает тип в имя файла:
+    # «SkuffDXB filter v0.1 Uber-strict.filter». '' — без пресета, основа из BaseFilter, имя без типа.
+    Preset = 'uber-strict'
+
+    # Фильтр-основа, если пресета нет (Preset = ''). Ищется в папке data, потом в папке игры.
     BaseFilter = 'NeverSink uber-strict.filter'
 
     # Лига — для цен с poe.ninja. Новая лига — впиши её название как на poe.ninja.

@@ -3,14 +3,25 @@
 #  Запускать двойным кликом по «UPDATE FROM GITHUB.bat».
 #  Твоё не трогает: settings.psd1, data\tiers.json и папку sounds (если ты что-то менял в программе).
 # ============================================================================
-param([string]$GameDir, [switch]$NoSound, [switch]$AssumeGameClosed)   # для проверки — передаются установщику
+param([string]$GameDir, [switch]$NoSound, [switch]$AssumeGameClosed, [string]$Lang, [switch]$AcceptTerms)   # для проверки — передаются установщику
 $ErrorActionPreference = 'Stop'
 $engine = Split-Path -Parent $MyInvocation.MyCommand.Path
 $root   = Split-Path -Parent $engine
 $repo   = (Get-Content -LiteralPath (Join-Path $engine 'repo.txt') -Encoding UTF8 | Where-Object { $_ -match '\S' } | Select-Object -First 1).Trim()
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
-$ru = @('ru', 'uk', 'be', 'kk') -contains (Get-UICulture).TwoLetterISOLanguageName
+$ru = if ($Lang) { $Lang -eq 'ru' } else { @('ru', 'uk', 'be', 'kk') -contains (Get-UICulture).TwoLetterISOLanguageName }
 function T([string]$r, [string]$e) { if ($ru) { $r } else { $e } }
+
+# отказ от ответственности — до скачивания: «N» — выходим, ничего не меняя; «Y» — установщик второй раз не спрашивает
+if (-not $AcceptTerms) {
+    . (Join-Path $engine 'disclaimer.ps1')
+    if (-not (Confirm-Terms)) {
+        Write-Host ''
+        Write-Host (T '  Обновление отменено. Ничего не изменено.' '  Update cancelled. Nothing was changed.') -ForegroundColor Yellow
+        exit 2
+    }
+    $PSBoundParameters['AcceptTerms'] = [switch]$true
+}
 
 $tmp = Join-Path $env:TEMP ('skuffdxb-update-' + [guid]::NewGuid().ToString('N').Substring(0, 8))
 New-Item -ItemType Directory -Force $tmp | Out-Null

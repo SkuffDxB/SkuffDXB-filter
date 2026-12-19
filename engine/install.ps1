@@ -1,6 +1,7 @@
 ﻿# ============================================================================
 #  Ставит готовый фильтр со звуками в Path of Exile 2 так, чтобы всё работало сразу.
 #  Запускать двойным кликом по «INSTALL.bat».
+#   0) показывает отказ от ответственности: Y — ставим, N — выходим, ничего не меняя;
 #   1) находит папку игры (по её файлу настроек; «Документы» в OneDrive тоже находит);
 #   2) кладёт туда фильтр и папку со звуками рядом — как нужно игре;
 #   3) в настройках игры выбирает этот фильтр и включает громкость звуков фильтра,
@@ -9,7 +10,9 @@
 #  Сообщения — на языке Windows (русский или английский).
 #  Другие фильтры не трогает.
 # ============================================================================
-param([string]$GameDir, [switch]$NoSound, [switch]$AssumeGameClosed, [string]$Lang)   # для проверки: своя папка, без звука, не смотреть, запущена ли игра
+param([string]$GameDir, [switch]$NoSound, [switch]$AssumeGameClosed, [string]$Lang, [switch]$AcceptTerms)
+#   для проверки: -GameDir своя папка, -NoSound без звука, -AssumeGameClosed не смотреть, запущена ли игра, -Lang ru|en;
+#   -AcceptTerms — условия уже приняты (update.ps1 спрашивает сам до скачивания), не спрашивать ещё раз
 $ErrorActionPreference = 'Stop'
 $engine = Split-Path -Parent $MyInvocation.MyCommand.Path
 $root   = Split-Path -Parent $engine
@@ -18,7 +21,18 @@ $log    = Join-Path $root 'install-log.txt'
 # язык сообщений — как у Windows (русский для ru/uk/be/kk, иначе английский)
 $ru = if ($Lang) { $Lang -eq 'ru' } else { @('ru', 'uk', 'be', 'kk') -contains (Get-UICulture).TwoLetterISOLanguageName }
 function T([string]$r, [string]$e) { if ($ru) { $r } else { $e } }
+
+# ---------- отказ от ответственности: без «Y» ничего не делаем ----------
+if (-not $AcceptTerms) {
+    . (Join-Path $engine 'disclaimer.ps1')
+    if (-not (Confirm-Terms)) {
+        Write-Host ''
+        Write-Host (T '  Установка отменена. Ничего не изменено.' '  Installation cancelled. Nothing was changed.') -ForegroundColor Yellow
+        exit 2
+    }
+}
 try { Start-Transcript -Path $log -Force | Out-Null } catch {}
+Write-Host "  $(T 'Условия приняты' 'Terms accepted') ($(Get-Date -Format 'yyyy-MM-dd HH:mm'))."
 
 function Fail([string]$msg) { Write-Host ''; Write-Host "  $(T 'ОШИБКА' 'ERROR'): $msg" -ForegroundColor Red; try { Stop-Transcript | Out-Null } catch {}; exit 1 }
 
@@ -26,6 +40,18 @@ if (-not (Test-Path -LiteralPath $ready)) { Fail (T 'Нет папки «READY F
 $filters = @(Get-ChildItem -LiteralPath $ready -Filter *.filter -File)
 if (-not $filters.Count) { Fail (T 'В папке «READY FILTER» нет файла .filter.' 'There is no .filter file in «READY FILTER».') }
 $soundDirs = @(Get-ChildItem -LiteralPath $ready -Directory)
+# Имя файла: «SkuffDXB filter v0.1 Uber-strict.filter» — версия и тип (строгость).
+# Старое наше = другая версия, или та же версия, но имя без типа (так было до пресетов), или «4 Сына Доставка».
+# Та же версия с другим типом (другой пресет из конструктора) — не трогаем. Ставимый сейчас файл — никогда.
+$ourRx = '^SkuffDXB filter v(\d+(?:\.\d+)*)(?: (.+))?\.filter$'
+$curVer = @($filters | ForEach-Object { $m = [regex]::Match($_.Name, $ourRx); if ($m.Success) { $m.Groups[1].Value } }) | Select-Object -First 1
+function Test-OldOurs([string]$name) {
+    if ($filters.Name -contains $name) { return $false }
+    if ($name -eq '4 Сына Доставка.filter') { return $true }
+    $m = [regex]::Match($name, $ourRx)
+    if (-not $m.Success) { return $false }
+    return ($m.Groups[1].Value -ne $curVer) -or (-not $m.Groups[2].Success)
+}
 $cfgName = 'poe2_production_Config.ini'
 
 # ---------- где игра держит фильтры ----------
@@ -64,7 +90,7 @@ foreach ($t in $targets) {
     New-Item -ItemType Directory -Force $t | Out-Null
     foreach ($f in $filters) { Copy-Item -LiteralPath $f.FullName -Destination (Join-Path $t $f.Name) -Force }
     # старые версии нашего фильтра убираем, чтобы в игре не путаться (чужие фильтры не трогаем)
-    foreach ($old in @(Get-ChildItem -LiteralPath $t -File -Filter '*.filter' | Where-Object { ($_.Name -eq '4 Сына Доставка.filter' -or $_.Name -like 'SkuffDXB filter v*.filter') -and ($filters.Name -notcontains $_.Name) })) {
+    foreach ($old in @(Get-ChildItem -LiteralPath $t -File -Filter '*.filter' | Where-Object { Test-OldOurs $_.Name })) {
         Remove-Item -LiteralPath $old.FullName -Force; Write-Host "    $(T 'убрал старую версию' 'removed old version'): $($old.Name)"
     }
     foreach ($d in $soundDirs) {

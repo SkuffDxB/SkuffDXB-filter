@@ -31,6 +31,7 @@ input[type=color]{width:42px;height:30px;border:1px solid var(--line);border-rad
 header{position:sticky;top:0;z-index:20;background:linear-gradient(#1d1915,#14110e);border-bottom:1px solid var(--line);padding:10px 18px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
 header h1{margin:0;font-size:19px;color:var(--gold);letter-spacing:.5px;white-space:nowrap}
 #twitchLink{background:#9146ff;color:#fff;text-decoration:none;font-weight:700;padding:7px 12px;border-radius:6px;white-space:nowrap}#twitchLink:hover{background:#a970ff}
+#presetBox{display:flex;align-items:center;gap:6px;color:var(--dim);font-size:13px;white-space:nowrap}#presetSel{color:var(--gold);font-weight:600;border-color:#6b5d48}
 header h1 small{color:var(--dim);font-weight:400;font-size:12px;margin-left:6px}
 nav{display:flex;gap:4px;flex-wrap:wrap}
 nav button{background:none;border-color:transparent}
@@ -98,6 +99,7 @@ ol.steps{margin:6px 0 0;padding-left:20px}ol.steps li{margin:4px 0}
     <button data-tab="build">Скачать фильтр</button>
   </nav>
   <div class="grow"></div>
+  <label id="presetBox" title="Строгость: сколько показывать сверх твоих тиров. Основа — фильтр NeverSink от Soft до Uber-plus. Тиры, дорогие уники, базы для крафта, таблички и фрагменты видны при любой строгости.">Строгость <select id="presetSel"></select></label>
   <a id="twitchLink" href="https://www.twitch.tv/skuffdxbgaming" target="_blank" rel="noopener" title="twitch.tv/skuffdxbgaming">📺 Twitch</a>
   <button id="langBtn"></button>
   <button id="mySndBtn">🎵 Загрузить свои звуки</button>
@@ -145,12 +147,14 @@ ol.steps{margin:6px 0 0;padding-left:20px}ol.steps li{margin:4px 0}
       <div class="card">
         <h3>Фильтр</h3>
         <div class="f"><label>Название в игре</label><input type="text" id="sFilterName" style="width:260px"></div>
+        <div class="f"><label>Файл фильтра</label><b id="fnFile"></b></div>
+        <div class="hint">Тип фильтра (строгость из переключателя вверху) дописывается к названию сам — так в игре в списке видно, какой это фильтр.</div>
         <div class="f"><label>Папка звуков</label><input type="text" id="sSoundFolder" style="width:260px"><span class="hint">латиницей</span></div>
       </div>
       <div class="card">
         <h3>Что прятать</h3>
         <div class="f"><label><input type="checkbox" id="sStrict"> Строгий режим</label></div>
-        <div class="hint">Включён — видно только выбранное здесь: валюта с тирами, дорогие уники и базы для крафта, остальное спрятано. Выключен — невыбранное показывает фильтр NeverSink (uber-strict).</div>
+        <div class="hint">Включён — видно только выбранное здесь: валюта с тирами, дорогие уники и базы для крафта, остальное спрятано. Выключен — невыбранное показывает основа NeverSink выбранной строгости. Переключатель «Строгость» вверху ставит эту галочку сам.</div>
         <div class="checks" style="margin:10px 0 6px">
           <div class="muted">В строгом режиме всё равно показывать (как в NeverSink):</div>
           <label><input type="checkbox" class="keep" value="gold/*"> Золото</label>
@@ -259,6 +263,8 @@ const SAMPLE={SSS:'Mirror of Kalandra',S:'Divine Orb',A:'Chaos Orb',B:'Exalted O
 const LS='poe2-filter-maker-v1';
 const ALL_ITEMS=DATA.categories.flatMap(c=>c.items);
 const LIB=Object.fromEntries(DATA.lib.map(l=>[l.id,l]));
+const PRESETS=Object.fromEntries(DATA.presets.map(p=>[p.id,p]));
+const presetOf=id=>PRESETS[id]||PRESETS[DATA.defaultPreset];
 
 const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -281,9 +287,12 @@ if(!ST||!ST.tiers)ST=fresh();
 // старое сохранение: дописать настройки, которых тогда ещё не было
 (()=>{const d=DATA.defaultSettings,s=ST.settings;for(const k of ['Craft','CraftDark','CraftBrightLevel','ChanceBases','AlwaysShowClasses','GoldMinStack','CraftNormalLevel','CraftMagicLevel'])if(s[k]===undefined)s[k]=clone(d[k]);
   for(const k of ['SSSMinPrice','ShowMinChaos','PopularMinPercent'])if(s.Uniques[k]===undefined)s.Uniques[k]=d.Uniques[k];
-  if(s.FilterName==='4 Сына Доставка'||/^SkuffDXB filter v[\d.]+$/.test(s.FilterName||''))s.FilterName=d.FilterName;
+  if(s.FilterName==='4 Сына Доставка'||/^SkuffDXB filter v[\d.]+( [A-Za-z-]+)?$/.test(s.FilterName||''))s.FilterName=d.FilterName; // тип фильтра теперь дописывается сам
+  if(!PRESETS[s.Preset])s.Preset=PRESETS[d.Preset]?d.Preset:DATA.defaultPreset;
   ST.sounds=ST.sounds||{};for(const k of SLOTS)if(!ST.sounds[k])ST.sounds[k]={kind:'lib',id:DATA.defaultSounds[k]};})();
 let S=ST.settings, brush='S';
+// имя фильтра в игре = название + тип (строгость): «SkuffDXB filter v0.1 Uber-strict» (так же в engine\build.ps1)
+const fullName=()=>{const n=String(S.FilterName||''),l=presetOf(S.Preset).label;return n.toLowerCase().endsWith(' '+l.toLowerCase())?n:n+' '+l;};
 function persist(){try{localStorage.setItem(LS,JSON.stringify(ST))}catch{}}
 
 // файлы звуков — в памяти и в IndexedDB этого браузера
@@ -332,7 +341,14 @@ $('#multiPick').onchange=async e=>{const fs=[...e.target.files];e.target.value='
 
 // ---------- предметы ----------
 function counts(){const c={SSS:0,S:0,A:0,B:0};for(const t of Object.values(ST.tiers))if(c[t]!=null)c[t]++;return c;}
-function renderHeader(){$('#title').innerHTML=esc(S.FilterName||'Лут-фильтр')+'<small>конструктор лут-фильтра PoE2</small>';$('#fnHint').textContent=S.FilterName;}
+function renderHeader(){$('#title').innerHTML=esc(S.FilterName||'Лут-фильтр')+'<small>конструктор лут-фильтра PoE2</small>';$('#fnHint').textContent=fullName();$('#fnFile').textContent=safeName(fullName())+'.filter';$('#presetSel').value=presetOf(S.Preset).id;}
+// ---------- пресеты строгости (data\presets.json): основа NeverSink + строгий режим, без звука для мелочи ----------
+$('#presetSel').innerHTML=DATA.presets.map(p=>`<option value="${p.id}">${LANG==='en'?esc(p.label):esc(p.ru)+' ('+esc(p.label)+')'}</option>`).join('');
+function applyPreset(id){const p=presetOf(id);S.Preset=p.id;S.BaseFilter=p.file;S.Strict=!!p.Strict;S.Untiered=p.Untiered;S.GoldMinStack=+p.GoldMinStack|0;S.Uniques.HideCheaper=!!p.HideCheaper;
+  persist();renderHeader();renderRules();baseTextOf(p.id).catch(e=>toast(e.message,8000));
+  toast(LANG==='en'?`Strictness: ${p.label}. Base: NeverSink ${p.label}; ${p.Strict?'strict mode on — only what you picked is shown':'anything you did not pick is handled by NeverSink'}. Filter file: ${fullName()}.filter`
+    :`Строгость: ${p.ru}. Основа — NeverSink ${p.label}; ${p.Strict?'строгий режим включён — видно только выбранное':'невыбранное показывает NeverSink'}. Файл фильтра: ${fullName()}.filter`,7000);}
+$('#presetSel').onchange=e=>applyPreset(e.target.value);
 function renderBrush(){const c=counts();
   $('#brush').innerHTML=TIERS.map(t=>{const s=S.Tiers[t];return `<button data-b="${t}" class="${brush===t?'on':''}" style="background:${css(s.Background)};color:${css(s.Text)};border-color:${css(s.Border)}">${t}<span class="n">${c[t]}</span></button>`}).join('')+`<button data-b="" class="${brush===''?'on':''}">✕ Снять</button>`;}
 $('#brush').onclick=e=>{const b=e.target.closest('button');if(!b)return;brush=b.dataset.b;renderBrush();};
@@ -437,6 +453,11 @@ function parseBase(text){const blocks=[];let cur=null;for(const line of text.spl
   if(cur){if(/^\s*$/.test(line)||/^#/.test(line)){blocks.push(cur);cur=null;}else cur.lines.push(line);}}if(cur)blocks.push(cur);return blocks;}
 const likeRe=p=>new RegExp('^'+p.replace(/[.+^${}()|[\]\\]/g,'\\$&').replace(/\*/g,'.*').replace(/\?/g,'.')+'$','i');
 const testKey=(k,pats)=>arr(pats).some(p=>likeRe(p).test(k));
+const KNOWN_ALL=new Set(DATA.knownNames); // всё, что знают основы NeverSink всех пресетов
+const BASES={[DATA.defaultPreset]:DATA.baseText};
+async function baseTextOf(id){if(BASES[id]!=null)return BASES[id];const gz=DATA.basesGz[id];if(!gz)return DATA.baseText;
+  if(!window.DecompressionStream)throw new Error('Этот браузер не умеет распаковать основу NeverSink — обнови Chrome / Edge / Firefox или выбери строгость Uber-strict');
+  const st=new Blob([b64toBytes(gz)]).stream().pipeThrough(new DecompressionStream('gzip'));return BASES[id]=await new Response(st).text();}
 
 async function toWav(bytes,start,end){const ctx=new (window.AudioContext||window.webkitAudioContext)();
   const buf=await ctx.decodeAudioData(bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength));ctx.close&&ctx.close();
@@ -449,6 +470,7 @@ async function toWav(bytes,start,end){const ctx=new (window.AudioContext||window
 
 async function buildFilter(){
   const log=[],warn=[],files=[],folder=S.SoundFolder||'FilterSounds',sb=[];
+  const P=presetOf(S.Preset),baseName=P.file,baseText=await baseTextOf(P.id),fname=fullName();
   const T=ST.tiers;
   // звуки -> файлы
   const slotFile={};
@@ -469,14 +491,14 @@ async function buildFilter(){
   function styleBlock(slot,head,cond,snd){const s=styleOf(slot);const L=[head,cond,`\tSetFontSize ${s.FontSize}`,`\tSetTextColor ${s.Text} 255`,`\tSetBorderColor ${s.Border} 255`,`\tSetBackgroundColor ${s.Background} 255`];
     if(snd&&snd.file)L.push(`\tCustomAlertSound "${folder}/${snd.file}" ${s.Volume}`);else if(snd&&snd.game)L.push(`\tPlayAlertSound ${s.FallbackSound} ${s.Volume}`);
     if(s.Beam)L.push(`\tPlayEffect ${s.Beam}`);if(s.Icon)L.push(`\tMinimapIcon ${s.Icon}`);L.push('');return L.join('\r\n');}
-  sb.push('#===============================================================================',`# ${S.FilterName} - built ${new Date().toLocaleString('ru')} with the SkuffDXB filter maker`,`# Base: ${DATA.baseName} (NeverSink's filter, FilterBlade.xyz)`,'#===============================================================================','');
+  sb.push('#===============================================================================',`# ${fname} - built ${new Date().toLocaleString('ru')} with the SkuffDXB filter maker`,`# Base: ${baseName} (NeverSink's filter, FilterBlade.xyz), preset: ${P.label}`,'#===============================================================================','');
   // 1) свои звуки на предметы
   for(const name of Object.keys(itemFile).sort())for(const c of condLines([name]))sb.push(styleBlock(T[name],`Show # ${T[name]} personal sound: ${name}`,c,itemFile[name]));
   // 2) тиры
   const counts={};for(const t of TIERS){const names=Object.keys(T).filter(n=>T[n]===t&&!itemFile[n]);counts[t]=Object.keys(T).filter(n=>T[n]===t).length;
     for(const c of condLines(names))sb.push(styleBlock(t,`Show # tier ${t}`,c,slotFile[t]));}
   // 2б) базы для крафта
-  const blocks=parseBase(DATA.baseText);let craftN=0;const craftBases=new Set(),craftSeen=new Set();
+  const blocks=parseBase(baseText);let craftN=0;const craftBases=new Set(),craftSeen=new Set();
   if(arr(S.CraftBases).length){const ct='BASE';for(const b of blocks){if(!b.key||!testKey(b.key,S.CraftBases)||!/^Show/.test(b.head))continue;
     const cond=b.lines.filter(l=>!/^\s*(Set|Play|Minimap|CustomAlert|DisableDrop|EnableDrop|Continue)/.test(l));
     const nl=+S.CraftNormalLevel|0,ml=+S.CraftMagicLevel|0,bl=+S.CraftBrightLevel|0;
@@ -492,7 +514,7 @@ async function buildFilter(){
         for(const [sl,c2,lbl] of parts){const txt=c2.join('\r\n');if(craftSeen.has(txt))continue;craftSeen.add(txt);sb.push(styleBlock(sl,`Show # craft base (${sl}) from base filter: ${b.key} - ${lbl}`,txt,slotFile[sl]));craftN++;}}}
     for(const m of cond.join(' ').matchAll(/"([^"]+)"/g))craftBases.add(m[1]);}}
   // 2в) белые базы под шанс (Heavy Belt -> Headhunter)
-  const KNOWN_N=new Set([...DATA.baseText.matchAll(/"([^"]+)"/g)].map(m=>m[1]));const chance=arr(S.ChanceBases).filter(n=>n&&KNOWN_N.has(n));
+  const KNOWN_N=KNOWN_ALL;const chance=arr(S.ChanceBases).filter(n=>n&&KNOWN_N.has(n));
   if(chance.length)sb.push(styleBlock('BASE','Show # chance base (BASE): white, any item level','\tMirrored False\r\n\tCorrupted False\r\n\tRarity Normal\r\n\tBaseType == '+quoteList(chance),slotFile.BASE));
   // особые уники из основы и «всегда показывать» — после дорогих уников, раньше правила «прятать дешёвые»
   let keptU=0;const emitSpecial=()=>{for(const b of blocks){if(b.key&&b.key.startsWith('uniques/')&&testKey(b.key,S.KeepFromBase)){sb.push(b.head,...b.lines,'');keptU++;}}
@@ -502,7 +524,7 @@ async function buildFilter(){
   const showThr=(+U.ShowMinChaos>0&&DATA.uniques.chaosPerDiv)?Math.min(thr,+U.ShowMinChaos/DATA.uniques.chaosPerDiv):thr;
   const popMin=+U.PopularMinPercent||0,popBases=new Set();
   if(popMin>0)for(const [n,p] of DATA.popular.items)if(p>=popMin)for(const b of (DATA.uniques.nameToBases[n]||[]))popBases.add(b);
-  const KNOWN_U=new Set([...DATA.baseText.matchAll(/"([^"]+)"/g)].map(m=>m[1])); // базы, которых игра не знает, пропускаем
+  const KNOWN_U=KNOWN_ALL; // базы, которых игра не знает, пропускаем
   for(const [b,[maxReg,max]] of Object.entries(DATA.uniques.bases)){if(!KNOWN_U.has(b))continue;if(popBases.has(b)){high.push(b);continue;}if(maxReg>=thr)high.push(b);else if(max>=thr){if(U.RuneVersions==='sound')high.push(b);else if(U.RuneVersions==='ignore')low.push(b);else rune.push(b);}else if(max>=showThr)mid.push(b);else low.push(b);}
   const sssThr=+U.SSSMinPrice||0,sss=[];if(sssThr>0)for(const [b,[maxReg]] of Object.entries(DATA.uniques.bases))if(KNOWN_U.has(b)&&maxReg>=sssThr)sss.push(b);
   const notS=x=>!sss.includes(x);for(const L of [high,mid,rune,low]){const k=L.filter(notS);L.length=0;L.push(...k);}
@@ -515,18 +537,19 @@ async function buildFilter(){
   if(U.HideCheaper&&low.length)sb.push(`Hide # uniques: every unique on these bases is cheaper than ${lowLabel}\r\n\tRarity Unique\r\n\tBaseType == ${quoteList(low)}\r\n`);
   // 4) валюта без тира
   const NSD=new Set(DATA.nsDecides||[]);const untiered=DATA.catalog.filter(n=>!T[n]&&!NSD.has(n)); // новые из Uber-strict без тира решает NeverSink
-  const KNOWN=new Set([...DATA.baseText.matchAll(/"([^"]+)"/g)].map(m=>m[1]));
+  const KNOWN=KNOWN_ALL;
   const untieredOut=untiered.filter(n=>KNOWN.has(getMatch(n).base)); // незнакомое игре название ломает весь фильтр
   if(S.Untiered!=='base'&&untieredOut.length)for(const c of condLines(untieredOut))sb.push(S.Untiered==='hide'?`Hide # no tier\r\n${c}\r\n`:`Show # no tier: plain\r\n${c}\r\n\tSetFontSize 32\r\n\tDisableDropSound True\r\n`);
   // 4б) золото
   if((+S.GoldMinStack|0)>0)sb.push(`Hide # gold: piles smaller than ${S.GoldMinStack|0}\r\n\tBaseType == "Gold"\r\n\tStackSize < ${S.GoldMinStack|0}\r\n`);
   // 5) основа
   let kept=0;
-  if(S.Strict){sb.push(`#=============== STRICT: only KeepFromBase blocks from ${DATA.baseName}, everything else hidden ===============`,'');
+  if(S.Strict){sb.push(`#=============== STRICT: only KeepFromBase blocks from ${baseName}, everything else hidden ===============`,'');
     for(const b of blocks){if(!b.key||b.key.startsWith('uniques/')||!testKey(b.key,S.KeepFromBase))continue;sb.push(b.head,...b.lines,'');kept++;}sb.push('Hide # strict: everything not chosen above\r\n');}
-  else sb.push(`#=============================== BASE: ${DATA.baseName} ===============================`,'',DATA.baseText.replace(/\r?\n/g,'\r\n'));
+  else sb.push(`#=============================== BASE: ${baseName} ===============================`,'',baseText.replace(/\r?\n/g,'\r\n'));
   const text=sb.join('\r\n');
   const sname=s=>{const x=ST.sounds[s]||{};return x.kind==='lib'?'Oryx '+LIB[x.id].title:x.kind==='file'?'свой файл '+x.name:x.kind==='game'?'встроенный №'+styleOf(s).FallbackSound:'без звука';};
+  log.push(LANG==='en'?`  strictness: ${P.label} — base ${baseName}`:`  строгость: ${P.ru} (${P.label}) — основа ${baseName}`);
   for(const t of TIERS)log.push(`  ${t.padEnd(3)} ${String(counts[t]).padStart(4)} шт.  ${sname(t)}`);
   for(const n of Object.keys(itemFile))log.push(`  свой звук: ${n}`);
   if(popBases.size)log.push(`  популярные в билдах уники (от ${popMin}% игроков): ${popBases.size} баз — со звуком уников`);
@@ -536,7 +559,7 @@ async function buildFilter(){
   if(craftN)log.push(`  базы для крафта: ${craftBases.size} баз в ${craftN} блоках — от ${+S.CraftBrightLevel|0} ярко-зелёным, ниже (${+S.CraftNormalLevel|0}) тёмно-зелёным, ещё ниже спрятаны`);
   if(S.Strict)log.push(`  СТРОГИЙ РЕЖИМ: из NeverSink оставлено блоков: ${kept} (${arr(S.KeepFromBase).join(', ')||'ничего'})`);
   for(const w of warn)log.push('  ВНИМАНИЕ: '+w);
-  return {text,files,folder,filterFile:safeName(S.FilterName)+'.filter',log};}
+  return {text,files,folder,filterFile:safeName(fname)+'.filter',log};}
 
 // ---------- zip ----------
 const CRC=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0;}return t;})();
@@ -552,8 +575,8 @@ function zip(entries){const enc=new TextEncoder(),parts=[],cd=[];let off=0;const
 
 async function runBuild(mode){busy(true,'Собираю фильтр…');
   try{const r=await buildFilter();const fbytes=new TextEncoder().encode(r.text);
-    if(mode==='zip'){download(safeName(S.FilterName)+'.zip',zip([{name:r.filterFile,data:fbytes},...r.files.map(f=>({name:r.folder+'/'+f.name,data:f.data}))]));
-      r.log.unshift(`Готово: архив «${safeName(S.FilterName)}.zip» скачан. Распакуй его в Документы\\My Games\\Path of Exile 2`);}
+    if(mode==='zip'){download(safeName(fullName())+'.zip',zip([{name:r.filterFile,data:fbytes},...r.files.map(f=>({name:r.folder+'/'+f.name,data:f.data}))]));
+      r.log.unshift(`Готово: архив «${safeName(fullName())}.zip» скачан. Распакуй его в Документы\\My Games\\Path of Exile 2`);}
     else{const dir=await window.showDirectoryPicker({id:'poe2-game',mode:'readwrite',startIn:'documents'});
       if(!/path of exile 2/i.test(dir.name)&&!confirm(`Ты выбрал папку «${dir.name}», а нужна «Path of Exile 2». Всё равно записать сюда?`)){busy(false);return;}
       const fh=await dir.getFileHandle(r.filterFile,{create:true});let w=await fh.createWritable();await w.write(fbytes);await w.close();
@@ -561,7 +584,7 @@ async function runBuild(mode){busy(true,'Собираю фильтр…');
       const sd=await dir.getDirectoryHandle(r.folder,{create:true});
       for(const f of r.files){const h=await sd.getFileHandle(f.name,{create:true});w=await h.createWritable();await w.write(f.data);await w.close();}
       r.log.unshift(`Готово: записал «${r.filterFile}» и папку «${r.folder}» в «${dir.name}».`);}
-    r.log.push('','В игре: Esc → Options → UI → Item Filter → '+S.FilterName+'. Уже выбран — нажми перезагрузку рядом.');
+    r.log.push('','В игре: Esc → Options → UI → Item Filter → '+fullName()+'. Уже выбран — нажми перезагрузку рядом.');
     $('#log').textContent=r.log.join('\n');showTab('build');}
   catch(e){if(e.name!=='AbortError'){$('#log').textContent='Ошибка: '+e.message;showTab('build');}}
   finally{busy(false);}}

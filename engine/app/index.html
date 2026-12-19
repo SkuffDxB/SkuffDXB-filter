@@ -21,6 +21,7 @@ nav{display:flex;gap:4px}
 nav button{background:none;border-color:transparent}
 nav button.on{background:var(--panel2);border-color:var(--gold);color:var(--gold)}
 .grow{flex:1}
+#presetBox{display:flex;align-items:center;gap:6px;color:var(--dim);font-size:13px;white-space:nowrap}#presetSel{color:var(--gold);font-weight:600}
 #status{color:var(--dim);font-size:13px;min-width:140px;text-align:right}
 #status.dirty{color:#ffb347}
 main{padding:16px 18px 60px}
@@ -82,6 +83,7 @@ pre#log{background:#090807;border:1px solid var(--line);border-radius:8px;paddin
     <button data-tab="build">Сборка</button>
   </nav>
   <div class="grow"></div>
+  <label id="presetBox" title="Строгость: сколько показывать сверх твоих тиров. Основа — NeverSink от Soft до Uber-plus, тип дописывается к имени файла. Тиры, дорогие уники, базы для крафта, таблички и фрагменты видны при любой строгости.">Строгость <select id="presetSel"></select></label>
   <span id="status">—</span>
   <button id="saveBtn">Сохранить</button>
   <button id="buildBtn" class="primary">Собрать фильтр ▶</button>
@@ -128,7 +130,8 @@ pre#log{background:#090807;border:1px solid var(--line);border-radius:8px;paddin
         <h3>Фильтр</h3>
         <div class="f"><label>Название в игре</label><input type="text" id="sFilterName" style="width:260px"></div>
         <div class="f"><label>Папка звуков</label><input type="text" id="sSoundFolder" style="width:260px"><span class="hint">латиницей</span></div>
-        <div class="f"><label>Фильтр-основа</label><select id="sBaseFilter" style="max-width:320px"></select></div>
+        <div class="f"><label>Фильтр-основа</label><select id="sBaseFilter" style="max-width:320px"></select><span class="hint" id="baseHint"></span></div>
+        <div class="f"><label>Файл фильтра</label><b id="fnFile"></b><span class="hint">тип (строгость) дописывается к названию сам</span></div>
         <div class="f"><label>Лига</label><input type="text" id="sLeague" style="width:260px"></div>
       </div>
       <div class="card">
@@ -244,11 +247,19 @@ async function load(){
   ITEMS=items; STATE=st; S=st.settings; TF=JSON.parse(st.tiersFile);
   TIER=Object.assign({},TF.tiers||{}); SLOT=st.slotSounds||{}; ITEMSND=arr(st.itemSounds);
   S.KeepFromBase=arr(S.KeepFromBase); S.CraftBases=arr(S.CraftBases);
+  if(S.Preset==null)S.Preset=st.presetDefault;
+  $('#presetSel').innerHTML=arr(st.presets).map(p=>`<option value="${p.id}">${esc(p.ru)} (${esc(p.label)})</option>`).join('')+'<option value="">своя основа (вкладка «Правила»)</option>';
   $('#priceInfo').textContent=`Цены валюты: ${items.league}, ${items.date}.`;
   renderAll(); setDirty(false);
 }
 function renderAll(){renderHeader();renderBrush();renderItems();renderStyles();renderRules();}
-function renderHeader(){$('#title').innerHTML=esc(S.FilterName||'Лут-фильтр')+'<small>лут-фильтр PoE2</small>';$('#fnHint').textContent=S.FilterName;document.title=S.FilterName+' — лут-фильтр PoE2';}
+// пресет строгости (data\presets.json) и имя файла в игре = название + тип — как в engine\build.ps1
+const presetOf=id=>arr(STATE.presets).find(p=>p.id===id)||null;
+const fullName=()=>{const n=String(S.FilterName||''),p=presetOf(S.Preset);return !p||n.toLowerCase().endsWith(' '+p.label.toLowerCase())?n:n+' '+p.label;};
+function renderHeader(){$('#title').innerHTML=esc(S.FilterName||'Лут-фильтр')+'<small>лут-фильтр PoE2</small>';$('#fnHint').textContent=fullName();$('#fnFile').textContent=fullName()+'.filter';$('#presetSel').value=presetOf(S.Preset)?S.Preset:'';document.title=fullName()+' — лут-фильтр PoE2';}
+$('#presetSel').onchange=e=>{const p=presetOf(e.target.value);S.Preset=p?p.id:'';
+  if(p){S.BaseFilter=p.file;S.Strict=!!p.Strict;S.Untiered=p.Untiered;S.GoldMinStack=+p.GoldMinStack|0;S.Uniques.HideCheaper=!!p.HideCheaper;}
+  renderHeader();renderRules();setDirty();};
 
 // ---------- кисть ----------
 function counts(){const c={SSS:0,S:0,A:0,B:0};for(const t of Object.values(TIER))if(c[t]!=null)c[t]++;return c;}
@@ -369,6 +380,7 @@ function renderRules(){
   $('#sFilterName').value=S.FilterName||'';$('#sSoundFolder').value=S.SoundFolder||'';$('#sLeague').value=S.League||'';
   const bases=[...new Set([...arr(STATE.baseFilters),S.BaseFilter].filter(Boolean))];
   $('#sBaseFilter').innerHTML=bases.map(b=>`<option ${b===S.BaseFilter?'selected':''}>${esc(b)}</option>`).join('');
+  const pp=presetOf(S.Preset);$('#sBaseFilter').disabled=!!pp;$('#baseHint').textContent=pp?`выбрана строгостью «${pp.ru}» вверху`:'';
   $('#sStrict').checked=!!S.Strict;$('#sUntiered').value=S.Untiered||'hide';$('#sGold').value=S.GoldMinStack??0;
   $$('.keep').forEach(c=>c.checked=c.value.split('|').every(v=>arr(S.KeepFromBase).includes(v)));
   $$('.craft').forEach(c=>c.checked=S.CraftBases.includes(c.value));

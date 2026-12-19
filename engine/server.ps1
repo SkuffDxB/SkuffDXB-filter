@@ -48,7 +48,12 @@ function Render-Settings($s) {
     # Папка со звуками в папке игры (латиницей — так игра надёжнее их находит)
     SoundFolder = $(Q $s.SoundFolder)
 
-    # Фильтр-основа (обычно NeverSink с FilterBlade). Ищется в папке data, потом в папке игры.
+    # ПРЕСЕТ СТРОГОСТИ (как переключатель в шапке конструктора): soft, regular, semi-strict, strict, very-strict,
+    # uber-strict, uber-plus-strict — см. data\presets.json. Выбирает основу NeverSink и дописывает тип в имя файла:
+    # «SkuffDXB filter v0.1 Uber-strict.filter». '' — без пресета, основа из BaseFilter, имя без типа.
+    Preset = $(Q $s.Preset)
+
+    # Фильтр-основа, если пресета нет (Preset = ''). Ищется в папке data, потом в папке игры.
     BaseFilter = $(Q $s.BaseFilter)
 
     # Лига — для цен с poe.ninja. Новая лига — впиши её название как на poe.ninja.
@@ -159,8 +164,10 @@ function Get-State {
     $game = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'My Games\Path of Exile 2'
     $bases = @()
     if (Test-Path -LiteralPath $data) { $bases += @(Get-ChildItem -LiteralPath $data -Filter *.filter | ForEach-Object { $_.Name }) }
-    if (Test-Path -LiteralPath $game) { $bases += @(Get-ChildItem -LiteralPath $game -Filter *.filter | ForEach-Object { $_.Name } | Where-Object { $_ -ne "$($cfg.FilterName).filter" }) }
-    @{ settings = $cfg; tiersFile = $tierFile; slotSounds = $slotFiles; itemSounds = $itemFiles; uniques = $u; baseFilters = @($bases | Sort-Object -Unique); gameDir = $game; root = $root }
+    if (Test-Path -LiteralPath $game) { $bases += @(Get-ChildItem -LiteralPath $game -Filter *.filter | ForEach-Object { $_.Name } | Where-Object { $_ -ne "$($cfg.FilterName).filter" -and $_ -notlike 'SkuffDXB filter v*.filter' }) }
+    $pr = [IO.File]::ReadAllText((Join-Path $data 'presets.json'), [Text.Encoding]::UTF8) | ConvertFrom-Json
+    if (-not $cfg.ContainsKey('Preset')) { $cfg.Preset = $pr.default }   # старый settings.psd1 без пресета = пресет по умолчанию (как в build.ps1)
+    @{ presets = @($pr.presets); presetDefault = $pr.default; settings = $cfg; tiersFile = $tierFile; slotSounds = $slotFiles; itemSounds = $itemFiles; uniques = $u; baseFilters = @($bases | Sort-Object -Unique); gameDir = $game; root = $root }
 }
 function Run-Script([string]$name) {
     $p = Join-Path $engine $name

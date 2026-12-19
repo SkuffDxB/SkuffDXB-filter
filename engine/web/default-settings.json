@@ -100,6 +100,7 @@
                     "FontSize":  45,
                     "SSSMinPrice":  100
                 },
+    "Preset":  "uber-strict",
     "BaseFilter":  "NeverSink uber-strict.filter",
     "CraftNormalLevel":  81,
     "KeepFromBase":  [

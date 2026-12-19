@@ -8,12 +8,13 @@
 
 ## English
 
-A strict Path of Exile 2 loot filter built on top of NeverSink's Uber-strict filter, with its own tiers (SSS / S / A / B), custom meme sounds and an in-browser builder you can tweak however you like.
+A strict Path of Exile 2 loot filter built on top of NeverSink's filter (any level from Soft to Uber-plus-strict, Uber-strict by default), with its own tiers (SSS / S / A / B), custom meme sounds and an in-browser builder you can tweak however you like.
 
 ### 🛠 Online builder — open, change, download
 
 **➡ https://skuffdxb.github.io/SkuffDXB-filter/**
 
+* **Strictness in one click** — the switch in the top bar picks NeverSink's level from Soft to Uber-plus-strict; your tiers, expensive uniques, crafting bases, tablets and fragments stay on top. The level is part of the file name, so the in-game list shows it: `SkuffDXB filter v0.1 Strict`, `SkuffDXB filter v0.1 Uber-strict`…
 * Click items with a tier brush (SSS / S / A / B), or auto-tier everything by poe.ninja prices.
 * Change colors, beams, minimap icons and sounds for every tier.
 * **🎵 Upload your sounds** — name a file `SSS.mp3`, `S.mp3`, `A.mp3`, `B.mp3`, `UNIQUE.mp3`, `BASE.mp3` or `BASE81.mp3` and it goes onto that tier; name it after an item (`Divine Orb.mp3`) and it goes onto that item.
@@ -24,7 +25,7 @@ A strict Path of Exile 2 loot filter built on top of NeverSink's Uber-strict fil
 ### ⚡ Ready-made filter in one click (Windows)
 
 1. **[Download the latest version (zip)](https://github.com/SkuffDxB/SkuffDXB-filter/archive/refs/heads/main.zip)** and extract the whole archive.
-2. Close the game and double-click **`INSTALL.bat`**. It finds your game folder (OneDrive too), copies the filter with its sounds, selects the filter in the game settings and turns item filter sounds on (your old settings are backed up).
+2. Close the game and double-click **`INSTALL.bat`**. It first shows a disclaimer (Y — install, N — exit without changes). Then it finds your game folder (OneDrive too), copies the filter with its sounds, selects the filter in the game settings and turns item filter sounds on (your old settings are backed up).
 3. Start the game. Later, **`UPDATE FROM GITHUB.bat`** downloads the newest version and installs it.
 
 **Prices update themselves every day** from [poe.ninja](https://poe.ninja) (a GitHub Action, no manual work): the builder link and the download always have today's prices. Only prices change — the tier picks stay as they are.
@@ -45,16 +46,25 @@ The filter is made by **Skuff**: Path of Exile 2 streams every evening, playing 
 
 Prices: [poe.ninja](https://poe.ninja). Base filter: [NeverSink's filter](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2) via [FilterBlade](https://www.filterblade.xyz). The default sounds are Russian memes — upload your own if you prefer.
 
+### ⚠ Disclaimer
+
+The filter, its sounds, the builder and the installer are provided **"as is", without warranty of any kind**, express or implied. The author is not responsible for any problems, malfunctions, lost settings, items or data, or any other damage related to using them, and has no obligation to fix bugs, troubleshoot or provide support. `INSTALL.bat` edits the game settings file `poe2_production_Config.ini` (a backup `poe2_production_Config.ini.before-4sons` is made next to it) and asks you to accept these terms (Y/N) first. Not affiliated with Grinding Gear Games or NeverSink. **Use at your own risk.**
+
+### License
+
+[MIT](LICENSE). The NeverSink base filters in `data/` belong to their authors (see the [NeverSink repository](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2)); Path of Exile names belong to Grinding Gear Games.
+
 ---
 
 ## Русский
 
-Строгий лут-фильтр для Path of Exile 2 на основе Uber-strict от NeverSink: свои тиры SSS / S / A / B, мемные звуки и конструктор в браузере, где можно всё поменять под себя.
+Строгий лут-фильтр для Path of Exile 2 на основе фильтра NeverSink (любой уровень от Soft до Uber-plus-strict, по умолчанию Uber-strict): свои тиры SSS / S / A / B, мемные звуки и конструктор в браузере, где можно всё поменять под себя.
 
 ### 🛠 Конструктор по ссылке — открыл, поменял, скачал
 
 **➡ https://skuffdxb.github.io/SkuffDXB-filter/**
 
+* **Строгость в один клик** — переключатель вверху выбирает уровень NeverSink от Soft до Uber-plus-strict; твои тиры, дорогие уники, базы для крафта, таблички и фрагменты остаются поверх. Уровень дописывается к имени файла, и в игре в списке видно, какой это фильтр: `SkuffDXB filter v0.1 Strict`, `SkuffDXB filter v0.1 Uber-strict`…
 * Кликай по предметам кистью тира (SSS / S / A / B) или разметь всё автоматически по ценам poe.ninja.
 * Меняй цвета, лучи, значки на миникарте и звуки для каждого тира.
 * **🎵 Загрузить свои звуки** — назови файл `SSS.mp3`, `S.mp3`, `A.mp3`, `B.mp3`, `UNIQUE.mp3`, `BASE.mp3` или `BASE81.mp3`, и он сам встанет на этот тир; назови как предмет (`Divine Orb.mp3`) — встанет на этот предмет.
@@ -65,7 +75,7 @@ Prices: [poe.ninja](https://poe.ninja). Base filter: [NeverSink's filter](https:
 ### ⚡ Готовый фильтр в один клик (Windows)
 
 1. **[Скачай последнюю версию (zip)](https://github.com/SkuffDxB/SkuffDXB-filter/archive/refs/heads/main.zip)** и распакуй архив целиком.
-2. Закрой игру и дважды кликни **`INSTALL.bat`**. Он сам найдёт папку игры (и в OneDrive), положит фильтр со звуками, выберет фильтр в настройках игры и включит звуки фильтра (прежние настройки сохраняются).
+2. Закрой игру и дважды кликни **`INSTALL.bat`**. Сначала он покажет отказ от ответственности (Y — ставить, N — выйти без изменений). Потом сам найдёт папку игры (и в OneDrive), положит фильтр со звуками, выберет фильтр в настройках игры и включит звуки фильтра (прежние настройки сохраняются).
 3. Запускай игру. Потом **`UPDATE FROM GITHUB.bat`** скачает свежую версию и поставит её.
 
 **Цены обновляются сами каждый день** с [poe.ninja](https://poe.ninja) (GitHub Action, без ручной работы): по ссылке на конструктор и в архиве всегда сегодняшние цены. Меняются только цены — разметка тиров остаётся как есть.
@@ -85,3 +95,11 @@ Prices: [poe.ninja](https://poe.ninja). Base filter: [NeverSink's filter](https:
 * **Строгий режим**: всё невыбранное спрятано; золото (от 5000), вейстоуны, квестовые и другие важные вещи NeverSink остаются.
 
 Цены — [poe.ninja](https://poe.ninja). Основа — [фильтр NeverSink](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2) через [FilterBlade](https://www.filterblade.xyz).
+
+### ⚠ Отказ от ответственности
+
+Фильтр, звуки, конструктор и установщик предоставляются **«как есть», без каких-либо гарантий** — явных или подразумеваемых. Автор не несёт ответственности ни за какие проблемы, сбои, потерю настроек, предметов или данных и любой другой ущерб, связанный с их использованием, и не обязан исправлять ошибки, устранять неполадки или оказывать поддержку. `INSTALL.bat` меняет файл настроек игры `poe2_production_Config.ini` (копия `poe2_production_Config.ini.before-4sons` сохраняется рядом) и перед этим просит принять эти условия (Y/N). Фильтр не связан с Grinding Gear Games и с NeverSink. **Используешь на свой страх и риск.**
+
+### Лицензия
+
+[MIT](LICENSE). Основы NeverSink в `data/` принадлежат их авторам (см. [репозиторий NeverSink](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2)); названия из Path of Exile принадлежат Grinding Gear Games.

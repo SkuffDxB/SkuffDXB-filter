@@ -5,7 +5,10 @@
 #  собирает <FilterName>.filter и кладёт его вместе со звуками в папку игры.
 #  Запускать двойным кликом по «REBUILD FILTER.bat».
 # ============================================================================
-param([switch]$NoGame)   # -NoGame: собрать без игры (на серверах GitHub) — только «READY FILTER»
+param([switch]$NoGame, [string]$Preset)
+#   -NoGame: собрать без игры (на серверах GitHub) — только «READY FILTER»
+#   -Preset soft|regular|semi-strict|strict|very-strict|uber-strict|uber-plus-strict — собрать с этим пресетом
+#           строгости (как кнопка в конструкторе), не меняя settings.psd1
 $ErrorActionPreference = 'Stop'
 $engine = Split-Path -Parent $MyInvocation.MyCommand.Path
 $here  = Split-Path -Parent $engine          # корень папки фильтра
@@ -17,6 +20,23 @@ $cfg     = Import-PowerShellDataFile (Join-Path $here 'settings.psd1')
 $tierMap = (Read-Json (Join-Path $data 'tiers.json')).tiers
 $catalog = @((Read-Json (Join-Path $data 'catalog.json')).items)
 $order   = 'SSS', 'S', 'A', 'B'
+
+# ---------- пресет строгости (data\presets.json): основа NeverSink + несколько правил ----------
+$presetInfo = Read-Json (Join-Path $data 'presets.json')
+$presetId = if ($Preset) { $Preset } elseif ($cfg.ContainsKey('Preset')) { $cfg.Preset } else { $presetInfo.default }
+$pre = $null
+if ($presetId) {
+    $pre = @($presetInfo.presets) | Where-Object { $_.id -eq $presetId } | Select-Object -First 1
+    if (-not $pre) { throw "Нет такого пресета: $presetId (есть: $((@($presetInfo.presets) | ForEach-Object { $_.id }) -join ', '))" }
+}
+if ($Preset) {   # с -Preset правила пресета накладываются поверх settings.psd1 (как при клике в конструкторе)
+    $cfg.Strict = [bool]$pre.Strict; $cfg.Untiered = [string]$pre.Untiered; $cfg.GoldMinStack = [int]$pre.GoldMinStack
+    if ($cfg.Uniques) { $cfg.Uniques.HideCheaper = [bool]$pre.HideCheaper }
+}
+$baseFile = if ($pre) { $pre.file } else { $cfg.BaseFilter }
+# имя в игре = название + тип фильтра: «SkuffDXB filter v0.1 Uber-strict»
+$fullName = [string]$cfg.FilterName
+if ($pre -and -not $fullName.ToLower().EndsWith(' ' + $pre.label.ToLower())) { $fullName = "$fullName $($pre.label)" }
 
 $game = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'My Games\Path of Exile 2'
 if ($NoGame) { $game = Join-Path ([IO.Path]::GetTempPath()) 'skuffdxb-build'; New-Item -ItemType Directory -Force $game | Out-Null }
@@ -120,12 +140,12 @@ function Cond-Lines($names) {
 
 # ---------- фильтр-основа: читаем и режем на блоки ----------
 $baseText = ''
-if ($cfg.BaseFilter) {
+if ($baseFile) {
     # основа ищется сначала в папке data, потом в папке игры
-    $basePath = Join-Path $data $cfg.BaseFilter
-    if (-not (Test-Path -LiteralPath $basePath)) { $basePath = Join-Path $game $cfg.BaseFilter }
+    $basePath = Join-Path $data $baseFile
+    if (-not (Test-Path -LiteralPath $basePath)) { $basePath = Join-Path $game $baseFile }
     if (Test-Path -LiteralPath $basePath) { $baseText = [IO.File]::ReadAllText($basePath, [Text.Encoding]::UTF8) }
-    else { $warnings.Add("Фильтр-основа «$($cfg.BaseFilter)» не найден ни в data, ни в папке игры — собираю без основы (и без баз для крафта)") }
+    else { $warnings.Add("Фильтр-основа «$baseFile» не найден ни в data, ни в папке игры — собираю без основы (и без баз для крафта)") }
 }
 $baseBlocks = New-Object System.Collections.Generic.List[object]
 $cur = $null
@@ -139,13 +159,20 @@ foreach ($line in ($baseText -split "`r?`n")) {
     if ($cur) { if ($line -match '^\s*$' -or $line -match '^#') { $baseBlocks.Add($cur); $cur = $null } else { $cur.Lines.Add($line) } }
 }
 if ($cur) { $baseBlocks.Add($cur) }
+# Названия, которые игра точно знает: всё, что упомянуто в основах NeverSink всех пресетов.
+# Незнакомое игре название (BaseType) ломает загрузку всего фильтра, поэтому всё своё сверяем с этим списком.
+$knownAll = @{}
+foreach ($kf in (@(@($presetInfo.presets) | ForEach-Object { $_.file }) + @($baseFile) | Where-Object { $_ } | Sort-Object -Unique)) {
+    $kp = Join-Path $data $kf; if (-not (Test-Path -LiteralPath $kp)) { $kp = Join-Path $game $kf }
+    if (Test-Path -LiteralPath $kp) { foreach ($m in [regex]::Matches([IO.File]::ReadAllText($kp, [Text.Encoding]::UTF8), '"([^"]+)"')) { $knownAll[$m.Groups[1].Value] = 1 } }
+}
 function Test-Key([string]$key, $patterns) { foreach ($p in $patterns) { if ($key -like $p) { return $true } }; $false }
 
 $sb = New-Object System.Text.StringBuilder
 [void]$sb.AppendLine("#===============================================================================")
-[void]$sb.AppendLine("# $($cfg.FilterName) - personal tier layer (SSS / S / A / B) built $(Get-Date -Format 'yyyy-MM-dd HH:mm')")
+[void]$sb.AppendLine("# $fullName - personal tier layer (SSS / S / A / B) built $(Get-Date -Format 'yyyy-MM-dd HH:mm')")
 [void]$sb.AppendLine("# Source: data\tiers.json + settings.psd1 + sounds\  ($here)")
-[void]$sb.AppendLine("# Base filter below the layer: $(if ($cfg.BaseFilter) { $cfg.BaseFilter } else { 'none' })")
+[void]$sb.AppendLine("# Base filter below the layer: $(if ($baseFile) { $baseFile } else { 'none' })$(if ($pre) { "  (preset: $($pre.label))" })")
 [void]$sb.AppendLine("#===============================================================================")
 [void]$sb.AppendLine('')
 
@@ -208,7 +235,7 @@ if ($cfg.CraftBases -and $baseBlocks.Count) {
 }
 
 # 2в) белые базы под шанс (Heavy Belt -> Headhunter) — тоже зелёным, любого уровня
-$knownNames = @{}; if ($baseText) { foreach ($m in [regex]::Matches($baseText, '"([^"]+)"')) { $knownNames[$m.Groups[1].Value] = 1 } }
+$knownNames = $knownAll
 $chance = @(@($cfg.ChanceBases) | Where-Object { $_ -and (-not $baseText -or $knownNames.ContainsKey($_)) })
 if ($chance.Count) {
     [void]$sb.AppendLine((Style-Block 'BASE' "Show # chance base (BASE): white, any item level" ("`tMirrored False`r`n`tCorrupted False`r`n`tRarity Normal`r`n`tBaseType == " + (Quote-List $chance)) $tierSound['BASE']))
@@ -278,8 +305,7 @@ if ($cfg.Uniques -and (Test-Path -LiteralPath $uniqPath)) {
     # Оставляем только базы, которые есть в фильтре-основе — его игра точно принимает.
     $uniqDropped = @()
     if ($baseText) {
-        $knownU = @{}
-        foreach ($m in [regex]::Matches($baseText, '"([^"]+)"')) { $knownU[$m.Groups[1].Value] = 1 }
+        $knownU = $knownAll
         $uniqDropped = @(@($uniqHigh) + @($uniqLow) + @($uniqRune) + @($uniqMid) | Where-Object { -not $knownU.ContainsKey($_) } | Sort-Object)
         $uniqHigh = @($uniqHigh | Where-Object { $knownU.ContainsKey($_) })
         $uniqLow  = @($uniqLow  | Where-Object { $knownU.ContainsKey($_) })
@@ -325,7 +351,7 @@ $untiered = @($allNames | Where-Object { -not $tierOf.ContainsKey($_) -and -not 
 # В строгом режиме блок не нужен (в конце и так прячется всё). Иначе берём только названия, которые знает основа:
 # незнакомое игре название ломает загрузку всего фильтра.
 $untieredOut = @($untiered)
-if ($baseText) { $kn = @{}; foreach ($m in [regex]::Matches($baseText, '"([^"]+)"')) { $kn[$m.Groups[1].Value] = 1 }; $untieredOut = @($untiered | Where-Object { $kn.ContainsKey((Get-Match $_).Base) }) }
+if ($baseText) { $kn = $knownAll; $untieredOut = @($untiered | Where-Object { $kn.ContainsKey((Get-Match $_).Base) }) }
 if ($cfg.Untiered -ne 'base' -and $untieredOut.Count) {
     foreach ($c in (Cond-Lines $untieredOut)) {
         if ($cfg.Untiered -eq 'hide') { [void]$sb.AppendLine("Hide # no tier`r`n$c`r`n") }
@@ -339,7 +365,7 @@ if ([int]$cfg.GoldMinStack -gt 0) {
 # 5) основа
 if ($baseText -and $cfg.Strict) {
     # Строгий режим: из основы берём только то, без чего нельзя играть (KeepFromBase), всё остальное прячем.
-    [void]$sb.AppendLine("#=============== STRICT: only KeepFromBase blocks from $($cfg.BaseFilter), everything else hidden ===============")
+    [void]$sb.AppendLine("#=============== STRICT: only KeepFromBase blocks from $baseFile, everything else hidden ===============")
     [void]$sb.AppendLine('')
     $kept = 0
     foreach ($b in $baseBlocks) {
@@ -350,20 +376,19 @@ if ($baseText -and $cfg.Strict) {
 } elseif ($cfg.Strict) {
     [void]$sb.AppendLine("Hide # strict: everything not chosen above`r`n")
 } elseif ($baseText) {
-    [void]$sb.AppendLine("#=============================== BASE: $($cfg.BaseFilter) ===============================")
+    [void]$sb.AppendLine("#=============================== BASE: $baseFile ===============================")
     [void]$sb.AppendLine('')
     [void]$sb.Append($baseText)
 }
 
 # Проверка: знает ли основа наши названия (если нет — возможно, опечатка или предмет переименовали)
 if ($baseText) {
-    $known = @{}
-    foreach ($m in [regex]::Matches($baseText, '"([^"]+)"')) { $known[$m.Groups[1].Value] = 1 }
+    $known = $knownAll
     $unknown = @(@($tierOf.Keys | ForEach-Object { (Get-Match $_).Base }) | Sort-Object -Unique | Where-Object { -not $known.ContainsKey($_) })
     if ($unknown.Count) { Write-Host ("  (для сведения) В основе поимённо нет: " + ($unknown -join ', ') + ". Обычно это новые предметы лиги — тогда всё в порядке; если название новое у тебя — проверь опечатку.") -ForegroundColor DarkGray }
 }
 
-$out = Join-Path $game "$($cfg.FilterName).filter"
+$out = Join-Path $game "$fullName.filter"
 [IO.File]::WriteAllText($out, $sb.ToString(), $utf8)
 # копия готового фильтра со звуками — чтобы можно было просто отдать другу
 $ready = Join-Path $here 'READY FILTER'
@@ -375,6 +400,7 @@ Copy-Item -LiteralPath $gameSounds -Destination $ready -Recurse -Force
 # ---------- отчёт ----------
 Write-Host ''
 Write-Host "Готово: $out" -ForegroundColor Green
+if ($pre) { Write-Host "  пресет строгости: $($pre.label) ($($pre.ru)) — основа $baseFile" }
 foreach ($t in $order) {
     $snd = if ($tierSound[$t]) { "свой звук ($($tierSound[$t].Src))" } else { "встроенный звук №$($cfg.Tiers[$t].FallbackSound)" }
     Write-Host ("  {0,-3} {1,4} шт.  {2}" -f $t, $counts[$t], $snd)
@@ -393,4 +419,4 @@ if ($uniqSSS.Count) { Write-Host "  уники от $($cfg.Uniques.SSSMinPrice) 
 if ($cfg.Strict) { Write-Host "  СТРОГИЙ РЕЖИМ: всё невыбранное спрятано; из основы оставлено блоков: $kept ($($cfg.KeepFromBase -join ', '))" -ForegroundColor Magenta }
 foreach ($w in $warnings) { Write-Host "  ВНИМАНИЕ: $w" -ForegroundColor Yellow }
 Write-Host ''
-Write-Host "В игре: Esc -> Options -> UI -> Item Filter -> $($cfg.FilterName). Уже выбран — нажми кнопку перезагрузки рядом." -ForegroundColor Cyan
+Write-Host "В игре: Esc -> Options -> UI -> Item Filter -> $fullName. Уже выбран — нажми кнопку перезагрузки рядом." -ForegroundColor Cyan
