@@ -4,3 +4,4 @@ __pycache__/
 *.zip
 install-log.txt
 prices-log.txt
+daily-log.txt

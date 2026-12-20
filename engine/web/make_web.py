@@ -38,10 +38,13 @@ if settings['Preset'] not in pmap: settings['Preset'] = presets['default']
 base_name = pmap[settings['Preset']]['file']
 base_text = io.open(os.path.join(DATA, base_name), encoding='utf-8-sig').read()
 bases_gz, known = {}, set()
+for f in sorted(os.listdir(DATA)):   # всё, что знают все основы NeverSink в data (и те, на которых сейчас не стоит пресет)
+    if f.startswith('NeverSink ') and f.endswith('.filter'):
+        known.update(re.findall(r'"([^"]+)"', io.open(os.path.join(DATA, f), encoding='utf-8-sig').read()))
 for p in presets['presets']:
     t = io.open(os.path.join(DATA, p['file']), encoding='utf-8-sig').read()
     known.update(re.findall(r'"([^"]+)"', t))
-    if p['id'] != settings['Preset']:
+    if p['id'] != settings['Preset'] and p['file'] != base_name:   # та же основа, что у пресета по умолчанию, — уже есть в baseText
         bases_gz[p['id']] = base64.b64encode(gzip.compress(t.encode('utf-8'), 9, mtime=0)).decode()
 
 LIB = [  # звуки Oryx, зашитые в программу
