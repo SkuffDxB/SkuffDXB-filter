@@ -518,10 +518,10 @@ function priceLabel(p){if(p==null)return 'нет цены';if(p>=1)return (p>=10
 function tileHtml(it){const t00=ST.tiers[it.name],P=presetOf(S.Preset),up=t00?promoteOf(it.name,P):null,t0=up||t00,at=t0?null:autoTierOf(it.name,P),t=t0||at,s=t?S.Tiers[t]:null,snd=ST.itemSounds[it.name];
   const lit=!t&&P.LightFromEx!=null&&!NSD_SET.has(it.name)&&KNOWN_ALL.has(getMatch(it.name).base)&&lightOn(it.name,+P.LightFromEx,+DATA.exPerDiv);
   const dim=t?(P.Plain||[]).includes(t)&&!snd:(P.Strict&&!it.neversink);
-  const why=up?(LANG==='en'?`Your tier is ${t00}, but today it is worth tier ${up} (poe.ninja) — the filter raises it to ${up} by itself. Price never lowers your tier.`:`Твой тир ${t00}, но сегодня стоит на тир ${up} (poe.ninja) — фильтр сам поднимает до ${up}. Вниз цена тир не опускает.`):at?(LANG==='en'?`No tier, but worth ≥ ${autoLim(P.AutoTier,at)} today (poe.ninja) — highlighted as tier ${at} automatically. Click to give it a tier yourself.`:`Без тира, но сегодня стоит от ${autoLim(P.AutoTier,at)} (poe.ninja) — подсвечено как тир ${at} автоматически. Кликни, чтобы дать тир руками.`):lit?(LANG==='en'?`${P.label}: untiered — simple highlight in tier B colors, no sound`:`${P.ru}: без тира — простая подсветка в цветах B, без звука`):!dim?'':t?(LANG==='en'?`${P.label}: tier ${t} is not highlighted here — small text, no sound`:`${P.ru}: тир ${t} здесь без подсветки — мелкий текст, без звука`)
+  const why=up?(LANG==='en'?`Your tier is ${t00}, but today's poe.ninja price puts it in tier ${up} — the filter moves it there by itself (never below B).`:`Твой тир ${t00}, но по сегодняшней цене poe.ninja это тир ${up} — фильтр сам ставит ${up} (ниже B не опускает).`):at?(LANG==='en'?`No tier, but worth ≥ ${autoLim(P.AutoTier,at)} today (poe.ninja) — highlighted as tier ${at} automatically. Click to give it a tier yourself.`:`Без тира, но сегодня стоит от ${autoLim(P.AutoTier,at)} (poe.ninja) — подсвечено как тир ${at} автоматически. Кликни, чтобы дать тир руками.`):lit?(LANG==='en'?`${P.label}: untiered — simple highlight in tier B colors, no sound`:`${P.ru}: без тира — простая подсветка в цветах B, без звука`):!dim?'':t?(LANG==='en'?`${P.label}: tier ${t} is not highlighted here — small text, no sound`:`${P.ru}: тир ${t} здесь без подсветки — мелкий текст, без звука`)
     :(LANG==='en'?`${P.label}: untiered items are hidden here`:`${P.ru}: без тира здесь скрыто`);
   return `<div class="it${dim?' dim':''}${lit?' lit':''}"${lit?` style="border-style:dashed;border-color:${css(S.Tiers.B.Border)}"`:''}${why?` title="${esc(why)}"`:''} data-n="${esc(it.name)}" style="${s?`border-color:${css(s.Background)};box-shadow:0 0 0 1px ${css(s.Border)} inset`:''}">
-  ${t?`<span class="tg" style="background:${css(s.Background)};color:${css(s.Text)}${at?';opacity:.75;border:1px dashed currentColor':''}">${at?'auto '+t:up?t00+'↑'+t:t}</span>`:''}${!t&&it.neversink?`<span class="tg ns" title="Без тира — показывается как в NeverSink (Uber-strict, тир ${it.neversink})">NS</span>`:''}
+  ${t?`<span class="tg" style="background:${css(s.Background)};color:${css(s.Text)}${at?';opacity:.75;border:1px dashed currentColor':''}">${at?'auto '+t:up?t00+(RANK[up]<RANK[t00]?'↑':'↓')+t:t}</span>`:''}${!t&&it.neversink?`<span class="tg ns" title="Без тира — показывается как в NeverSink (Uber-strict, тир ${it.neversink})">NS</span>`:''}
   <span class="snd ${snd?'has':''}" data-snd="1" title="Свой звук на этот предмет">♪</span>
   ${it.icon&&DATA.icons[it.icon]?`<img loading="lazy" src="${DATA.icons[it.icon]}" alt="">`:'<div class="noimg">?</div>'}<div class="nm">${esc(it.name)}</div><div class="pr">${priceLabel(it.price)}</div></div>`;}
 function renderItems(){const q=$('#search').value.trim().toLowerCase(),show=$('#show').value;
@@ -625,9 +625,11 @@ function lightOn(n,lx,ex){return lx<=0||(PRICE_OF.has(n)&&PRICE_OF.get(n)*ex>=lx
 // страховка по цене (presets.json -> AutoTier): без тира, но дорогое по сегодняшней цене poe.ninja — оформление и звук тира
 // цена только поднимает: с тиром, но подорожавшее до тира повыше — поднимается сам (вниз никогда)
 const RANK={SSS:0,S:1,A:2,B:3};
-function promoteOf(n,P){const t=ST.tiers[n];if(!t)return null;const pt=priceTierOf(n,P);return pt&&RANK[pt]<RANK[t]?pt:null;}
+// тир по цене каждый день: вверх и вниз, но не ниже B; без цены на poe.ninja — твой тир
+function promoteOf(n,P){const t=ST.tiers[n],a=P&&P.AutoTier,ex=+DATA.exPerDiv;if(!t||!a||!ex||n==='Gold'||!PRICE_OF.has(n))return null;const pt=tierByPrice(n,a,ex)||'B';return pt!==t?pt:null;}
 function autoTierOf(n,P){return ST.tiers[n]?null:priceTierOf(n,P);}
-function priceTierOf(n,P){const a=P&&P.AutoTier,ex=+DATA.exPerDiv;if(!a||!ex||n==='Gold'||!PRICE_OF.has(n)||!KNOWN_ALL.has(getMatch(n).base))return null;
+function priceTierOf(n,P){const a=P&&P.AutoTier,ex=+DATA.exPerDiv;if(!a||!ex||n==='Gold'||!PRICE_OF.has(n)||!KNOWN_ALL.has(getMatch(n).base))return null;return tierByPrice(n,a,ex);}
+function tierByPrice(n,a,ex){
   const d=PRICE_OF.get(n),e=d*ex;return +a.SSSdiv>0&&d>=+a.SSSdiv?'SSS':+a.Sdiv>0&&d>=+a.Sdiv?'S':+a.Aex>0&&e>=+a.Aex?'A':+a.Bex>0&&e>=+a.Bex?'B':null;}
 const autoLim=(a,t)=>t==='SSS'?a.SSSdiv+' div':t==='S'?a.Sdiv+' div':t==='A'?a.Aex+' ex':a.Bex+' ex'; // мягкие уровни: подсветка без тира от цены (ex)
  // всё, что знают основы NeverSink всех пресетов
@@ -648,7 +650,7 @@ async function toWav(bytes,start,end){const ctx=new (window.AudioContext||window
 async function buildFilter(){
   const log=[],warn=[],files=[],folder=S.SoundFolder||'FilterSounds',sb=[];
   const P=presetOf(S.Preset),baseName=P.file,baseText=await baseTextOf(P.id),fname=fullName();
-  const T={...ST.tiers},PROMO=[];for(const n of Object.keys(T)){const up=promoteOf(n,P);if(up){PROMO.push(`${n} (${T[n]} -> ${up})`);T[n]=up;}} // подорожавшее поднимается в тире
+  const T={...ST.tiers},PROMO=[],DEMO=[];for(const n of Object.keys(T)){const up=promoteOf(n,P);if(up){(RANK[up]<RANK[T[n]]?PROMO:DEMO).push(`${n} (${T[n]} -> ${up})`);T[n]=up;}} // тир по цене: вверх и вниз (не ниже B)
   // звуки -> файлы
   const slotFile={};
   for(const slot of SLOTS){const s=ST.sounds[slot]||{kind:'none'};
@@ -763,6 +765,7 @@ async function buildFilter(){
   if(popBases.size)log.push(`  популярные в билдах уники (от ${popMin}% игроков): ${popBases.size} баз — со звуком уников`);
   if(mid.length)log.push(`  уники от ${U.ShowMinChaos} chaos до порога звука: ${mid.length} баз — показаны тихо`);
   log.push(`  уники: ${high.length} баз со звуком (${sname('UNIQUE')}), ${U.HideCheaper?low.length:0} спрятано, ${rune.length} — дорогая только рунная версия (порог ${thr} div)`);
+  if(DEMO.length)log.push(`  подешевели и опустились в тире (не ниже B): ${DEMO.length} — ${DEMO.sort().join(', ')}`);
   if(PROMO.length)log.push(`  подорожали и поднялись в тире (по цене poe.ninja): ${PROMO.length} — ${PROMO.sort().join(', ')}`);
   const autoN=Object.keys(AUTO).length;if(autoN)log.push(`  страховка по цене (без тира, но дорогое сегодня): ${autoN} шт. — `+TIERS.map(t=>[t,Object.values(AUTO).filter(x=>x===t).length]).filter(x=>x[1]).map(x=>x[0]+' '+x[1]).join(', '));
   log.push(`  без тира: ${untiered.length} шт. спрятано слоем тиров (${S.Untiered}); без цены на poe.ninja: ${noPrice.length} шт. — решает NeverSink`);

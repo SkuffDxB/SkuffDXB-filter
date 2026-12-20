@@ -39,7 +39,7 @@ crafting bases, tablets and fragments stay on top at any level. Softer = more li
 highlight in tier B colors without sound (Soft: all, Regular: from 1 ex, Semi-strict: 3 ex, Strict: 10 ex).
 Stricter = less lit up: Uber-strict shows everything Very-strict shows and only cuts tier B,
 Uber-plus-strict cuts tiers A and B (plain small text without sound). SSS and S are never cut.
-Prices update every day by themselves; an item that got more expensive jumps up to its tier (never down). The level is part of the file name,
+Prices update every day by themselves; the price moves tiers up and down by itself (never below B). The level is part of the file name,
 so the in-game list shows it: «SkuffDXB filter v1.0 Strict», «SkuffDXB filter v1.0 Uber-strict»…
 
 WHAT IS WHERE
@@ -99,7 +99,7 @@ WHAT IS WHERE
 получают простую подсветку в цветах B без звука (Мягкий — все, Обычный — от 1 ex, Полустрогий — от 3 ex,
 Строгий — от 10 ex). Чем строже, тем меньше подсветки: Убер-строгий показывает всё, что Очень строгий, и отсекает
 только тир B, Убер-плюс — тиры A и B (мелкий текст без звука). SSS и S не отсекаются никогда.
-Цены обновляются сами каждый день; подорожавший предмет сам поднимается в свой тир (вниз — никогда).
+Цены обновляются сами каждый день; цена сама двигает тиры вверх и вниз (не ниже B).
 Строгость дописывается к имени файла, и в игре в списке видно, какой это фильтр:
 «SkuffDXB filter v1.0 Strict», «SkuffDXB filter v1.0 Uber-strict»…
 

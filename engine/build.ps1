@@ -181,24 +181,27 @@ $sb = New-Object System.Text.StringBuilder
 
 # 0) цена решает вместе с тобой (presets.json -> AutoTier), каждый день по свежим ценам poe.ninja:
 #    • предмет без тира, который стоит от порога, получает оформление и звук этого тира (страховка по цене);
-#    • предмет с тиром, который подорожал до тира повыше, сам поднимается туда. Вниз цена тир не опускает никогда —
-#      твой тир остаётся, даже если предмет подешевел.
+#    • у предмета с тиром тир каждый день ставит цена: подорожал — поднимается, подешевел — опускается.
+#      Ниже B не опускается никогда: что ты отметил, всегда видно. Предмет без цены на poe.ninja держит твой тир.
 $itemsJson = Read-Json (Join-Path $data 'items.json'); $exPerDiv = [double]$itemsJson.exPerDiv
 $priceOf = @{}; foreach ($cat in $itemsJson.categories) { foreach ($i in $cat.items) { if ($null -ne $i.price) { $priceOf[$i.name] = [double]$i.price } } }
-$autoTierOf = @{}; $promoted = @()
+$autoTierOf = @{}; $promoted = @(); $demoted = @()
 $at = if ($pre) { $pre.AutoTier } else { $null }
 $rank = @{ 'SSS' = 0; 'S' = 1; 'A' = 2; 'B' = 3 }
 if ($at -and $exPerDiv) {
     # каталог + всё, что poe.ninja знает сверх каталога (items.json -> категория auto: «Ещё с poe.ninja»)
     foreach ($n in (@($allNames) + @($priceOf.Keys) | Sort-Object -Unique)) {
         if (-not $priceOf.ContainsKey($n) -or $n -eq 'Gold') { continue }
-        if ($baseText -and -not $knownAll.ContainsKey((Get-Match $n).Base)) { continue }   # незнакомое игре название ломает весь фильтр
         $pd = $priceOf[$n]; $pe = $pd * $exPerDiv
         $t = if ([double]$at.SSSdiv -gt 0 -and $pd -ge [double]$at.SSSdiv) { 'SSS' } elseif ([double]$at.Sdiv -gt 0 -and $pd -ge [double]$at.Sdiv) { 'S' } elseif ([double]$at.Aex -gt 0 -and $pe -ge [double]$at.Aex) { 'A' } elseif ([double]$at.Bex -gt 0 -and $pe -ge [double]$at.Bex) { 'B' } else { $null }
+        if ($tierOf.ContainsKey($n)) {   # с тиром: тир по цене, но не ниже B
+            $old = [string]$tierOf[$n]; $new = if ($t) { $t } else { 'B' }
+            if ($new -ne $old) { if ($rank[$new] -lt $rank[$old]) { $promoted += "$n ($old -> $new)" } else { $demoted += "$n ($old -> $new)" }; $tierOf[$n] = $new }
+            continue
+        }
         if (-not $t) { continue }
-        if ($tierOf.ContainsKey($n)) {
-            if ($rank[$t] -lt $rank[[string]$tierOf[$n]]) { $promoted += "$n ($($tierOf[$n]) -> $t)"; $tierOf[$n] = $t }
-        } else { $autoTierOf[$n] = $t }
+        if ($baseText -and -not $knownAll.ContainsKey((Get-Match $n).Base)) { continue }   # незнакомое игре название ломает весь фильтр
+        $autoTierOf[$n] = $t
     }
 }
 # 1) предметы со своим личным звуком
@@ -506,6 +509,7 @@ if ($autoTierOf.Count) {
     $atxt = ($order | ForEach-Object { $tt = $_; $nn = @($autoTierOf.Keys | Where-Object { $autoTierOf[$_] -eq $tt }); if ($nn.Count) { "$tt $($nn.Count)" } }) -join ', '
     Write-Host "  страховка по цене (без тира, но дорогое сегодня): $($autoTierOf.Count) шт. — $atxt" -ForegroundColor Yellow
 }
+if ($demoted.Count) { Write-Host ("  подешевели и опустились в тире (не ниже B): $($demoted.Count) — " + (($demoted | Sort-Object) -join ', ')) -ForegroundColor Yellow }
 if ($promoted.Count) { Write-Host ("  подорожали и поднялись в тире (по цене poe.ninja): $($promoted.Count) — " + (($promoted | Sort-Object) -join ', ')) -ForegroundColor Yellow }
 Write-Host "  без тира: $($untiered.Count) шт. спрятано слоем тиров (режим: $($cfg.Untiered)); без цены на poe.ninja: $($noPrice.Count) шт. — решает NeverSink"
 if ($cfg.CraftBases) { Write-Host "  базы для крафта: $($craftBases.Count) баз в $craftCount блоках — от $($cfg.CraftBrightLevel) ярко-зелёным, ниже ($($cfg.CraftNormalLevel)) тёмно-зелёным, ещё ниже спрятаны; белые под шанс: $(@($cfg.ChanceBases) -join ', ')" }
