@@ -3922,6 +3922,343 @@
      "neversink": "c"
     }
    ]
+  },
+  {
+   "title": "Ещё с poe.ninja",
+   "auto": true,
+   "sub": "нет в каталоге · дорогие подсвечиваются сами (страховка по цене), тир можно дать руками · список обновляется каждый день",
+   "items": [
+    {
+     "name": "Uncut Spirit Gem (Level 16)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.113
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 4)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0791
+    },
+    {
+     "name": "Uncut Skill Gem (Level 19)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0756
+    },
+    {
+     "name": "Iron Rune",
+     "icon": null,
+     "price": 0.0627
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 7)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0338
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 11)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0338
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 17)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0305
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 5)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0279
+    },
+    {
+     "name": "Lesser Body Rune",
+     "icon": null,
+     "price": 0.027
+    },
+    {
+     "name": "Uncut Skill Gem (Level 7)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0268
+    },
+    {
+     "name": "Robust Rune",
+     "icon": null,
+     "price": 0.0254
+    },
+    {
+     "name": "Body Rune",
+     "icon": null,
+     "price": 0.025
+    },
+    {
+     "name": "Ward Rune",
+     "icon": null,
+     "price": 0.0248
+    },
+    {
+     "name": "Uncut Support Gem (Level 4)",
+     "icon": null,
+     "price": 0.0242
+    },
+    {
+     "name": "Resolve Rune",
+     "icon": null,
+     "price": 0.0229
+    },
+    {
+     "name": "Adept Rune",
+     "icon": null,
+     "price": 0.0228
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 10)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0222
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 18)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0217
+    },
+    {
+     "name": "Lesser Robust Rune",
+     "icon": null,
+     "price": 0.0215
+    },
+    {
+     "name": "Lesser Adept Rune",
+     "icon": null,
+     "price": 0.0207
+    },
+    {
+     "name": "Lesser Iron Rune",
+     "icon": null,
+     "price": 0.0203
+    },
+    {
+     "name": "Storm Rune",
+     "icon": null,
+     "price": 0.0189
+    },
+    {
+     "name": "Rebirth Rune",
+     "icon": null,
+     "price": 0.0188
+    },
+    {
+     "name": "Uncut Support Gem (Level 3)",
+     "icon": null,
+     "price": 0.0182
+    },
+    {
+     "name": "Uncut Support Gem (Level 5)",
+     "icon": null,
+     "price": 0.0162
+    },
+    {
+     "name": "Lesser Ward Rune",
+     "icon": null,
+     "price": 0.0147
+    },
+    {
+     "name": "Uncut Skill Gem (Level 1)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0144
+    },
+    {
+     "name": "Lesser Resolve Rune",
+     "icon": null,
+     "price": 0.014
+    },
+    {
+     "name": "Uncut Skill Gem (Level 8)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0138
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 13)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0131
+    },
+    {
+     "name": "Desert Rune",
+     "icon": null,
+     "price": 0.0128
+    },
+    {
+     "name": "Greater Body Rune",
+     "icon": null,
+     "price": 0.0117
+    },
+    {
+     "name": "Glacial Rune",
+     "icon": null,
+     "price": 0.0104
+    },
+    {
+     "name": "Uncut Skill Gem (Level 11)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0103
+    },
+    {
+     "name": "Uncut Skill Gem (Level 5)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0102
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 12)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.00934
+    },
+    {
+     "name": "Lesser Storm Rune",
+     "icon": null,
+     "price": 0.00889
+    },
+    {
+     "name": "Lesser Glacial Rune",
+     "icon": null,
+     "price": 0.00832
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 6)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.00737
+    },
+    {
+     "name": "Inspiration Rune",
+     "icon": null,
+     "price": 0.00675
+    },
+    {
+     "name": "Uncut Skill Gem (Level 2)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00647
+    },
+    {
+     "name": "Uncut Skill Gem (Level 16)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00572
+    },
+    {
+     "name": "Lesser Rebirth Rune",
+     "icon": null,
+     "price": 0.00538
+    },
+    {
+     "name": "Uncut Skill Gem (Level 3)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00437
+    },
+    {
+     "name": "Uncut Skill Gem (Level 9)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00372
+    },
+    {
+     "name": "Greater Rebirth Rune",
+     "icon": null,
+     "price": 0.0036
+    },
+    {
+     "name": "Uncut Support Gem (Level 2)",
+     "icon": null,
+     "price": 0.0034
+    },
+    {
+     "name": "Lesser Desert Rune",
+     "icon": null,
+     "price": 0.00339
+    },
+    {
+     "name": "Lesser Inspiration Rune",
+     "icon": null,
+     "price": 0.00337
+    },
+    {
+     "name": "Mind Rune",
+     "icon": null,
+     "price": 0.00322
+    },
+    {
+     "name": "Uncut Skill Gem (Level 15)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00305
+    },
+    {
+     "name": "Uncut Skill Gem (Level 4)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00294
+    },
+    {
+     "name": "Uncut Skill Gem (Level 10)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00266
+    },
+    {
+     "name": "Greater Mind Rune",
+     "icon": null,
+     "price": 0.0024
+    },
+    {
+     "name": "Uncut Skill Gem (Level 13)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0023
+    },
+    {
+     "name": "Greater Inspiration Rune",
+     "icon": null,
+     "price": 0.0021
+    },
+    {
+     "name": "Uncut Skill Gem (Level 14)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00208
+    },
+    {
+     "name": "Uncut Skill Gem (Level 12)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00205
+    },
+    {
+     "name": "Uncut Skill Gem (Level 17)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00191
+    },
+    {
+     "name": "Uncut Skill Gem (Level 6)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00184
+    },
+    {
+     "name": "Stone Rune",
+     "icon": null,
+     "price": 0.00169
+    },
+    {
+     "name": "Lesser Mind Rune",
+     "icon": null,
+     "price": 0.00155
+    },
+    {
+     "name": "Uncut Support Gem (Level 1)",
+     "icon": null,
+     "price": 0.00152
+    },
+    {
+     "name": "Lesser Stone Rune",
+     "icon": null,
+     "price": 0.00142
+    },
+    {
+     "name": "Uncut Skill Gem (Level 18)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.000946
+    },
+    {
+     "name": "Greater Stone Rune",
+     "icon": null,
+     "price": 0.000719
+    }
+   ]
   }
  ]
 }

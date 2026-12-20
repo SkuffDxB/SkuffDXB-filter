@@ -33,9 +33,9 @@ A strict Path of Exile 2 loot filter built on top of NeverSink's filter (any lev
 
 No sound in game? Check *Options → Audio*: master, effects and *Item Filter* volume. The installer writes `install-log.txt` with everything it did.
 
-### 📺 Twitch — [twitch.tv/skuffdxbgaming](https://www.twitch.tv/skuffdxbgaming)
+### 📺 Twitch — [twitch.tv/skuffdxbgaming](https://www.twitch.tv/skuffdxbgaming) · ▶ [YouTube](https://www.youtube.com/@SkuffDXBGaming) · ♪ [TikTok](https://www.tiktok.com/@skuffdxbgaming)
 
-The filter is made by **Skuff**: Path of Exile 2 streams every evening, playing from Dubai. Watch it in action, ask questions about the filter or suggest what to add — **[come to the stream](https://www.twitch.tv/skuffdxbgaming)**.
+The filter is made by **Skuff**: Path of Exile 2 streams every evening, playing from Dubai. Watch it in action, ask questions about the filter or suggest what to add — **[come to the stream](https://www.twitch.tv/skuffdxbgaming)**. Videos and clips — on [YouTube](https://www.youtube.com/@SkuffDXBGaming) and [TikTok](https://www.tiktok.com/@skuffdxbgaming).
 
 ### What the filter does
 
@@ -43,7 +43,8 @@ The filter is made by **Skuff**: Path of Exile 2 streams every evening, playing 
 * **Uniques**: bases that can drop a unique worth 1+ div (or one popular in builds) get the unique sound; the most expensive ones (Headhunter, Mageblood, Temporalis…) are SSS; cheap ones are hidden.
 * **Crafting bases** (white and magic): item level 82+ — bright green, 81 — dark green, lower — hidden. White Heavy Belt / Utility Belt are shown for chancing.
 * **Tablets and fragments** are always shown. Runes, soul cores and idols worth 10+ exalted are tier A.
-* **Strict mode**: everything you did not choose is hidden; gold (5000+), waystones, quest items and other NeverSink essentials stay.
+* **Strict mode**: everything you did not choose is hidden; gold (5000+), waystones, quest items and other NeverSink essentials stay. Nothing valuable slips through: uniques on bases NeverSink rates as valuable, rares on the best ilvl 82+ bases and rare jewellery are shown as NeverSink shows them, and brand-new items NeverSink does not know yet are shown in pink.
+* **Price safety net**: an item without a tier that is worth 5+ exalted today (poe.ninja, updated daily) is highlighted automatically — tier B from 5 ex, A from 10 ex, S from 1 div, SSS from 100 div — so nothing that went up in price gets hidden. Items poe.ninja has no price for are never hidden by the tier layer: NeverSink decides them.
 
 Prices: [poe.ninja](https://poe.ninja). Base filter: [NeverSink's filter](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2) via [FilterBlade](https://www.filterblade.xyz). The default sounds are Russian memes — upload your own if you prefer.
 
@@ -84,9 +85,9 @@ The filter, its sounds, the builder and the installer are provided **"as is", wi
 
 Нет звуков в игре? Проверь *Options → Audio*: общая громкость, эффекты и *Item Filter*. Установщик пишет отчёт `install-log.txt`.
 
-### 📺 Twitch — [twitch.tv/skuffdxbgaming](https://www.twitch.tv/skuffdxbgaming)
+### 📺 Twitch — [twitch.tv/skuffdxbgaming](https://www.twitch.tv/skuffdxbgaming) · ▶ [YouTube](https://www.youtube.com/@SkuffDXBGaming) · ♪ [TikTok](https://www.tiktok.com/@skuffdxbgaming)
 
-Фильтр делает **Skuff**: стримы Path of Exile 2 каждый вечер, играю из Дубая. Заходи посмотреть фильтр в деле, спросить или предложить, что добавить — **[на стрим](https://www.twitch.tv/skuffdxbgaming)**.
+Фильтр делает **Skuff**: стримы Path of Exile 2 каждый вечер, играю из Дубая. Заходи посмотреть фильтр в деле, спросить или предложить, что добавить — **[на стрим](https://www.twitch.tv/skuffdxbgaming)**. Видео и нарезки — на [YouTube](https://www.youtube.com/@SkuffDXBGaming) и в [TikTok](https://www.tiktok.com/@skuffdxbgaming).
 
 ### Что делает фильтр
 
@@ -94,7 +95,8 @@ The filter, its sounds, the builder and the installer are provided **"as is", wi
 * **Уники**: база, на которой бывает уник от 1 div (или популярный в билдах), — со звуком уников; самые дорогие (Headhunter, Mageblood, Temporalis…) — SSS; дешёвые спрятаны.
 * **Базы для крафта** (белые и синие): ilvl 82+ — ярко-зелёные, 81 — тёмно-зелёные, ниже — спрятаны. Белые Heavy Belt / Utility Belt — под шанс.
 * **Таблички и фрагменты** — всегда видно. Руны, ядра душ и идолы от 10 ex — тир A.
-* **Строгий режим**: всё невыбранное спрятано; золото (от 5000), вейстоуны, квестовые и другие важные вещи NeverSink остаются.
+* **Строгий режим**: всё невыбранное спрятано; золото (от 5000), вейстоуны, квестовые и другие важные вещи NeverSink остаются. Ценное не теряется: уники на базах, которые NeverSink считает ценными, редкие вещи на лучших базах ilvl 82+ и редкая бижутерия показываются как в NeverSink, а совсем новые предметы, которых NeverSink ещё не знает, — розовым.
+* **Страховка по цене**: предмет без тира, который сегодня стоит от 5 ex (poe.ninja, обновляется каждый день), подсвечивается сам — тир B от 5 ex, A от 10 ex, S от 1 div, SSS от 100 div, — так подорожавшее не спрячется. Предметы без цены на poe.ninja слой тиров не прячет: их решает NeverSink.
 
 Цены — [poe.ninja](https://poe.ninja). Основа — [фильтр NeverSink](https://github.com/NeverSinkDev/NeverSink-Filter-for-PoE2) через [FilterBlade](https://www.filterblade.xyz).
 

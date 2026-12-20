@@ -195,6 +195,31 @@ foreach ($t in $order) {
         else { [void]$sb.AppendLine((Style-Block $t "Show # tier $t" $c $tierSound[$t])) }
     }
 }
+# 2а) страховка по цене (presets.json -> AutoTier): предмет без тира, который по сегодняшней цене poe.ninja
+# стоит от порога, получает оформление и звук этого тира — чтобы подорожавшее не пряталось, пока ему не дали тир руками
+$itemsJson = Read-Json (Join-Path $data 'items.json'); $exPerDiv = [double]$itemsJson.exPerDiv
+$priceOf = @{}; foreach ($cat in $itemsJson.categories) { foreach ($i in $cat.items) { if ($null -ne $i.price) { $priceOf[$i.name] = [double]$i.price } } }
+$autoTierOf = @{}
+$at = if ($pre) { $pre.AutoTier } else { $null }
+if ($at -and $exPerDiv) {
+    # каталог + всё, что poe.ninja знает сверх каталога (items.json -> категория auto: «Ещё с poe.ninja»)
+    foreach ($n in (@($allNames) + @($priceOf.Keys) | Sort-Object -Unique)) {
+        if ($tierOf.ContainsKey($n) -or -not $priceOf.ContainsKey($n) -or $n -eq 'Gold') { continue }
+        if ($baseText -and -not $knownAll.ContainsKey((Get-Match $n).Base)) { continue }   # незнакомое игре название ломает весь фильтр
+        $pd = $priceOf[$n]; $pe = $pd * $exPerDiv
+        $t = if ([double]$at.SSSdiv -gt 0 -and $pd -ge [double]$at.SSSdiv) { 'SSS' } elseif ([double]$at.Sdiv -gt 0 -and $pd -ge [double]$at.Sdiv) { 'S' } elseif ([double]$at.Aex -gt 0 -and $pe -ge [double]$at.Aex) { 'A' } elseif ([double]$at.Bex -gt 0 -and $pe -ge [double]$at.Bex) { 'B' } else { $null }
+        if ($t) { $autoTierOf[$n] = $t }
+    }
+    foreach ($t in $order) {
+        $names = @($autoTierOf.Keys | Where-Object { $autoTierOf[$_] -eq $t })
+        if (-not $names.Count) { continue }
+        $lim = switch ($t) { 'SSS' { "$($at.SSSdiv) div" } 'S' { "$($at.Sdiv) div" } 'A' { "$($at.Aex) ex" } 'B' { "$($at.Bex) ex" } }
+        foreach ($c in (Cond-Lines $names)) {
+            if ($plainTiers.ContainsKey($t)) { [void]$sb.AppendLine("Show # auto tier ${t} by price (>= $lim): plain at $($pre.label)`r`n$c`r`n`tSetFontSize 32`r`n`tDisableDropSound True`r`n") }
+            else { [void]$sb.AppendLine((Style-Block $t "Show # auto tier $t by price (>= $lim, poe.ninja $($itemsJson.date))" $c $tierSound[$t])) }
+        }
+    }
+}
 # 2б) базы для крафта: берём экономические списки из основы (их FilterBlade считает по трейду) и красим зелёным (стиль Craft)
 $craftCount = 0; $craftBases = @(); $craftSeen = @{}
 if ($cfg.CraftBases -and $baseBlocks.Count) {
@@ -247,7 +272,8 @@ if ($chance.Count) {
 $keptU = 0; $specialDone = $false
 function Emit-Special {
     foreach ($b in $baseBlocks) {
-        if ($b.Key -like 'uniques/*' -and (Test-Key $b.Key $cfg.KeepFromBase)) {
+        # uniques/restex («неизвестный уник») ловит все уники подряд — он стоит в конце, в строгом блоке, после «прятать дешёвые»
+        if ($b.Key -like 'uniques/*' -and $b.Key -ne 'uniques/restex' -and (Test-Key $b.Key $cfg.KeepFromBase)) {
             [void]$sb.AppendLine($b.Head); foreach ($l in $b.Lines) { [void]$sb.AppendLine($l) }; [void]$sb.AppendLine(''); $script:keptU++
         }
     }
@@ -377,6 +403,10 @@ if ($cfg.Campaign -and $cfg.Campaign.Class -and @($cfg.Campaign.Types).Count) {
 # новые предметы из Uber-strict (catalog.json -> nsDecides): пока без тира, их показывает NeverSink, а не прячем мы
 $nsDecides = @{}; foreach ($n in @((Read-Json (Join-Path $data 'catalog.json')).nsDecides)) { if ($n) { $nsDecides[$n] = 1 } }
 $untiered = @($allNames | Where-Object { -not $tierOf.ContainsKey($_) -and -not $nsDecides.ContainsKey($_) })
+# Без цены на poe.ninja (нет данных — не значит дёшево) и золото слой тиров не прячет: их решает NeverSink и правило золота.
+# Подсвеченное страховкой по цене уже показано выше.
+$noPrice = @($untiered | Where-Object { -not $priceOf.ContainsKey($_) })
+$untiered = @($untiered | Where-Object { $priceOf.ContainsKey($_) -and $_ -ne 'Gold' -and -not $autoTierOf.ContainsKey($_) })
 # В строгом режиме блок не нужен (в конце и так прячется всё). Иначе берём только названия, которые знает основа:
 # незнакомое игре название ломает загрузку всего фильтра.
 $untieredOut = @($untiered)
@@ -405,12 +435,20 @@ if ([int]$cfg.GoldMinStack -gt 0) {
 # 5) основа
 if ($baseText -and $cfg.Strict) {
     # Строгий режим: из основы берём только то, без чего нельзя играть (KeepFromBase), всё остальное прячем.
-    [void]$sb.AppendLine("#=============== STRICT: only KeepFromBase blocks from $baseFile, everything else hidden ===============")
+    # Основа идёт целиком и в своём порядке, но всё, что она показывает и чего нет в KeepFromBase, превращается в Hide.
+    # Так до блоков «неизвестный предмет» (anyremaining/restex, uniques/restex) доходят только вещи, которых NeverSink не знает
+    # (новые в лиге) — их показываем, а не прячем вслепую.
+    [void]$sb.AppendLine("#=============== STRICT: only KeepFromBase blocks from $baseFile are shown, the rest of it turned into Hide ===============")
     [void]$sb.AppendLine('')
     $kept = 0
     foreach ($b in $baseBlocks) {
-        if (-not $b.Key -or $b.Key -like 'uniques/*' -or -not (Test-Key $b.Key $cfg.KeepFromBase)) { continue }
-        [void]$sb.AppendLine($b.Head); foreach ($l in $b.Lines) { [void]$sb.AppendLine($l) }; [void]$sb.AppendLine(''); $kept++
+        $isCont = @($b.Lines | Where-Object { $_ -match '^\s*Continue\b' }).Count -gt 0
+        $keep = $b.Key -and (Test-Key $b.Key $cfg.KeepFromBase)
+        if ($keep -and $b.Key -like 'uniques/*' -and $b.Key -ne 'uniques/restex') { continue }   # уже стоят выше, до «прятать дешёвые уники»
+        if ($keep) { [void]$sb.AppendLine($b.Head); foreach ($l in $b.Lines) { [void]$sb.AppendLine($l) }; [void]$sb.AppendLine(''); $kept++; continue }
+        if ($isCont) { continue }   # оформление с Continue без «показать» не нужно
+        $cond = @($b.Lines | Where-Object { $_ -notmatch '^\s*(Set|Play|Minimap|CustomAlert|DisableDrop|EnableDrop)' })
+        [void]$sb.AppendLine("Hide # strict: $($b.Key)"); foreach ($l in $cond) { [void]$sb.AppendLine($l) }; [void]$sb.AppendLine('')
     }
     [void]$sb.AppendLine("Hide # strict: everything not chosen above`r`n")
 } elseif ($cfg.Strict) {
@@ -454,7 +492,11 @@ if ($uniqInfo) {
     Write-Host ("  уники: {0} баз со звуком, {1} баз спрятано, {2} баз с дорогой только рунической версией — показаны тихо, без звука (порог {3} div, цены от {4})  {5}" -f $uniqHigh.Count, $(if ($cfg.Uniques.HideCheaper) { $uniqLow.Count } else { 0 }), $uniqRune.Count, $cfg.Uniques.MinPrice, $uniqInfo.date, $usnd)
 }
 if ($campCount) { Write-Host "  автонастройка кампании: $($cfg.Campaign.Class) — типов: $campCount" }
-Write-Host "  без тира: $($untiered.Count) шт. (режим: $($cfg.Untiered))"
+if ($autoTierOf.Count) {
+    $atxt = ($order | ForEach-Object { $tt = $_; $nn = @($autoTierOf.Keys | Where-Object { $autoTierOf[$_] -eq $tt }); if ($nn.Count) { "$tt $($nn.Count)" } }) -join ', '
+    Write-Host "  страховка по цене (без тира, но дорогое сегодня): $($autoTierOf.Count) шт. — $atxt" -ForegroundColor Yellow
+}
+Write-Host "  без тира: $($untiered.Count) шт. спрятано слоем тиров (режим: $($cfg.Untiered)); без цены на poe.ninja: $($noPrice.Count) шт. — решает NeverSink"
 if ($cfg.CraftBases) { Write-Host "  базы для крафта: $($craftBases.Count) баз в $craftCount блоках — от $($cfg.CraftBrightLevel) ярко-зелёным, ниже ($($cfg.CraftNormalLevel)) тёмно-зелёным, ещё ниже спрятаны; белые под шанс: $(@($cfg.ChanceBases) -join ', ')" }
 if ($uniqSSS.Count) { Write-Host "  уники от $($cfg.Uniques.SSSMinPrice) div -> SSS: $(($uniqSSS | Sort-Object) -join ', ')" }
 if ($cfg.Strict) { Write-Host "  СТРОГИЙ РЕЖИМ: всё невыбранное спрятано; из основы оставлено блоков: $kept ($($cfg.KeepFromBase -join ', '))" -ForegroundColor Magenta }

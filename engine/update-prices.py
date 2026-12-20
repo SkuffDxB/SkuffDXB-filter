@@ -106,9 +106,9 @@ def main():
     # ---- sanity: never overwrite good data with an empty/broken answer ----
     items_path = os.path.join(DATA, 'items.json')
     items = rj(items_path)
-    names = [x['name'] for c in items['categories'] for x in c['items']]
+    names = [x['name'] for c in items['categories'] if not c.get('auto') for x in c['items']]
     hit = sum(1 for n in names if n in prices)
-    old_hit = sum(1 for c in items['categories'] for x in c['items'] if x.get('price'))
+    old_hit = sum(1 for c in items['categories'] if not c.get('auto') for x in c['items'] if x.get('price'))
     if 'Exalted Orb' not in prices or hit < max(100, old_hit * 0.6):
         raise SystemExit(f'poe.ninja gave too little data ({hit} of {len(names)} items) — old prices kept.')
     old_uniques = rj(os.path.join(DATA, 'uniques.json'))
@@ -124,6 +124,21 @@ def main():
                 if x.get('price') != p:
                     changed += 1
                 x['price'] = p
+    # ---- everything poe.ninja prices but the catalog does not have -> category "auto" (rebuilt every day).
+    #      The filter's price safety net (presets.json -> AutoTier) highlights the expensive ones; a tier can be given by hand.
+    cats = [c for c in items['categories'] if not c.get('auto')]
+    fixed = {x['name'] for c in cats for x in c['items']}
+    icon_of = {}
+    for c in cats:
+        for x in c['items']:
+            m = re.match(r'^(Uncut (?:Skill|Spirit|Support) Gem) \(Level \d+\)$', x['name'])
+            if m and x.get('icon'): icon_of.setdefault(m.group(1), x['icon'])
+    extra = sorted(((n, p) for n, p in prices.items() if n not in fixed and p), key=lambda np: -np[1])
+    if extra:
+        cats.append({'title': 'Ещё с poe.ninja', 'auto': True,
+                     'sub': 'нет в каталоге · дорогие подсвечиваются сами (страховка по цене), тир можно дать руками · список обновляется каждый день',
+                     'items': [{'name': n, 'icon': icon_of.get(re.sub(r' \(Level \d+\)$', '', n)), 'price': r3(p)} for n, p in extra]})
+    items['categories'] = cats
     rates = (core or {}).get('rates', {})
     items['exPerDiv'] = round(rates.get('exalted') or 1 / prices['Exalted Orb'])
     items['league'], items['date'] = league, today
