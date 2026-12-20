@@ -5,14 +5,14 @@
 # ============================================================================
 @{
     # Как фильтр будет называться в игре (Options -> UI -> Item Filter)
-    FilterName = 'SkuffDXB filter v0.1'
+    FilterName = 'SkuffDXB filter v1.0'
 
     # Папка со звуками в папке игры (латиницей — так игра надёжнее их находит)
     SoundFolder = 'FourSonsSounds'
 
     # ПРЕСЕТ СТРОГОСТИ (как переключатель в шапке конструктора): soft, regular, semi-strict, strict, very-strict,
     # uber-strict, uber-plus-strict — см. data\presets.json. Выбирает основу NeverSink и дописывает тип в имя файла:
-    # «SkuffDXB filter v0.1 Very-strict.filter». '' — без пресета, основа из BaseFilter, имя без типа.
+    # «SkuffDXB filter v1.0 Very-strict.filter». '' — без пресета, основа из BaseFilter, имя без типа.
     Preset = 'very-strict'
 
     # АВТОНАСТРОЙКА ДЛЯ КАМПАНИИ (конструктор: «Предметы» → «Автонастройка»): класс и типы предметов из data\campaign.json.

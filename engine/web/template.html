@@ -316,7 +316,7 @@ if(!ST||!ST.tiers)ST=fresh();
   if(!PRESETS[s.Preset])s.Preset=PRESETS[d.Preset]?d.Preset:DATA.defaultPreset;
   ST.sounds=ST.sounds||{};for(const k of SLOTS)if(!ST.sounds[k])ST.sounds[k]={kind:'lib',id:DATA.defaultSounds[k]};})();
 let S=ST.settings, brush='S';
-// имя фильтра в игре = название + тип (строгость): «SkuffDXB filter v0.1 Uber-strict» (так же в engine\build.ps1)
+// имя фильтра в игре = название + тип (строгость): «SkuffDXB filter v1.0 Uber-strict» (так же в engine\build.ps1)
 const fullName=()=>{const n=String(S.FilterName||''),l=presetOf(S.Preset).label;return n.toLowerCase().endsWith(' '+l.toLowerCase())?n:n+' '+l;};
 function persist(){try{localStorage.setItem(LS,JSON.stringify(ST))}catch{}}
 

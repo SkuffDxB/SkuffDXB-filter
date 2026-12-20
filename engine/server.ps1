@@ -50,7 +50,7 @@ function Render-Settings($s) {
 
     # ПРЕСЕТ СТРОГОСТИ (как переключатель в шапке конструктора): soft, regular, semi-strict, strict, very-strict,
     # uber-strict, uber-plus-strict — см. data\presets.json. Выбирает основу NeverSink и дописывает тип в имя файла:
-    # «SkuffDXB filter v0.1 Very-strict.filter». '' — без пресета, основа из BaseFilter, имя без типа.
+    # «SkuffDXB filter v1.0 Very-strict.filter». '' — без пресета, основа из BaseFilter, имя без типа.
     Preset = $(Q $s.Preset)
 
     # АВТОНАСТРОЙКА ДЛЯ КАМПАНИИ (конструктор: «Предметы» → «Автонастройка»): класс и типы предметов из data\campaign.json.

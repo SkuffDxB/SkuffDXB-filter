@@ -34,8 +34,10 @@ if ($Preset) {   # с -Preset правила пресета накладываю
     if ($cfg.Uniques) { $cfg.Uniques.HideCheaper = [bool]$pre.HideCheaper }
 }
 $baseFile = if ($pre) { $pre.file } else { $cfg.BaseFilter }
-# имя в игре = название + тип фильтра: «SkuffDXB filter v0.1 Uber-strict»
+# имя в игре = название + тип фильтра: «SkuffDXB filter v1.0 Uber-strict»
 $fullName = [string]$cfg.FilterName
+# у друзей settings.psd1 не обновляется с GitHub — старое стандартное имя («SkuffDXB filter v0.1») меняем на текущую версию
+if ($fullName -match '^SkuffDXB filter v[\d.]+$') { $ds = Read-Json (Join-Path $engine 'web\default-settings.json'); if ($ds.FilterName) { $fullName = [string]$ds.FilterName } }
 if ($pre -and -not $fullName.ToLower().EndsWith(' ' + $pre.label.ToLower())) { $fullName = "$fullName $($pre.label)" }
 
 $game = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'My Games\Path of Exile 2'
