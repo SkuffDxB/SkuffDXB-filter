@@ -70,6 +70,8 @@ if ($gameFile -and (Test-Path -LiteralPath $gameFile)) {
         Write-Host 'Чтобы снова получать автообновления этим способом — запусти INSTALL.bat.'
         return
     }
+    # наш — запоминаем сразу: git pull ниже может вернуть «READY FILTER» к версии с GitHub, а пересборки может не быть
+    Set-Content -LiteralPath $state -Value (Get-Hash $gameFile)
 }
 
 # 1) свежие цены
