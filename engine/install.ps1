@@ -10,7 +10,8 @@
 #  Сообщения — на языке Windows (русский или английский).
 #  Другие фильтры не трогает.
 # ============================================================================
-param([string]$GameDir, [switch]$NoSound, [switch]$AssumeGameClosed, [string]$Lang, [switch]$AcceptTerms)
+param([string]$GameDir, [switch]$NoSound, [switch]$AssumeGameClosed, [string]$Lang, [switch]$AcceptTerms, [switch]$NoAutoUpdate)
+#   -NoAutoUpdate — не включать автообновление (задача Windows каждые 6 часов); с -GameDir оно тоже не включается
 #   для проверки: -GameDir своя папка, -NoSound без звука, -AssumeGameClosed не смотреть, запущена ли игра, -Lang ru|en;
 #   -AcceptTerms — условия уже приняты (update.ps1 спрашивает сам до скачивания), не спрашивать ещё раз
 $ErrorActionPreference = 'Stop'
@@ -168,6 +169,13 @@ if (-not $NoSound) {
             Start-Sleep -Seconds 4; $pl.Stop(); $pl.Close()
         } catch { }
     }
+}
+
+# ---------- автообновление: каждые 6 часов свежие цены с GitHub -> пересборка -> в игру ----------
+if (-not $NoAutoUpdate -and -not $GameDir) {
+    Write-Host ''
+    try { & (Join-Path $engine 'daily-game-update.ps1') -Register }
+    catch { Write-Host "  $(T 'Автообновление включить не вышло' 'Could not turn on auto update'): $($_.Exception.Message)" -ForegroundColor Yellow; Write-Host (T '  Обновляй вручную: «UPDATE FROM GITHUB.bat».' '  Update by hand: «UPDATE FROM GITHUB.bat».') -ForegroundColor Yellow }
 }
 
 Write-Host ''

@@ -5,3 +5,6 @@ __pycache__/
 install-log.txt
 prices-log.txt
 daily-log.txt
+auto-update-log.txt
+auto-update-state.txt
+sound-candidates/

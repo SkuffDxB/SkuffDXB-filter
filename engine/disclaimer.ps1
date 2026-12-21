@@ -26,6 +26,9 @@ function Confirm-Terms {
     - изменит настройки игры poe2_production_Config.ini: выберет этот
       фильтр и включит громкость звуков фильтра. Копия прежних настроек
       сохраняется рядом: poe2_production_Config.ini.before-4sons
+    - включит автообновление: задача Windows «SkuffDXB filter daily»
+      каждые 6 часов скачивает с GitHub свежие цены и пересобирает
+      фильтр (без окон). Выключить — «AUTO UPDATE OFF.bat».
 
    Ты пользуешься всем этим на свой страх и риск и по своему усмотрению.
 '@ @'
@@ -45,6 +48,9 @@ function Confirm-Terms {
     - edit the game settings file poe2_production_Config.ini: select this
       filter and turn on the item filter sound volume. A backup of the
       previous settings is kept next to it: poe2_production_Config.ini.before-4sons
+    - turn on auto update: a Windows task «SkuffDXB filter daily»
+      downloads fresh prices from GitHub every 6 hours and rebuilds the
+      filter (no windows). To turn it off — «AUTO UPDATE OFF.bat».
 
    You use all of this at your own risk and at your own discretion.
 '@

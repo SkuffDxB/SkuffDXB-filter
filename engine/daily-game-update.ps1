@@ -1,39 +1,120 @@
 ﻿# ============================================================================
-#  Каждый день на этом компьютере (задача Windows «SkuffDXB filter daily»):
-#  берёт сегодняшние цены с GitHub (их там в 04:00 UTC обновляет Action «Daily prices»),
-#  пересобирает фильтр с твоими тирами и звуками и кладёт его в игру.
-#  Не вышло забрать с GitHub — берёт цены прямо с poe.ninja.
-#  Поставить задачу:  .\daily-game-update.ps1 -Register      Убрать:  .\daily-game-update.ps1 -Remove
-#  Отчёт последнего запуска: daily-log.txt в корне папки.
+#  АВТООБНОВЛЕНИЕ фильтра в игре — каждые 6 часов (задача Windows «SkuffDXB filter daily»).
+#  Цены на GitHub обновляет Action «Daily prices» каждые 6 часов (00/06/12/18 UTC);
+#  эта задача через час после него (01/07/13/19 UTC, у тебя — по местному времени) и при входе в Windows:
+#   1) берёт свежие цены с GitHub: git pull, если папка — git-репозиторий (у Oryx),
+#      иначе просто скачивает data\items.json и data\uniques.json (у игроков: ни git, ни Python не нужны);
+#   2) пересобирает фильтр с ТВОИМИ тирами, настройками и звуками и кладёт его в игру.
+#  Фильтр, который ты собрал сам в конструкторе (браузер) и записал в игру, не трогает.
+#  Окно не появляется (из полноэкранной игры не выкидывает). INSTALL.bat ставит задачу сам.
+#  Включить:  .\daily-game-update.ps1 -Register  («AUTO UPDATE ON.bat»)
+#  Выключить: .\daily-game-update.ps1 -Remove    («AUTO UPDATE OFF.bat»)
+#  Отчёт последнего запуска: auto-update-log.txt в корне папки.
 # ============================================================================
-param([switch]$Register, [switch]$Remove, [string]$At = '09:30')
+param([switch]$Register, [switch]$Remove)
 $ErrorActionPreference = 'Stop'
 $engine = Split-Path -Parent $MyInvocation.MyCommand.Path
 $root = Split-Path -Parent $engine
-$task = 'SkuffDXB filter daily'
+$task = 'SkuffDXB filter daily'   # старое имя: задача из прошлых версий заменяется этой
+$hours = 6
+$ru = @('ru', 'uk', 'be', 'kk') -contains (Get-UICulture).TwoLetterISOLanguageName
+function T([string]$r, [string]$e) { if ($ru) { $r } else { $e } }
 
-if ($Remove) { Unregister-ScheduledTask -TaskName $task -Confirm:$false; Write-Host "Задача «$task» убрана."; return }
+if ($Remove) {
+    if (Get-ScheduledTask -TaskName $task -ErrorAction SilentlyContinue) { Unregister-ScheduledTask -TaskName $task -Confirm:$false; Write-Host (T "Автообновление выключено (задача «$task» убрана)." "Auto update is off (task «$task» removed).") -ForegroundColor Yellow }
+    else { Write-Host (T 'Автообновление и так выключено.' 'Auto update is already off.') }
+    return
+}
 if ($Register) {
-    $log = Join-Path $root 'daily-log.txt'
-    $arg = "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command `"& '$($MyInvocation.MyCommand.Path)' *> '$log'`""
-    $action = New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $arg -WorkingDirectory $root
-    $triggers = @((New-ScheduledTaskTrigger -Daily -At $At), (New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME"))
-    $set = New-ScheduledTaskSettingsSet -StartWhenAvailable -RunOnlyIfNetworkAvailable -ExecutionTimeLimit (New-TimeSpan -Minutes 20) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
-    Register-ScheduledTask -TaskName $task -Action $action -Trigger $triggers -Settings $set -Description 'SkuffDXB filter: fresh poe.ninja prices from GitHub, rebuild, put into the game' -Force | Out-Null
-    Write-Host "Готово: каждый день в $At (и при входе в Windows) фильтр в игре обновится сам. Отчёт: $log" -ForegroundColor Green
+    $log = Join-Path $root 'auto-update-log.txt'
+    $q = { param($s) $s.Replace("'", "''") }
+    $ps = Join-Path $env:WINDIR 'System32\WindowsPowerShell\v1.0\powershell.exe'
+    $psArgs = "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -Command `"& '$(& $q $MyInvocation.MyCommand.Path)' *> '$(& $q $log)'`""
+    # conhost --headless: никакого окна вообще (просто -WindowStyle Hidden на Windows 11 мигает окном и может свернуть игру)
+    $conhost = Join-Path $env:WINDIR 'System32\conhost.exe'
+    $action = if (Test-Path -LiteralPath $conhost) { New-ScheduledTaskAction -Execute $conhost -Argument "--headless `"$ps`" $psArgs" -WorkingDirectory $root }
+              else { New-ScheduledTaskAction -Execute $ps -Argument $psArgs -WorkingDirectory $root }
+    # первый запуск — ближайший час «через час после GitHub» (01/07/13/19 UTC), дальше каждые 6 часов
+    $now = [DateTime]::UtcNow; $start = $now.Date.AddHours(1); while ($start -lt $now) { $start = $start.AddHours($hours) }
+    $every = New-ScheduledTaskTrigger -Once -At $start.ToLocalTime() -RepetitionInterval (New-TimeSpan -Hours $hours)
+    $set = New-ScheduledTaskSettingsSet -StartWhenAvailable -RunOnlyIfNetworkAvailable -ExecutionTimeLimit (New-TimeSpan -Minutes 20) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -MultipleInstances IgnoreNew
+    $desc = 'SkuffDXB filter: every 6 hours fresh poe.ninja prices from GitHub, rebuild with your tiers, put into the game'
+    $logon = $true
+    try { Register-ScheduledTask -TaskName $task -Action $action -Trigger @($every, (New-ScheduledTaskTrigger -AtLogOn -User "$env:USERDOMAIN\$env:USERNAME")) -Settings $set -Description $desc -Force -ErrorAction Stop | Out-Null }
+    catch { $logon = $false; Register-ScheduledTask -TaskName $task -Action $action -Trigger $every -Settings $set -Description $desc -Force | Out-Null }   # без прав на «при входе» — только по времени
+    $when = if ($logon) { T ' (и при входе в Windows)' ' (and when you sign in to Windows)' } else { '' }
+    Write-Host ((T 'Автообновление включено: каждые {0} часа{1} фильтр в игре сам берёт свежие цены. Ближайшее — {2}. Выключить — «AUTO UPDATE OFF.bat».' 'Auto update is on: every {0} hours{1} the filter in game gets fresh prices by itself. Next: {2}. To turn it off — «AUTO UPDATE OFF.bat».') -f $hours, $when, $start.ToLocalTime().ToString('HH:mm')) -ForegroundColor Green
     return
 }
 
+# ------------------------------ сам запуск ------------------------------
 Set-Location -LiteralPath $root
-Write-Host "SkuffDXB filter daily — $(Get-Date -Format 'yyyy-MM-dd HH:mm')"
-$pulled = $false
+Write-Host "SkuffDXB filter auto update — $(Get-Date -Format 'yyyy-MM-dd HH:mm')"
+$data = Join-Path $root 'data'
+$priceFiles = @('items.json', 'uniques.json')
+$state = Join-Path $root 'auto-update-state.txt'   # хэш фильтра, который положили в игру мы
+function Get-Hash([string]$p) { if ($p -and (Test-Path -LiteralPath $p)) { (Get-FileHash -LiteralPath $p -Algorithm SHA256).Hash } else { '' } }
+function Get-PriceHash { ($priceFiles | ForEach-Object { Get-Hash (Join-Path $data $_) }) -join '' }
+function Get-Ours { Get-ChildItem -LiteralPath (Join-Path $root 'READY FILTER') -Filter *.filter -File -ErrorAction SilentlyContinue | Select-Object -First 1 }
+$game = Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'My Games\Path of Exile 2'   # туда же пишет build.ps1
+
+# 0) чей фильтр сейчас в игре? Наш = такой же, как в «READY FILTER», или тот, что мы положили прошлый раз.
+#    Другой (собран в конструкторе в браузере и записан в игру) — не трогаем.
+$ours = Get-Ours
+$gameFile = if ($ours) { Join-Path $game $ours.Name } else { '' }
+if ($gameFile -and (Test-Path -LiteralPath $gameFile)) {
+    $known = @(Get-Hash $ours.FullName)
+    if (Test-Path -LiteralPath $state) { $known += @(Get-Content -LiteralPath $state | Where-Object { $_ }) }
+    if ($known -notcontains (Get-Hash $gameFile)) {
+        Write-Host "В игре лежит «$($ours.Name)», собранный не здесь (например, в конструкторе в браузере) — не трогаю его."
+        Write-Host 'Чтобы снова получать автообновления этим способом — запусти INSTALL.bat.'
+        return
+    }
+}
+
+# 1) свежие цены
+$before = Get-PriceHash
+$got = $false
 if ((Get-Command git -ErrorAction SilentlyContinue) -and (Test-Path -LiteralPath (Join-Path $root '.git'))) {
     # это всё собирается заново ниже — старые копии не должны мешать git pull (твои тиры и настройки не трогаем)
-    git restore -- 'READY FILTER' 'data/items.json' 'SkuffDXB filter builder.html' 2>$null
+    git restore -- 'READY FILTER' 'data/items.json' 'data/uniques.json' 'SkuffDXB filter builder.html' 2>$null
     git pull -q --ff-only origin main
-    if ($LASTEXITCODE -eq 0) { $pulled = $true; Write-Host 'Цены взяты с GitHub.' }
-    else { Write-Host 'С GitHub забрать не получилось (нет сети или свои правки в тех же файлах) — беру цены прямо с poe.ninja.' }
+    if ($LASTEXITCODE -eq 0) { $got = $true; Write-Host 'Цены взяты с GitHub (git pull).' }
+    else { Write-Host 'git pull не вышел (нет сети или свои правки в тех же файлах) — скачиваю цены напрямую.' }
 }
-if ($pulled) { & (Join-Path $engine 'build.ps1') }
-else { & (Join-Path $engine 'update-prices.ps1') }   # цены с poe.ninja + сборка + в игру
+if (-not $got) {
+    try {
+        [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+        $repo = (Get-Content -LiteralPath (Join-Path $engine 'repo.txt') -Encoding UTF8 | Where-Object { $_ -match '\S' } | Select-Object -First 1).Trim()
+        $tmp = Join-Path $env:TEMP ('skuffdxb-prices-' + [guid]::NewGuid().ToString('N').Substring(0, 8))
+        New-Item -ItemType Directory -Force $tmp | Out-Null
+        try {
+            foreach ($f in $priceFiles) {
+                $dst = Join-Path $tmp $f
+                Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/$repo/main/data/$f" -OutFile $dst
+                $j = [IO.File]::ReadAllText($dst, [Text.Encoding]::UTF8) | ConvertFrom-Json   # битый / пустой файл не пускаем
+                $okFile = if ($f -eq 'items.json') { $j.date -and @($j.categories).Count -ge 5 -and $j.exPerDiv } else { $j.date -and @($j.items).Count -ge 100 }
+                if (-not $okFile) { throw "$f с GitHub выглядит неполным" }
+            }
+            foreach ($f in $priceFiles) { Copy-Item -LiteralPath (Join-Path $tmp $f) -Destination (Join-Path $data $f) -Force }
+            $got = $true; Write-Host "Цены скачаны с GitHub ($repo)."
+        } finally { Remove-Item -LiteralPath $tmp -Recurse -Force -ErrorAction SilentlyContinue }
+    } catch { Write-Host "С GitHub скачать не вышло: $($_.Exception.Message)" }
+}
+if (-not $got) {
+    if ((Get-Command python -ErrorAction SilentlyContinue) -or (Get-Command py -ErrorAction SilentlyContinue)) {
+        Write-Host 'Беру цены прямо с poe.ninja.'
+        & (Join-Path $engine 'update-prices.ps1')   # цены + сборка + в игру
+        $ours = Get-Ours; if ($ours) { Set-Content -LiteralPath $state -Value (Get-Hash (Join-Path $game $ours.Name)) }
+        return
+    }
+    Write-Host 'Цены не обновились — в игре остаётся прежний фильтр. Попробую в следующий раз.'
+    return
+}
+
+# 2) пересборка с твоими тирами и звуками -> в игру
+if ((Get-PriceHash) -eq $before -and $gameFile -and (Test-Path -LiteralPath $gameFile)) { Write-Host 'Цены не изменились с прошлого раза — фильтр в игре уже свежий.'; return }
+& (Join-Path $engine 'build.ps1')
+$ours = Get-Ours
+if ($ours) { Set-Content -LiteralPath $state -Value (Get-Hash (Join-Path $game $ours.Name)) }
 Write-Host 'Готово. Если игра запущена — нажми перезагрузку фильтра (Options -> UI -> Item Filter).'

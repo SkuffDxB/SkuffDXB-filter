@@ -3,7 +3,7 @@
 #  Запускать двойным кликом по «UPDATE FROM GITHUB.bat».
 #  Твоё не трогает: settings.psd1, data\tiers.json и папку sounds (если ты что-то менял в программе).
 # ============================================================================
-param([string]$GameDir, [switch]$NoSound, [switch]$AssumeGameClosed, [string]$Lang, [switch]$AcceptTerms)   # для проверки — передаются установщику
+param([string]$GameDir, [switch]$NoSound, [switch]$AssumeGameClosed, [string]$Lang, [switch]$AcceptTerms, [switch]$NoAutoUpdate)   # для проверки — передаются установщику
 $ErrorActionPreference = 'Stop'
 $engine = Split-Path -Parent $MyInvocation.MyCommand.Path
 $root   = Split-Path -Parent $engine
@@ -48,7 +48,7 @@ try {
     Remove-Item -LiteralPath $ready -Recurse -Force
     Copy-Item -LiteralPath (Join-Path $src.FullName 'READY FILTER') -Destination $ready -Recurse -Force
     # старые русские имена файлов из прошлых версий убираем
-    foreach ($o in 'УСТАНОВИТЬ.bat', 'ОБНОВИТЬ С GITHUB И УСТАНОВИТЬ.bat', '(для Oryx) ОПУБЛИКОВАТЬ НА GITHUB.bat', 'ЗАПУСТИТЬ ПРОГРАММУ.bat', 'ОБНОВИТЬ ФИЛЬТР.bat', 'ОБНОВИТЬ ЦЕНЫ УНИКОВ.bat', 'КАК ПОЛЬЗОВАТЬСЯ.txt', 'ГОТОВЫЙ ФИЛЬТР', '4 Сына Доставка — конструктор фильтра.html', 'SkuffDXB filter — конструктор.html', 'установка-лог.txt', 'UPDATE UNIQUE PRICES.bat', 'engine\update-uniques.ps1') {
+    foreach ($o in 'УСТАНОВИТЬ.bat', 'ОБНОВИТЬ С GITHUB И УСТАНОВИТЬ.bat', '(для Oryx) ОПУБЛИКОВАТЬ НА GITHUB.bat', 'ЗАПУСТИТЬ ПРОГРАММУ.bat', 'ОБНОВИТЬ ФИЛЬТР.bat', 'ОБНОВИТЬ ЦЕНЫ УНИКОВ.bat', 'КАК ПОЛЬЗОВАТЬСЯ.txt', 'ГОТОВЫЙ ФИЛЬТР', '4 Сына Доставка — конструктор фильтра.html', 'SkuffDXB filter — конструктор.html', 'установка-лог.txt', 'UPDATE UNIQUE PRICES.bat', 'engine\update-uniques.ps1', 'AUTO UPDATE EVERY DAY.bat', 'daily-log.txt') {
         $op = Join-Path $root $o; if (Test-Path -LiteralPath $op) { Remove-Item -LiteralPath $op -Recurse -Force -ErrorAction SilentlyContinue }
     }
     Write-Host "  $(T 'Обновил файлов' 'Files updated'): $n" -ForegroundColor Green

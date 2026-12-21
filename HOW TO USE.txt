@@ -12,6 +12,8 @@ QUICK START
      (older versions of SkuffDXB filter there are removed);
    - select this filter in the game settings and turn item filter sounds on if they were off
      (old settings are backed up next to them: poe2_production_Config.ini.before-4sons);
+   - turn on AUTO UPDATE: every 6 hours the filter in your game gets fresh prices from GitHub by itself
+     (your tiers, settings and sounds stay; no windows pop up). Off — «AUTO UPDATE OFF.bat», on again — «AUTO UPDATE ON.bat»;
    - play a test sound and write a report to «install-log.txt».
    Other filters are left alone.
 3) Start the game — everything is already selected. If the game was open during install:
@@ -19,7 +21,9 @@ QUICK START
    No sounds? Send «install-log.txt» — it shows where everything went and the volume settings.
 
 «UPDATE FROM GITHUB.bat» — downloads the newest version and installs it.
-Prices come from poe.ninja automatically every day (on GitHub), so the newest version always has fresh prices.
+Prices come from poe.ninja automatically every 6 hours (on GitHub), and auto update brings them into your game by itself.
+If the game is open, press the reload button next to the filter (Options → UI → Item Filter) to see new prices.
+A filter you built yourself in the browser builder and wrote into the game is never overwritten by auto update.
 
 By hand: copy EVERYTHING from «READY FILTER» — the file «SkuffDXB filter v1.0 Very-strict.filter»
 AND the folder «FourSonsSounds» — into Documents\My Games\Path of Exile 2.
@@ -39,13 +43,14 @@ crafting bases, tablets and fragments stay on top at any level. Softer = more li
 highlight in tier B colors without sound (Soft: all, Regular: from 1 ex, Semi-strict: 3 ex, Strict: 10 ex).
 Stricter = less lit up: Uber-strict shows everything Very-strict shows and only cuts tier B,
 Uber-plus-strict cuts tiers A and B (plain small text without sound). SSS and S are never cut.
-Prices update every day by themselves; the price moves tiers up and down by itself (never below B). The level is part of the file name,
+Prices update every 6 hours by themselves; the price moves tiers up and down by itself (never below B). The level is part of the file name,
 so the in-game list shows it: «SkuffDXB filter v1.0 Strict», «SkuffDXB filter v1.0 Uber-strict»…
 
 WHAT IS WHERE
 -------------
   INSTALL.bat                     — install the ready filter into the game
   UPDATE FROM GITHUB.bat          — download the newest version and install it
+  AUTO UPDATE ON.bat / OFF.bat    — turn the 6-hour auto update on / off (INSTALL turns it on)
   SkuffDXB filter builder.html    — the builder (open in a browser)
   READY FILTER\                   — the latest built filter with sounds
   OPEN APP.bat, REBUILD FILTER.bat, UPDATE PRICES.bat, PUBLISH TO GITHUB (Oryx only).bat,
@@ -67,6 +72,8 @@ WHAT IS WHERE
      (старые версии SkuffDXB filter там убирает);
    - выберет этот фильтр в настройках игры и включит громкость звуков фильтра, если она была выключена
      (прежние настройки сохраняются рядом: poe2_production_Config.ini.before-4sons);
+   - включит АВТООБНОВЛЕНИЕ: каждые 6 часов фильтр в игре сам берёт свежие цены с GitHub
+     (твои тиры, настройки и звуки остаются; окна не выскакивают). Выключить — «AUTO UPDATE OFF.bat», включить — «AUTO UPDATE ON.bat»;
    - проиграет звук для проверки и запишет отчёт в «install-log.txt».
    Другие фильтры не трогает. Сообщения — на языке Windows.
 3) Запусти игру — всё уже выбрано. Если игра была открыта во время установки:
@@ -74,7 +81,9 @@ WHAT IS WHERE
    Нет звуков — пришли «install-log.txt», там видно, куда что легло и какая стоит громкость.
 
 «UPDATE FROM GITHUB.bat» — скачать свежую версию с GitHub и поставить в игру.
-Цены с poe.ninja обновляются сами каждый день (на GitHub), так что в свежей версии всегда свежие цены.
+Цены с poe.ninja обновляются сами каждые 6 часов (на GitHub), а автообновление само приносит их в игру.
+Если игра открыта — нажми перезагрузку рядом с фильтром (Options → UI → Item Filter), чтобы увидеть новые цены.
+Фильтр, который ты собрал сам в конструкторе в браузере и записал в игру, автообновление не перезаписывает.
 
 Вручную: скопируй ВСЁ из папки «READY FILTER» — файл «SkuffDXB filter v1.0 Very-strict.filter»
 И папку «FourSonsSounds» — в Документы\My Games\Path of Exile 2.
@@ -99,7 +108,7 @@ WHAT IS WHERE
 получают простую подсветку в цветах B без звука (Мягкий — все, Обычный — от 1 ex, Полустрогий — от 3 ex,
 Строгий — от 10 ex). Чем строже, тем меньше подсветки: Убер-строгий показывает всё, что Очень строгий, и отсекает
 только тир B, Убер-плюс — тиры A и B (мелкий текст без звука). SSS и S не отсекаются никогда.
-Цены обновляются сами каждый день; цена сама двигает тиры вверх и вниз (не ниже B).
+Цены обновляются сами каждые 6 часов; цена сама двигает тиры вверх и вниз (не ниже B).
 Строгость дописывается к имени файла, и в игре в списке видно, какой это фильтр:
 «SkuffDXB filter v1.0 Strict», «SkuffDXB filter v1.0 Uber-strict»…
 
@@ -136,7 +145,9 @@ WHAT IS WHERE
 
 ОБНОВЛЕНИЯ
 ----------
-  • Цены: обновляются сами каждый день на GitHub (без ИИ, с poe.ninja; тиры не меняются).
+  • Цены: обновляются сами каждые 6 часов на GitHub (без ИИ, с poe.ninja; цена двигает тиры, не ниже B).
+    На этом компьютере задача «SkuffDXB filter daily» через час после GitHub забирает их и кладёт фильтр в игру
+    (отчёт — auto-update-log.txt). Включить/выключить — «AUTO UPDATE ON.bat» / «AUTO UPDATE OFF.bat».
     Вручную: в программе «Правила → Обновить все цены» или «UPDATE PRICES.bat».
     Если GitHub не сможет качать с poe.ninja — «SCHEDULE DAILY PRICES ON THIS PC (Oryx only).bat»:
     то же самое каждый день в 09:00 с твоего компьютера.
