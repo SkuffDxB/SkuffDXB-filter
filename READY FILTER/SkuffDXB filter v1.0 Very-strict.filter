@@ -1,6 +1,6 @@
 #===============================================================================
-# SkuffDXB filter v1.0 Very-strict - personal tier layer (SSS / S / A / B) built 2026-12-20 15:39
-# Source: data\tiers.json + settings.psd1 + sounds\  (D:\CLAUDE CODE\Oryx PoE2 Filter)
+# SkuffDXB filter v1.0 Very-strict - personal tier layer (SSS / S / A / B) built 2026-12-21 04:46
+# Source: data\tiers.json + settings.psd1 + sounds\  (D:\a\SkuffDXB-filter\SkuffDXB-filter)
 # Base filter below the layer: NeverSink very-strict.filter  (preset: Very-strict)
 #===============================================================================
 
@@ -15,7 +15,7 @@ Show # S personal sound: Fracturing Orb
 	MinimapIcon 0 Red Circle
 
 Show # tier SSS
-	BaseType == "Atziri's Communion" "Azmeri Reliquary Key" "Hinekora's Lock" "Mirror of Kalandra" "Uul-Netol's Embrace"
+	BaseType == "Atziri's Communion" "Azmeri Reliquary Key" "Hinekora's Lock" "Mirror of Kalandra" "Raven-Touched Shard" "Silas' Hunger" "Uul-Netol's Embrace"
 	SetFontSize 45
 	SetTextColor 128 0 32 255
 	SetBorderColor 128 0 32 255
@@ -25,7 +25,7 @@ Show # tier SSS
 	MinimapIcon 0 Red Star
 
 Show # tier S
-	BaseType == "Aldur's Legacy" "Amanamu's Gaze" "An Audience with the King" "Ancient Collarbone" "Ancient Crisis Fragment" "Ancient Jawbone" "Ancient Rib" "Arbiter's Ignition" "Astrid's Creativity" "Atalui's Bloodletting" "Auric Gold" "Breachlord Sac" "Breachlord's Amalgam" "Breachlord's Rift" "Carved Majesty" "Concentrated Liquid Isolation" "Concentrated Liquid Suffering" "Dialla's Desire" "Divine Orb" "Emergent Possibility" "Emergent Protection" "Emergent Vigour" "Esh's Prowess" "Esh's Radiance" "Eternal Gold" "Faded Crisis Fragment" "Garukhan's Resolve" "Greater Rune of Alacrity" "Greater Rune of Leadership" "Guatelitzi's Thesis" "Head of the King" "Her Declaration" "Hyrri's Draw" "Idol of Sirrius" "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Severing" "Jiquani's Thesis" "Khatal's Rejuvenation" "Kulemak's Invitation" "Kurgal's Gaze" "Medved's Felling" "Mórrigan's Insight" "Olroth's Reliquary Key" "Omen of Abyssal Echoes" "Omen of Chance" "Omen of Chaotic Effectiveness" "Omen of Chaotic Monsters" "Omen of Chaotic Quantity" "Omen of Chaotic Rarity" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Light" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling" "Opiloti's Soul Core of Assault" "Orb of Extraction" "Origin Core" "Origin Spark" "Perfect Adept Rune" "Perfect Body Rune" "Perfect Chaos Orb" "Perfect Charging Rune" "Perfect Desert Rune" "Perfect Exalted Orb" "Perfect Flux" "Perfect Glacial Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Stone Rune" "Perfect Storm Rune" "Perfect Ward Rune" "Potent Liquid Ferocity" "Quipolatl's Thesis" "Rakiata's Flow" "Raven's Reflection" "Raven-Touched Shard" "Rigwald's Ferocity" "Ritualistic Reliquary Key" "Seraph's Heart" "Sevira's Devotion" "Sevira's First Signet" "Sevira's Second Signet" "Sevira's Third Signet" "Silas' Hunger" "Simulacrum" "Soul Core of Azcapa" "Sovereign Iron" "Tangmazu's Reliquary Key" "Tecrod's Gaze" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key" "Tul's Stillness" "Tzamoto's Soul Core of Ferocity" "Uhtred's Augury" "Uhtred's Exodus" "Uhtred's Omen" "Ulaman's Gaze" "Undying Hide" "Vaal Catalysing Infuser" "Vorana's Siege" "Weathered Crisis Fragment" "Xesht's Reliquary Key" "Xoph's Pyre" "Zarokh's Reliquary Key" "Zerphi's Infamy"
+	BaseType == "Aldur's Legacy" "Amanamu's Gaze" "Ancient Collarbone" "Ancient Crisis Fragment" "Ancient Jawbone" "Ancient Rib" "Astrid's Creativity" "Atalui's Bloodletting" "Auric Gold" "Breachlord Sac" "Breachlord's Amalgam" "Breachlord's Rift" "Carved Majesty" "Carved Tenacity" "Concentrated Liquid Isolation" "Concentrated Liquid Suffering" "Dialla's Desire" "Divine Orb" "Emergent Possibility" "Emergent Protection" "Emergent Vigour" "Esh's Prowess" "Esh's Radiance" "Eternal Gold" "Faded Crisis Fragment" "Garukhan's Resolve" "Greater Rune of Alacrity" "Guatelitzi's Thesis" "Head of the King" "Her Declaration" "Hyrri's Draw" "Idol of Sirrius" "Jiquani's Soul Core of Quaking" "Jiquani's Soul Core of Radiance" "Jiquani's Soul Core of Severing" "Jiquani's Thesis" "Khatal's Rejuvenation" "Kulemak's Invitation" "Kurgal's Gaze" "Medved's Felling" "Mórrigan's Insight" "Olroth's Reliquary Key" "Omen of Abyssal Echoes" "Omen of Chance" "Omen of Chaotic Effectiveness" "Omen of Chaotic Monsters" "Omen of Chaotic Quantity" "Omen of Chaotic Rarity" "Omen of Dextral Annulment" "Omen of Dextral Erasure" "Omen of Light" "Omen of Sinistral Annulment" "Omen of Sinistral Erasure" "Omen of Whittling" "Opiloti's Soul Core of Assault" "Orb of Extraction" "Origin Core" "Origin Spark" "Perfect Adept Rune" "Perfect Body Rune" "Perfect Chaos Orb" "Perfect Charging Rune" "Perfect Desert Rune" "Perfect Exalted Orb" "Perfect Flux" "Perfect Glacial Rune" "Perfect Inspiration Rune" "Perfect Iron Rune" "Perfect Mind Rune" "Perfect Rebirth Rune" "Perfect Resolve Rune" "Perfect Robust Rune" "Perfect Stone Rune" "Perfect Storm Rune" "Perfect Ward Rune" "Potent Liquid Ferocity" "Quipolatl's Thesis" "Rakiata's Flow" "Raven's Reflection" "Rigwald's Ferocity" "Ritualistic Reliquary Key" "Seraph's Heart" "Sevira's Devotion" "Sevira's First Signet" "Sevira's Second Signet" "Sevira's Third Signet" "Simulacrum" "Soul Core of Azcapa" "Sovereign Iron" "Tangmazu's Reliquary Key" "Tecrod's Gaze" "The Arbiter's Reliquary Key" "The Trialmaster's Reliquary Key" "Tul's Stillness" "Tzamoto's Soul Core of Ferocity" "Uhtred's Augury" "Uhtred's Exodus" "Uhtred's Omen" "Ulaman's Gaze" "Undying Hide" "Vaal Catalysing Infuser" "Vorana's Siege" "Weathered Crisis Fragment" "Xesht's Reliquary Key" "Xoph's Pyre" "Zarokh's Reliquary Key" "Zerphi's Infamy"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
@@ -57,7 +57,7 @@ Show # tier S
 	MinimapIcon 0 Red Circle
 
 Show # tier A
-	BaseType == "Ahn's Citadel" "Altered Collarbone" "Amanamu's Tithe" "Ancient Concentrated Liquid Fear" "Ancient Concentrated Liquid Isolation" "Ancient Concentrated Liquid Suffering" "Ancient Infuser" "Ancient Potent Liquid Contempt" "Architect's Orb" "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Vitality" "Blazing Flux" "Bloodvial of Eldra" "Bloodvial of Komaki" "Bloodvial of Rithva" "Bloodvial of Sevira" "Breachstone" "Cadigan's Epiphany" "Carved Cunning" "Carved Mischief" "Carved Tenacity" "Celestial Alloy" "Chaos Orb" "Chilling Flux" "Citaqualotl's Soul Core of Foulness" "Citaqualotl's Thesis" "Concentrated Liquid Fear" "Core Destabiliser" "Countess Seske's Rune of Archery" "Courtesan Mannan's Rune of Cruelty" "Cowardly Fate" "Crackling Flux" "Craiceann's Rune of Warding" "Cryptic Key" "Crystallised Corruption" "Deadly Fate" "Doedre's Undoing" "Dominus' Grasp" "Emergent Instinct" "Esh's Catalyst" "Essence of Horror" "Essence of Hysteria" "Essence of Opulence" "Essence of the Breach" "Estazunti's Soul Core of Convalescence" "Expedition Logbook" "Farrul's Rune of the Chase" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Gnawed Collarbone" "Greater Chaos Orb" "Greater Essence of Opulence" "Greater Rune of Nobility" "Greater Rune of Tithing" "Greatwolf's Bane" "Guatelitzi's Soul Core of Endurance" "Hawk Idol" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Eeshta" "Idol of Egrin" "Idol of Kraityn" "Idol of Maxarius" "Idol of Ralakesh" "Idol of the Martyr" "Idol of the Sycophant" "Idol of Thruldana" "Incurable Hide" "Ixchel's Torment" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Snares" "Jiquani's Soul Core of Squalls" "Jiquani's Soul Core of Thundering" "Kamasa's Orb of Sacrifice" "Kaom's Madness" "Katla's Gloom" "Kolr's Hunt" "Kopec's Orb of Sacrifice" "Liquid Despair" "Liquid Disgust" "Liquid Verisium" "Lundara's Gale" "Masterwork Rune" "Medved's Saga" "Medved's Tending" "Meginord's Pride" "Olroth's Saga" "Omen of Amelioration" "Omen of Dextral Crystallisation" "Omen of Putrefaction" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Omen of Sinistral Necromancy" "Omen of the Blessed" "Orb of Annulment" "Orb of Chance" "Origin Cradle" "Ox Idol" "Perfect Essence of Battle" "Perfect Jeweller's Orb" "Perfect Orb of Augmentation" "Perfect Orb of Transmutation" "Perfect Regal Orb" "Potent Liquid Contempt" "Potent Liquid Melancholy" "Preserved Collarbone" "Preserved Cranium" "Preserved Rib" "Primate Idol" "Quipolatl's Soul Core of Flow" "Rabbit Idol" "Raw Bloodstone" "Reaver Catalyst" "Refined Carapace Catalyst" "Refined Chayula's Catalyst" "Refined Esh's Catalyst" "Refined Necrotic Catalyst" "Refined Reaver Catalyst" "Refined Sibilant Catalyst" "Refined Tul's Catalyst" "Refined Xoph's Catalyst" "Rune of Foundations" "Rune of Liberation" "Rune of Reach" "Rune of Renown" "Sanguar Oil" "Sanguine Iron" "Saqawal's Rune of the Sky" "Serle's Triumph" "Sibilant Catalyst" "Sione's Temper" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Jiquani" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Tacati" "Soul Core of Ticaba" "Soul Core of Topotante" "Soul Core of Zalatl" "Sovereign Alloy" "Styrn's Ferocity" "Tecrod's Revenge" "The Runefather's Alloy" "Transcendent Alloy" "Trickster's Shard" "Tul's Catalyst" "Uhtred's Constellation" "Uhtred's Rite" "Uhtred's Saga" "Uhtred's Sidereus" "Uruk's Smelting" "Vaal Armourer's Infuser" "Vaal Blacksmith's Infuser" "Vaal Cultivation Orb" "Victorious Fate" "Void Flux" "Vorana's Carnage" "Vorana's Saga" "Xopec's Soul Core of Power" "Xoph's Catalyst" "Zarokh's Refrain"
+	BaseType == "Ahn's Citadel" "Altered Collarbone" "Amanamu's Tithe" "An Audience with the King" "Ancient Concentrated Liquid Fear" "Ancient Concentrated Liquid Isolation" "Ancient Concentrated Liquid Suffering" "Ancient Infuser" "Ancient Potent Liquid Contempt" "Arbiter's Ignition" "Architect's Orb" "Atziri's Soul Core of Alacrity" "Atziri's Soul Core of Devotion" "Atziri's Soul Core of Vitality" "Blazing Flux" "Bloodvial of Eldra" "Bloodvial of Komaki" "Bloodvial of Rithva" "Bloodvial of Sevira" "Breachstone" "Cadigan's Epiphany" "Carved Cunning" "Carved Mischief" "Celestial Alloy" "Chaos Orb" "Chayula's Catalyst" "Chilling Flux" "Citaqualotl's Soul Core of Foulness" "Citaqualotl's Thesis" "Concentrated Liquid Fear" "Core Destabiliser" "Countess Seske's Rune of Archery" "Courtesan Mannan's Rune of Cruelty" "Cowardly Fate" "Crackling Flux" "Craiceann's Rune of Warding" "Cryptic Key" "Crystallised Corruption" "Deadly Fate" "Doedre's Undoing" "Dominus' Grasp" "Emergent Instinct" "Esh's Catalyst" "Essence of Horror" "Essence of Hysteria" "Essence of Opulence" "Essence of the Breach" "Estazunti's Soul Core of Convalescence" "Expedition Logbook" "Farrul's Rune of the Chase" "Farrul's Rune of the Hunt" "Fenumus' Rune of Agony" "Fenumus' Rune of Draining" "Gnawed Collarbone" "Greater Chaos Orb" "Greater Essence of Opulence" "Greater Rune of Leadership" "Greater Rune of Nobility" "Greater Rune of Tithing" "Greatwolf's Bane" "Guatelitzi's Soul Core of Endurance" "Hawk Idol" "Hedgewitch Assandra's Rune of Wisdom" "Idol of Alira" "Idol of Eeshta" "Idol of Egrin" "Idol of Kraityn" "Idol of Maxarius" "Idol of Ralakesh" "Idol of the Sycophant" "Idol of Thruldana" "Incurable Hide" "Ixchel's Torment" "Jiquani's Soul Core of Abundance" "Jiquani's Soul Core of Malediction" "Jiquani's Soul Core of Munitions" "Jiquani's Soul Core of Rallying" "Jiquani's Soul Core of Rippling" "Jiquani's Soul Core of Squalls" "Kamasa's Orb of Sacrifice" "Kaom's Madness" "Katla's Gloom" "Kolr's Hunt" "Kopec's Orb of Sacrifice" "Liquid Despair" "Liquid Disgust" "Liquid Verisium" "Lundara's Gale" "Masterwork Rune" "Medved's Saga" "Medved's Tending" "Meginord's Pride" "Olroth's Saga" "Omen of Amelioration" "Omen of Dextral Crystallisation" "Omen of Putrefaction" "Omen of Sanctification" "Omen of Sinistral Crystallisation" "Omen of Sinistral Necromancy" "Omen of the Blessed" "Orb of Annulment" "Orb of Chance" "Origin Cradle" "Ox Idol" "Perfect Essence of Battle" "Perfect Jeweller's Orb" "Perfect Orb of Augmentation" "Perfect Orb of Transmutation" "Perfect Regal Orb" "Potent Liquid Contempt" "Potent Liquid Melancholy" "Preserved Collarbone" "Preserved Cranium" "Preserved Rib" "Primate Idol" "Quipolatl's Soul Core of Flow" "Rabbit Idol" "Raw Bloodstone" "Reaver Catalyst" "Refined Carapace Catalyst" "Refined Chayula's Catalyst" "Refined Esh's Catalyst" "Refined Necrotic Catalyst" "Refined Reaver Catalyst" "Refined Sibilant Catalyst" "Refined Tul's Catalyst" "Refined Xoph's Catalyst" "Rune of Foundations" "Rune of Liberation" "Rune of Reach" "Rune of Renown" "Sanguar Oil" "Sanguine Iron" "Saqawal's Rune of the Sky" "Serle's Triumph" "Sibilant Catalyst" "Sione's Temper" "Soul Core of Atmohua" "Soul Core of Cholotl" "Soul Core of Citaqualotl" "Soul Core of Jiquani" "Soul Core of Opiloti" "Soul Core of Puhuarte" "Soul Core of Quipolatl" "Soul Core of Tacati" "Soul Core of Ticaba" "Soul Core of Topotante" "Soul Core of Zalatl" "Sovereign Alloy" "Styrn's Ferocity" "Tecrod's Revenge" "The Runefather's Alloy" "Transcendent Alloy" "Trickster's Shard" "Tul's Catalyst" "Uhtred's Constellation" "Uhtred's Rite" "Uhtred's Saga" "Uhtred's Sidereus" "Uruk's Smelting" "Vaal Armourer's Infuser" "Vaal Blacksmith's Infuser" "Vaal Cultivation Orb" "Victorious Fate" "Void Flux" "Vorana's Carnage" "Vorana's Saga" "Warding Starlit Ore" "Xopec's Soul Core of Power" "Xoph's Catalyst" "Zarokh's Refrain"
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -122,7 +122,7 @@ Show # tier A
 	MinimapIcon 1 Orange Diamond
 
 Show # tier B
-	BaseType == "Arcanist's Etcher" "Armourer's Scrap" "Blacksmith's Whetstone" "Bloodstone of Sevira" "Chayula's Catalyst" "Exalted Orb" "Exceptional Verisium" "Gemcutter's Prism" "Greater Exalted Orb" "Greater Jeweller's Orb" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Greater Regal Orb" "Idol of Alira" "Jiquani's Soul Core of Rallying" "Mark of Silas" "Orb of Alchemy" "Petition Splinter" "Regal Orb" "Runic Splinter" "Skittering Catalyst" "The Greatwolf's Rune of Claws" "Vaal Orb" "Verisium" "Warding Rune of Stability" "Warding Starlit Ore" "Yaomac's Orb of Sacrifice"
+	BaseType == "Arcanist's Etcher" "Armourer's Scrap" "Blacksmith's Whetstone" "Bloodstone of Sevira" "Exalted Orb" "Exceptional Verisium" "Gemcutter's Prism" "Greater Exalted Orb" "Greater Jeweller's Orb" "Greater Orb of Augmentation" "Greater Orb of Transmutation" "Greater Regal Orb" "Idol of the Martyr" "Jiquani's Soul Core of Snares" "Jiquani's Soul Core of Thundering" "Mark of Silas" "Orb of Alchemy" "Petition Splinter" "Regal Orb" "Runic Splinter" "Skittering Catalyst" "The Greatwolf's Rune of Claws" "Vaal Orb" "Verisium" "Warding Rune of Stability" "Yaomac's Orb of Sacrifice"
 	SetFontSize 36
 	SetTextColor 140 200 255 255
 	SetBorderColor 63 169 255 255
@@ -131,8 +131,8 @@ Show # tier B
 	PlayEffect Blue Temp
 	MinimapIcon 2 Blue Triangle
 
-Show # auto tier S by price (>= 1 div, poe.ninja 2026-12-20)
-	BaseType == "Omen of Secret Compartments"
+Show # auto tier S by price (>= 1 div, poe.ninja 2026-12-21)
+	BaseType == "Omen of Secret Compartments" "Omen of the Hunt"
 	SetFontSize 45
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
@@ -141,8 +141,8 @@ Show # auto tier S by price (>= 1 div, poe.ninja 2026-12-20)
 	PlayEffect Red
 	MinimapIcon 0 Red Circle
 
-Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-20)
-	BaseType == "Ancient Liquid Despair" "Ancient Liquid Paranoia" "Ancient Potent Liquid Ferocity" "Arbiter's Reach" "Atmohua's Soul Core of Retreat" "Atziri's Allure" "Atziri's Impatience" "Atziri's Soul Core of Inoculation" "Essence of Abrasion" "Essence of Insanity" "Essence of Ruin" "Hayoxi's Fulmination" "Idol of Greust" "Idol of Grold" "Iron Rune" "Kalisa's Crescendo" "Lesser Essence of Abrasion" "Liquid Paranoia" "Olroth's Conviction" "Olroth's Crest of the Sun" "Olroth's Hubris" "Omen of Catalysing Exaltation" "Omen of Dextral Exaltation" "Omen of Dextral Necromancy" "Omen of Sinistral Exaltation" "Panther Idol" "Prototype Seventeen" "Refined Skittering Catalyst" "Revered Starlit Ore" "Sevira's Malice" "Soul Core of Tzamoto" "Soul Core of Zantipi" "Styrn's Mountain" "Tangmazu's Thurible" "Thaumaturgic Flux (Level 15)" "Thaumaturgic Flux (Level 20)" "The Runebinder's Alloy" "The Triskelion Reforged" "Thrud's Might" "Twilight Reliquary Key" "Warding Rune of Heart" "Warding Rune of Obsession" "Xibaqua's Rending"
+Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-21)
+	BaseType == "Ancient Liquid Despair" "Ancient Potent Liquid Ferocity" "Ancient Rune of Splinters" "Arbiter's Reach" "Atmohua's Soul Core of Retreat" "Atziri's Allure" "Atziri's Soul Core of Inoculation" "Betrayal of Aldur" "Body Rune" "Charging Rune" "Essence of Abrasion" "Essence of Insanity" "Essence of the Body" "Greater Essence of Haste" "Hayoxi's Fulmination" "Iron Rune" "Kalisa's Crescendo" "Lesser Essence of Abrasion" "Lesser Essence of Opulence" "Ngamahu's Fire" "Olroth's Conviction" "Olroth's Crest of the Sun" "Olroth's Hubris" "Omen of Bartering" "Omen of Catalysing Exaltation" "Omen of Dextral Exaltation" "Omen of Dextral Necromancy" "Omen of Sinistral Exaltation" "Panther Idol" "Perfect Essence of Enhancement" "Prototype Seventeen" "Rune of Accumulation" "Sevira's Malice" "Shattered Triskelion" "Soul Core of Tzamoto" "Soul Core of Xopec" "Soul Core of Zantipi" "Styrn's Mountain" "Tangmazu's Thurible" "Thaumaturgic Flux (Level 20)" "The Greatwolf's Rune of Willpower" "The Runebinder's Alloy" "The Triskelion Reforged" "Thrud's Might" "Topotante's Soul Core of Dampening" "Twilight Reliquary Key" "Warding Rune of Courage" "Xibaqua's Rending"
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -151,7 +151,7 @@ Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-20)
 	PlayEffect Orange
 	MinimapIcon 1 Orange Diamond
 
-Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-20)
+Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-21)
 	BaseType == "Uncut Skill Gem"
 	GemLevel 19
 	SetFontSize 40
@@ -162,7 +162,7 @@ Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-20)
 	PlayEffect Orange
 	MinimapIcon 1 Orange Diamond
 
-Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-20)
+Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-21)
 	BaseType == "Uncut Spirit Gem"
 	GemLevel 16
 	SetFontSize 40
@@ -173,9 +173,9 @@ Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-20)
 	PlayEffect Orange
 	MinimapIcon 1 Orange Diamond
 
-Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-20)
+Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-21)
 	BaseType == "Uncut Spirit Gem"
-	GemLevel 11
+	GemLevel 17
 	SetFontSize 40
 	SetTextColor 0 0 0 255
 	SetBorderColor 0 0 0 255
@@ -184,7 +184,7 @@ Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-20)
 	PlayEffect Orange
 	MinimapIcon 1 Orange Diamond
 
-Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-20)
+Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-21)
 	BaseType == "Uncut Spirit Gem"
 	GemLevel 4
 	SetFontSize 40
@@ -195,19 +195,8 @@ Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-20)
 	PlayEffect Orange
 	MinimapIcon 1 Orange Diamond
 
-Show # auto tier A by price (>= 10 ex, poe.ninja 2026-12-20)
-	BaseType == "Uncut Spirit Gem"
-	GemLevel 7
-	SetFontSize 40
-	SetTextColor 0 0 0 255
-	SetBorderColor 0 0 0 255
-	SetBackgroundColor 255 150 30 255
-	CustomAlertSound "FourSonsSounds/A.mp3" 250
-	PlayEffect Orange
-	MinimapIcon 1 Orange Diamond
-
-Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
-	BaseType == "Adept Rune" "Ancient Liquid Disgust" "Ancient Potent Liquid Melancholy" "Ancient Rune of Extraction" "Ancient Rune of Retaliation" "Ancient Rune of Witchcraft" "Bear Idol" "Betrayal of Aldur" "Boar Idol" "Body Rune" "Call of the Shadows" "Daresso's Passion" "Einhar's Beastrite" "Eonyr's Thunder" "Essence of Command" "Essence of Delirium" "Essence of Haste" "Essence of the Abyss" "Essence of the Body" "Essence of the Infinite" "Fenumus' Rune of Spinning" "Gnawed Jawbone" "Gnawed Rib" "Greater Essence of Haste" "Greater Essence of Ruin" "Greater Robust Rune" "Greater Ward Rune" "Hayoxi's Soul Core of Heatproofing" "Idol of Oak" "Idol of Yeena" "Lesser Adept Rune" "Lesser Body Rune" "Lesser Essence of Haste" "Lesser Essence of Opulence" "Lesser Iron Rune" "Lesser Robust Rune" "Liquid Envy" "Morgana's Tempest" "Necrotic Catalyst" "Omen of Bartering" "Omen of Greater Exaltation" "Omen of Resurgence" "Omen of the Ancients" "Omen of the Blackblooded" "Passion of Aldur" "Perfect Essence of Enhancement" "Perfect Essence of Haste" "Protective Alloy" "Ratha's Assault" "Rebirth Rune" "Refined Uul-Netol's Catalyst" "Resolve Rune" "Robust Rune" "Rune of Accumulation" "Rune of the Blossom" "Rune of the Hunt" "Rune of Vitality" "Sanguar Resin" "Saqawal's Rune of Erosion" "Shattered Triskelion" "Simulacrum Splinter" "Snake Idol" "Solerai's Spite" "Soul Core of Xopec" "Stoat Idol" "Storm Rune" "Tacati's Soul Core of Affliction" "The Greatwolf's Rune of Willpower" "Topotante's Soul Core of Dampening" "Veridical Starlit Ore" "Vermilion Gold" "Ward Rune" "Warding Rune of Disintegration" "Warding Rune of Nourishment" "Yugul's Orb of Sacrifice" "Zalatl's Soul Core of Insulation" "Zarokh's Revolt"
+Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-21)
+	BaseType == "Adaptive Alloy" "Ailith's Chimes" "Ancient Liquid Disgust" "Ancient Potent Liquid Melancholy" "Ancient Rune of Control" "Ancient Rune of Retaliation" "Ancient Rune of the Horde" "Atziri's Impatience" "Call of the Shadows" "Daresso's Passion" "Darktongue's Reproach" "Desert Rune" "Einhar's Beastrite" "Eonyr's Thunder" "Essence of Delirium" "Essence of Haste" "Essence of Ruin" "Essence of the Abyss" "Fenumus' Rune of Spinning" "Gnawed Jawbone" "Gnawed Rib" "Greater Essence of Ruin" "Greater Robust Rune" "Idol of Greust" "Idol of Grold" "Idol of Oak" "Idol of the Pharisee" "Idol of Yeena" "Jiquani's Soul Core of Targeting" "Lesser Body Rune" "Lesser Essence of Haste" "Lesser Iron Rune" "Lesser Ward Rune" "Liquid Envy" "Liquid Paranoia" "Morgana's Tempest" "Mystic Alloy" "Necrotic Catalyst" "Oisín's Oath" "Omen of Greater Exaltation" "Omen of Resurgence" "Omen of the Ancients" "Omen of the Blackblooded" "Perfect Essence of Alacrity" "Perfect Essence of Haste" "Ratha's Assault" "Refined Skittering Catalyst" "Resolve Rune" "Revered Starlit Ore" "Robust Rune" "Rune of Culmination" "Rune of the Blossom" "Rune of the Hunt" "Rune of Vitality" "Runic Alloy" "Sanguar Resin" "Saqawal's Rune of Erosion" "Simulacrum Splinter" "Solerai's Spite" "Storm Rune" "Tacati's Soul Core of Affliction" "Thane Grannell's Rune of Mastery" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 15)" "Veridical Starlit Ore" "Vermilion Gold" "Ward Rune" "Warding Rune of Disintegration" "Warding Rune of Heart" "Zarokh's Revolt"
 	SetFontSize 36
 	SetTextColor 140 200 255 255
 	SetBorderColor 63 169 255 255
@@ -216,9 +205,9 @@ Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
 	PlayEffect Blue Temp
 	MinimapIcon 2 Blue Triangle
 
-Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
+Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-21)
 	BaseType == "Uncut Spirit Gem"
-	GemLevel 10
+	GemLevel 11
 	SetFontSize 36
 	SetTextColor 140 200 255 255
 	SetBorderColor 63 169 255 255
@@ -227,18 +216,7 @@ Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
 	PlayEffect Blue Temp
 	MinimapIcon 2 Blue Triangle
 
-Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
-	BaseType == "Uncut Spirit Gem"
-	GemLevel 5
-	SetFontSize 36
-	SetTextColor 140 200 255 255
-	SetBorderColor 63 169 255 255
-	SetBackgroundColor 20 45 80 255
-	CustomAlertSound "FourSonsSounds/B.mp3" 200
-	PlayEffect Blue Temp
-	MinimapIcon 2 Blue Triangle
-
-Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
+Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-21)
 	BaseType == "Uncut Skill Gem"
 	GemLevel 7
 	SetFontSize 36
@@ -249,7 +227,7 @@ Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
 	PlayEffect Blue Temp
 	MinimapIcon 2 Blue Triangle
 
-Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
+Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-21)
 	BaseType == "Uncut Spirit Gem"
 	GemLevel 18
 	SetFontSize 36
@@ -260,7 +238,7 @@ Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
 	PlayEffect Blue Temp
 	MinimapIcon 2 Blue Triangle
 
-Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
+Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-21)
 	BaseType == "Uncut Support Gem"
 	GemLevel 4
 	SetFontSize 36
@@ -271,9 +249,9 @@ Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
 	PlayEffect Blue Temp
 	MinimapIcon 2 Blue Triangle
 
-Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
-	BaseType == "Uncut Spirit Gem"
-	GemLevel 17
+Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-21)
+	BaseType == "Uncut Support Gem"
+	GemLevel 3
 	SetFontSize 36
 	SetTextColor 140 200 255 255
 	SetBorderColor 63 169 255 255
@@ -282,9 +260,20 @@ Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
 	PlayEffect Blue Temp
 	MinimapIcon 2 Blue Triangle
 
-Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-20)
-	BaseType == "Uncut Support Gem"
-	GemLevel 3
+Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-21)
+	BaseType == "Uncut Skill Gem"
+	GemLevel 1
+	SetFontSize 36
+	SetTextColor 140 200 255 255
+	SetBorderColor 63 169 255 255
+	SetBackgroundColor 20 45 80 255
+	CustomAlertSound "FourSonsSounds/B.mp3" 200
+	PlayEffect Blue Temp
+	MinimapIcon 2 Blue Triangle
+
+Show # auto tier B by price (>= 5 ex, poe.ninja 2026-12-21)
+	BaseType == "Uncut Spirit Gem"
+	GemLevel 7
 	SetFontSize 36
 	SetTextColor 140 200 255 255
 	SetBorderColor 63 169 255 255
@@ -858,7 +847,7 @@ Show # always show: Tablet, Map Fragments
 
 Show # uniques: only the Runemastered/Runeforged version is worth >= 1 div - shown quietly
 	Rarity Unique
-	BaseType == "Aberrant Sledge" "Arcane Raiment" "Assassin Garb" "Braced Sabatons" "Champion Cuirass" "Composite Bow" "Conqueror Plate" "Corvus Mantle" "Crescent Quarterstaff" "Decorated Helm" "Exquisite Vest" "Fine Bracers" "Garment" "Gauze Wraps" "Gilded Vestments" "Glacial Fortress" "Grand Visage" "Hardwood Spear" "Havoc Raiment" "Heavy Crown" "Heroic Armour" "Hunter Hood" "Jade Tiara" "Leather Buckler" "Leatherbound Hood" "Long Quarterstaff" "Magus Tiara" "Morning Star" "Moulded Mitts" "Ornate Ringmail" "Pointed Maul" "Rough Greaves" "Serpentscale Coat" "Shortbow" "Smuggler Coat" "Sombre Gloves" "Spiked Club" "Spined Bracers" "Spiral Wraps" "Stacked Sabatons" "Strider Vest" "Tense Crossbow" "Trimmed Greaves" "Vaal Tower Shield" "Velvet Cap" "Voodoo Focus" "Wooden Buckler"
+	BaseType == "Aberrant Sledge" "Arcane Raiment" "Assassin Garb" "Braced Sabatons" "Buckled Wraps" "Composite Bow" "Corvus Mantle" "Decorated Helm" "Exquisite Vest" "Fine Bracers" "Forked Spear" "Garment" "Gilded Vestments" "Glacial Fortress" "Grand Visage" "Hardwood Spear" "Havoc Raiment" "Hermit Garb" "Heroic Armour" "Hunter Hood" "Jade Tiara" "Jingling Crest Shield" "Knight Armour" "Long Quarterstaff" "Magus Tiara" "Morning Star" "Moulded Mitts" "Ornate Ringmail" "Pointed Maul" "Rough Greaves" "Secured Leggings" "Serpentscale Coat" "Silk Slippers" "Smuggler Coat" "Spiked Club" "Spiral Wraps" "Stacked Sabatons" "Strider Vest" "Suede Bracers" "Temple Maul" "Tense Crossbow" "Trimmed Greaves" "Vaal Tower Shield" "Velvet Cap" "Vermeil Circlet" "Voodoo Focus"
 	SetFontSize 38
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
@@ -867,7 +856,7 @@ Show # uniques: only the Runemastered/Runeforged version is worth >= 1 div - sho
 
 Show # uniques: worth >= 5 chaos - shown quietly
 	Rarity Unique
-	BaseType == "Abyss Tablet" "Aged Cuffs" "Altar Robe" "Ancestral Mail" "Anchorite Garb" "Ancient Mail" "Arced Blade" "Barbed Spear" "Bastard Sword" "Bolstered Mitts" "Brimmed Helm" "Bronze Greaves" "Covert Hood" "Cowled Helm" "Crumbling Maul" "Cultist Crown" "Doubled Gauntlets" "Dualstring Bow" "Dyad Crossbow" "Elementalist Robe" "Embossed Boots" "Engraved Bracers" "Engraved Focus" "Face Mask" "Familial Talisman" "Feathered Robe" "Featherweight Boots" "Felled Greatclub" "Felt Cap" "Forked Spear" "Fur Plate" "Gothic Quarterstaff" "Hermit Garb" "Hewn Mask" "Hooded Mask" "Hunting Shoes" "Iron Buckler" "Iron Greaves" "Ironclad Vestments" "Ironhead Spear" "Jewelled Gloves" "Jingling Crest Shield" "Knight Armour" "Lace Hood" "Marabout Garb" "Martyr Crown" "Nettle Talisman" "Oak Greathammer" "Omen Crest Shield" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pauascale Gloves" "Pilgrim Vestments" "Plate Gauntlets" "Pyrophyte Staff" "Reckoner Jacket" "Ringmail Gauntlets" "Ritual Tablet" "Rope Cuffs" "Rusted Greathelm" "Sacrificial Regalia" "Scale Mail" "Secured Leggings" "Shrouded Vest" "Silk Slippers" "Spired Greathelm" "Steelpoint Quarterstaff" "Stocky Mitts" "Studded Greatclub" "Studded Vest" "Suede Bracers" "Tattered Robe" "Tempered Mitts" "Temple Maul" "Threaded Shoes" "Tideseer Mantle" "Torn Gloves" "Two-Stone Ring" "Vaal Cuirass" "Veiled Mask" "Vermeil Circlet" "Vicious Talisman" "Visored Helm" "War Spear" "Warden Bow" "Warpick" "Waxed Jacket" "Winged Spear" "Wooden Club" "Woven Focus" "Zealot Bow"
+	BaseType == "Abyss Tablet" "Altar Robe" "Ancestral Mail" "Anchorite Garb" "Ancient Mail" "Arced Blade" "Barbed Spear" "Barricade Tower Shield" "Bastard Sword" "Bolstered Mitts" "Brimmed Helm" "Bronze Greaves" "Champion Cuirass" "Conqueror Plate" "Covered Sabatons" "Covert Hood" "Cowled Helm" "Crescent Quarterstaff" "Crumbling Maul" "Cultist Crown" "Deified Crest Shield" "Doubled Gauntlets" "Dualstring Bow" "Dyad Crossbow" "Elementalist Robe" "Embossed Boots" "Engraved Bracers" "Engraved Focus" "Face Mask" "Familial Talisman" "Featherweight Boots" "Felt Cap" "Fur Plate" "Gauze Wraps" "Gothic Quarterstaff" "Heavy Crown" "Hewn Mask" "Hooded Mask" "Hunting Shoes" "Hunting Spear" "Iron Buckler" "Iron Greaves" "Ironclad Vestments" "Ironhead Spear" "Jewelled Gloves" "Lace Hood" "Leather Buckler" "Leatherbound Hood" "Mail Vestments" "Marabout Garb" "Maraketh Cuirass" "Martyr Crown" "Nettle Talisman" "Oak Greathammer" "Omen Crest Shield" "Ornate Buckler" "Painted Tower Shield" "Pathfinder Coat" "Pilgrim Vestments" "Plate Gauntlets" "Pyrophyte Staff" "Recurve Bow" "Ritual Tablet" "Rope Cuffs" "Rusted Greathelm" "Sacrificial Mantle" "Sacrificial Regalia" "Scale Mail" "Searing Wand" "Shortbow" "Shrouded Vest" "Solid Mask" "Sombre Gloves" "Spined Bracers" "Spired Greathelm" "Steelpoint Quarterstaff" "Stocky Mitts" "Studded Greatclub" "Studded Vest" "Tattered Robe" "Threaded Shoes" "Tideseer Mantle" "Torn Gloves" "Two-Stone Ring" "Vaal Cuirass" "Veiled Mask" "Vicious Talisman" "Visored Helm" "Warden Bow" "Warpick" "Warrior Greathelm" "Waxed Jacket" "Winged Spear" "Wooden Buckler" "Wooden Club" "Zealot Bow"
 	SetFontSize 38
 	SetTextColor 255 255 255 255
 	SetBorderColor 255 255 255 255
@@ -876,10 +865,10 @@ Show # uniques: worth >= 5 chaos - shown quietly
 
 Hide # uniques: every unique on these bases is cheaper than 5 chaos
 	Rarity Unique
-	BaseType == "Acrid Wand" "Aeonic Quarterstaff" "Amphora Relic" "Antler Focus" "Artillery Bow" "Ashbark Talisman" "Ashen Staff" "Attuned Wand" "Azure Amulet" "Barricade Tower Shield" "Barrier Quarterstaff" "Beaded Circlet" "Blazon Crest Shield" "Bloodletting Dagger" "Blunt Quiver" "Bone Raiment" "Bone Wand" "Braced Tower Shield" "Breach Tablet" "Buckled Wraps" "Burnished Gauntlets" "Chain Mail" "Chieftain Cuirass" "Chiming Staff" "Chronal Sceptre" "Clasped Sceptre" "Cleric Vestments" "Cloaked Mail" "Closed Helm" "Conscripted Instrument" "Corsair Cap" "Covered Sabatons" "Crescent Targe" "Crimson Amulet" "Crone Knife" "Crystal Focus" "Cultist Greathammer" "Death Mask" "Deified Crest Shield" "Delirium Tablet" "Desolate Crossbow" "Destroyer Mitts" "Double Belt" "Druidic Staff" "Elite Greathelm" "Emblem Crest Shield" "Emerald Ring" "Execratus Hammer" "Feathered Tiara" "Fire Quiver" "Firm Bracers" "Flanged Mace" "Forge Maul" "Frayed Shoes" "Frigid Wand" "Full Plate" "Galvanic Wand" "Gelid Staff" "Gladiator Armour" "Gold Amulet" "Goliath Greathelm" "Grand Cuisses" "Grand Spear" "Greatbow" "Grounding Charm" "Guarded Helm" "Heavy Bow" "Helix Spear" "Hexer's Robe" "Horned Crown" "Hunting Spear" "Intricate Gloves" "Iron Crown" "Iron Cuirass" "Iron Ring" "Kalguuran Cuffs" "Kalguuran Forgehammer" "Keth Raiment" "Laced Boots" "Laminate Buckler" "Lapis Amulet" "Layered Gauntlets" "Lazuli Ring" "Leaden Greathammer" "Linen Belt" "Loaded Belt" "Long Belt" "Lumbering Talisman" "Lunar Amulet" "Mail Sabatons" "Mail Vestments" "Makeshift Crossbow" "Maraketh Cuirass" "Monument Greaves" "Omen Sceptre" "Overseer Tablet" "Pearl Ring" "Perching Staff" "Permafrost Staff" "Piercing Crossbow" "Plated Buckler" "Plated Vestments" "Pronged Spear" "Quilted Vest" "Rampart Tower Shield" "Rattling Sceptre" "Ravenous Staff" "Recurve Bow" "Reefsteel Greaves" "Reflecting Staff" "Revered Vestments" "Rhoahide Coat" "Ridged Buckler" "Rogue Armour" "Rotwood Oar" "Ruby Ring" "Rusted Cuirass" "Sacral Quiver" "Sacred Focus" "Sacrificial Mantle" "Sapphire Ring" "Scarlet Pendant" "Scholar's Raiment" "Scout's Vest" "Seaglass Spear" "Seal Relic" "Searing Wand" "Sectioned Bracers" "Shabby Hood" "Shaded Mask" "Shielded Helm" "Sickle Sword" "Sigil Crest Shield" "Siphoning Wand" "Slim Mace" "Soldier Greathelm" "Solid Mask" "Spiked Buckler" "Spiritbone Crown" "Splintered Tower Shield" "Steel Plate" "Straw Sandals" "Tapestry Relic" "Titan Mitts" "Tonal Focus" "Totemic Greatclub" "Toxic Quiver" "Twig Circlet" "Twisted Wand" "Ultimate Life Flask" "Ultimate Mana Flask" "Utility Wraps" "Venerable Defender" "Visceral Quiver" "Volant Quiver" "Volatile Wand" "Voltaic Staff" "Votive Raiment" "Warding Quarterstaff" "Warrior Greathelm" "Wayfarer Jacket" "Wicker Tiara" "Withered Wand" "Wrapped Greathelm" "Wrapped Quarterstaff" "Wrapped Sandals"
+	BaseType == "Acrid Wand" "Aeonic Quarterstaff" "Aged Cuffs" "Amphora Relic" "Antler Focus" "Artillery Bow" "Ashbark Talisman" "Ashen Staff" "Attuned Wand" "Azure Amulet" "Barrier Quarterstaff" "Beaded Circlet" "Blazon Crest Shield" "Bloodletting Dagger" "Blunt Quiver" "Bone Raiment" "Bone Wand" "Braced Tower Shield" "Breach Tablet" "Burnished Gauntlets" "Chain Mail" "Chieftain Cuirass" "Chiming Staff" "Chronal Sceptre" "Clasped Sceptre" "Cleric Vestments" "Cloaked Mail" "Closed Helm" "Conscripted Instrument" "Corsair Cap" "Crescent Targe" "Crimson Amulet" "Crone Knife" "Crystal Focus" "Cultist Greathammer" "Death Mask" "Delirium Tablet" "Desolate Crossbow" "Destroyer Mitts" "Double Belt" "Druidic Staff" "Elite Greathelm" "Emblem Crest Shield" "Emerald Ring" "Execratus Hammer" "Feathered Robe" "Feathered Tiara" "Felled Greatclub" "Fire Quiver" "Firm Bracers" "Flanged Mace" "Forge Maul" "Frayed Shoes" "Frigid Wand" "Full Plate" "Galvanic Wand" "Gelid Staff" "Gladiator Armour" "Gold Amulet" "Goliath Greathelm" "Grand Cuisses" "Grand Spear" "Greatbow" "Grounding Charm" "Guarded Helm" "Heavy Bow" "Helix Spear" "Hexer's Robe" "Horned Crown" "Intricate Gloves" "Iron Crown" "Iron Cuirass" "Iron Ring" "Kalguuran Cuffs" "Kalguuran Forgehammer" "Keth Raiment" "Laced Boots" "Laminate Buckler" "Lapis Amulet" "Layered Gauntlets" "Lazuli Ring" "Leaden Greathammer" "Linen Belt" "Loaded Belt" "Long Belt" "Lumbering Talisman" "Lunar Amulet" "Mail Sabatons" "Makeshift Crossbow" "Monument Greaves" "Omen Sceptre" "Overseer Tablet" "Pauascale Gloves" "Pearl Ring" "Perching Staff" "Permafrost Staff" "Piercing Crossbow" "Plated Buckler" "Plated Vestments" "Pronged Spear" "Quilted Vest" "Rampart Tower Shield" "Rattling Sceptre" "Ravenous Staff" "Reckoner Jacket" "Reefsteel Greaves" "Reflecting Staff" "Revered Vestments" "Rhoahide Coat" "Ridged Buckler" "Ringmail Gauntlets" "Rogue Armour" "Rotwood Oar" "Ruby Ring" "Rusted Cuirass" "Sacral Quiver" "Sacred Focus" "Sapphire Ring" "Scarlet Pendant" "Scholar's Raiment" "Scout's Vest" "Seaglass Spear" "Seal Relic" "Sectioned Bracers" "Shabby Hood" "Shaded Mask" "Shielded Helm" "Sickle Sword" "Sigil Crest Shield" "Siphoning Wand" "Slim Mace" "Soldier Greathelm" "Spiked Buckler" "Spiritbone Crown" "Splintered Tower Shield" "Steel Plate" "Straw Sandals" "Tapestry Relic" "Tempered Mitts" "Titan Mitts" "Tonal Focus" "Totemic Greatclub" "Toxic Quiver" "Twig Circlet" "Twisted Wand" "Ultimate Life Flask" "Ultimate Mana Flask" "Utility Wraps" "Venerable Defender" "Visceral Quiver" "Volant Quiver" "Volatile Wand" "Voltaic Staff" "Votive Raiment" "War Spear" "Warding Quarterstaff" "Wayfarer Jacket" "Wicker Tiara" "Withered Wand" "Woven Focus" "Wrapped Greathelm" "Wrapped Quarterstaff" "Wrapped Sandals"
 
 Hide # no tier
-	BaseType == "Adaptive Alloy" "Adaptive Catalyst" "Ancient Diluted Liquid Greed" "Ancient Diluted Liquid Guilt" "Ancient Diluted Liquid Ire" "Ancient Liquid Envy" "Ancient Rune of Animosity" "Ancient Rune of Blades" "Ancient Rune of Control" "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of Mechanism" "Ancient Rune of Prowess" "Ancient Rune of Shattering" "Ancient Rune of Splinters" "Ancient Rune of the Horde" "Ancient Rune of the Titan" "Artificer's Orb" "Artificer's Shard" "Breach Splinter" "Breath of Aldur" "Carapace Catalyst" "Cat Idol" "Chance Shard" "Cholotl's Soul Core of War" "Craiceann's Rune of Recovery" "Crimson Iron" "Cyclonic Alloy" "Diluted Liquid Greed" "Diluted Liquid Guilt" "Diluted Liquid Ire" "Essence of Alacrity" "Essence of Battle" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Grounding" "Essence of Ice" "Essence of Insulation" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Mind" "Expansive Alloy" "Farrul's Rune of Grace" "Flesh Catalyst" "Glassblower's Bauble" "Greater Adept Rune" "Greater Charging Rune" "Greater Desert Rune" "Greater Essence of Abrasion" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind" "Greater Glacial Rune" "Greater Iron Rune" "Greater Resolve Rune" "Greater Storm Rune" "Idol of Silk" "Idol of the Pharisee" "Ire of Aldur" "Jiquani's Soul Core of Automation" "Jiquani's Soul Core of Targeting" "Lady Hestra's Rune of Winter" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind" "Lesser Jeweller's Orb" "Medved's Crest of the Circle" "Mystic Alloy" "Neural Catalyst" "Orb of Augmentation" "Orb of Transmutation" "Owl Idol" "Perfect Essence of Abrasion" "Perfect Essence of Alacrity" "Perfect Essence of Command" "Perfect Essence of Electricity" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Ice" "Perfect Essence of Insulation" "Perfect Essence of Opulence" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite" "Perfect Essence of the Mind" "Preserved Jawbone" "Prismatic Alloy" "Refined Adaptive Catalyst" "Refined Flesh Catalyst" "Refined Neural Catalyst" "Regal Shard" "Rune of Confrontation" "Rune of Consistency" "Rune of Culmination" "Rune of the Prism" "Rune of Vital Flame" "Runic Alloy" "Sanguar Thread" "Saqawal's Rune of Memory" "Scarlet Hide" "Scroll of Wisdom" "Stag Idol" "Swift Alloy" "Thane Girt's Rune of Wildness" "Thane Grannell's Rune of Mastery" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "Thaumaturgic Flux (Level 13)" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 18)" "Thaumaturgic Flux (Level 19)" "Transmutation Shard" "Uhtred's Crest of the Chalice" "Uromoti's Soul Core of Attenuation" "Uul-Netol's Catalyst" "Vaal Arcanist's Infuser" "Venerable Starlit Ore" "Vorana's Crest of the Scythe" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Courage" "Warding Rune of Desperation" "Warding Rune of Equinox" "Warding Rune of Glancing" "Warding Rune of Hollowing" "Warding Rune of Protection" "Warding Rune of Reinforcement" "Warding Rune of Salvaging" "Warding Rune of Symbiosis" "Wolf Idol" "Xipocado's Soul Core of Dominion"
+	BaseType == "Adaptive Catalyst" "Ancient Diluted Liquid Greed" "Ancient Diluted Liquid Guilt" "Ancient Diluted Liquid Ire" "Ancient Liquid Envy" "Ancient Liquid Paranoia" "Ancient Rune of Animosity" "Ancient Rune of Blades" "Ancient Rune of Decay" "Ancient Rune of Detonation" "Ancient Rune of Discovery" "Ancient Rune of Dueling" "Ancient Rune of Extraction" "Ancient Rune of Mechanism" "Ancient Rune of Prowess" "Ancient Rune of Shattering" "Ancient Rune of the Titan" "Ancient Rune of Witchcraft" "Artificer's Orb" "Artificer's Shard" "Bear Idol" "Boar Idol" "Breach Splinter" "Breath of Aldur" "Carapace Catalyst" "Cat Idol" "Chance Shard" "Cholotl's Soul Core of War" "Craiceann's Rune of Recovery" "Crimson Iron" "Cyclonic Alloy" "Diluted Liquid Greed" "Diluted Liquid Guilt" "Diluted Liquid Ire" "Essence of Alacrity" "Essence of Battle" "Essence of Command" "Essence of Electricity" "Essence of Enhancement" "Essence of Flames" "Essence of Grounding" "Essence of Ice" "Essence of Insulation" "Essence of Seeking" "Essence of Sorcery" "Essence of Thawing" "Essence of the Infinite" "Essence of the Mind" "Expansive Alloy" "Farrul's Rune of Grace" "Flesh Catalyst" "Glassblower's Bauble" "Greater Adept Rune" "Greater Charging Rune" "Greater Desert Rune" "Greater Essence of Abrasion" "Greater Essence of Alacrity" "Greater Essence of Battle" "Greater Essence of Command" "Greater Essence of Electricity" "Greater Essence of Enhancement" "Greater Essence of Flames" "Greater Essence of Grounding" "Greater Essence of Ice" "Greater Essence of Insulation" "Greater Essence of Seeking" "Greater Essence of Sorcery" "Greater Essence of Thawing" "Greater Essence of the Body" "Greater Essence of the Infinite" "Greater Essence of the Mind" "Greater Glacial Rune" "Greater Iron Rune" "Greater Resolve Rune" "Greater Storm Rune" "Greater Ward Rune" "Hayoxi's Soul Core of Heatproofing" "Idol of Silk" "Ire of Aldur" "Jiquani's Soul Core of Automation" "Lady Hestra's Rune of Winter" "Lesser Essence of Alacrity" "Lesser Essence of Battle" "Lesser Essence of Command" "Lesser Essence of Electricity" "Lesser Essence of Enhancement" "Lesser Essence of Flames" "Lesser Essence of Grounding" "Lesser Essence of Ice" "Lesser Essence of Insulation" "Lesser Essence of Ruin" "Lesser Essence of Seeking" "Lesser Essence of Sorcery" "Lesser Essence of Thawing" "Lesser Essence of the Body" "Lesser Essence of the Infinite" "Lesser Essence of the Mind" "Lesser Jeweller's Orb" "Medved's Crest of the Circle" "Neural Catalyst" "Orb of Augmentation" "Orb of Transmutation" "Owl Idol" "Passion of Aldur" "Perfect Essence of Abrasion" "Perfect Essence of Command" "Perfect Essence of Electricity" "Perfect Essence of Flames" "Perfect Essence of Grounding" "Perfect Essence of Ice" "Perfect Essence of Insulation" "Perfect Essence of Opulence" "Perfect Essence of Ruin" "Perfect Essence of Seeking" "Perfect Essence of Sorcery" "Perfect Essence of Thawing" "Perfect Essence of the Body" "Perfect Essence of the Infinite" "Perfect Essence of the Mind" "Preserved Jawbone" "Prismatic Alloy" "Protective Alloy" "Refined Adaptive Catalyst" "Refined Flesh Catalyst" "Refined Neural Catalyst" "Refined Uul-Netol's Catalyst" "Regal Shard" "Rune of Confrontation" "Rune of Consistency" "Rune of the Prism" "Rune of Vital Flame" "Sanguar Thread" "Saqawal's Rune of Memory" "Scarlet Hide" "Scroll of Wisdom" "Snake Idol" "Stag Idol" "Stoat Idol" "Swift Alloy" "Thane Girt's Rune of Wildness" "Thane Leld's Rune of Spring" "Thane Myrk's Rune of Summer" "Thaumaturgic Flux (Level 16)" "Thaumaturgic Flux (Level 17)" "Thaumaturgic Flux (Level 18)" "Thaumaturgic Flux (Level 19)" "Transmutation Shard" "Uhtred's Crest of the Chalice" "Uromoti's Soul Core of Attenuation" "Uul-Netol's Catalyst" "Vaal Arcanist's Infuser" "Venerable Starlit Ore" "Vorana's Crest of the Scythe" "Warding Rune of Annihilation" "Warding Rune of Armature" "Warding Rune of Bodyguards" "Warding Rune of Desperation" "Warding Rune of Equinox" "Warding Rune of Glancing" "Warding Rune of Hollowing" "Warding Rune of Nourishment" "Warding Rune of Obsession" "Warding Rune of Protection" "Warding Rune of Reinforcement" "Warding Rune of Salvaging" "Warding Rune of Symbiosis" "Wolf Idol" "Xipocado's Soul Core of Dominion" "Yugul's Orb of Sacrifice" "Zalatl's Soul Core of Insulation"
 
 Hide # gold: piles smaller than 5000
 	BaseType == "Gold"
