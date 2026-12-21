@@ -22,7 +22,9 @@ QUICK START
 
 «UPDATE FROM GITHUB.bat» — downloads the newest version and installs it.
 Prices come from poe.ninja automatically every 6 hours (on GitHub), and auto update brings them into your game by itself.
-If the game is open, press the reload button next to the filter (Options → UI → Item Filter) to see new prices.
+If the game is open and tiers changed, Windows shows a notice «new prices — reload the filter» with a short chime
+(the game cannot reload by itself). Press the reload button next to the filter (Options → UI → Item Filter).
+No chime: settings.psd1 → AutoUpdateNotify = 'toast'; nothing at all: 'off'.
 A filter you built yourself in the browser builder and wrote into the game is never overwritten by auto update.
 
 By hand: copy EVERYTHING from «READY FILTER» — the file «SkuffDXB filter v1.0 Very-strict.filter»
@@ -82,7 +84,9 @@ WHAT IS WHERE
 
 «UPDATE FROM GITHUB.bat» — скачать свежую версию с GitHub и поставить в игру.
 Цены с poe.ninja обновляются сами каждые 6 часов (на GitHub), а автообновление само приносит их в игру.
-Если игра открыта — нажми перезагрузку рядом с фильтром (Options → UI → Item Filter), чтобы увидеть новые цены.
+Если игра открыта и тиры поменялись — Windows покажет уведомление «новые цены — нажми перезагрузку фильтра» с коротким
+звуком (сама игра фильтр не перезагружает). Нажми перезагрузку рядом с фильтром (Options → UI → Item Filter).
+Без звука: settings.psd1 → AutoUpdateNotify = 'toast'; совсем молча: 'off'.
 Фильтр, который ты собрал сам в конструкторе в браузере и записал в игру, автообновление не перезаписывает.
 
 Вручную: скопируй ВСЁ из папки «READY FILTER» — файл «SkuffDXB filter v1.0 Very-strict.filter»

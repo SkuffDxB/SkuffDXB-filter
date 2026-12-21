@@ -27,7 +27,7 @@ A strict Path of Exile 2 loot filter built on top of NeverSink's filter (any lev
 
 1. **[Download the latest version (zip)](https://github.com/SkuffDxB/SkuffDXB-filter/archive/refs/heads/main.zip)** and extract the whole archive.
 2. Close the game and double-click **`INSTALL.bat`**. It first shows a disclaimer (Y — install, N — exit without changes). Then it finds your game folder (OneDrive too), copies the filter with its sounds, selects the filter in the game settings and turns item filter sounds on (your old settings are backed up).
-3. Start the game. The installer also turns on **auto update**: every 6 hours the filter in your game gets fresh prices from GitHub by itself (your tiers, settings and sounds stay, no windows pop up). `AUTO UPDATE OFF.bat` turns it off, `AUTO UPDATE ON.bat` back on. **`UPDATE FROM GITHUB.bat`** downloads the whole newest version.
+3. Start the game. The installer also turns on **auto update**: every 6 hours the filter in your game gets fresh prices from GitHub by itself (your tiers, settings and sounds stay, no windows pop up). If the game is open and tiers changed, a Windows notice with a short chime asks you to press the filter reload button. `AUTO UPDATE OFF.bat` turns it off, `AUTO UPDATE ON.bat` back on. **`UPDATE FROM GITHUB.bat`** downloads the whole newest version.
 
 **Prices update themselves every 6 hours** from [poe.ninja](https://poe.ninja) (a GitHub Action, no manual work): the builder link, the download and installed filters with auto update always have fresh prices. Only prices change — the tier picks stay as they are.
 
@@ -79,7 +79,7 @@ The filter, its sounds, the builder and the installer are provided **"as is", wi
 
 1. **[Скачай последнюю версию (zip)](https://github.com/SkuffDxB/SkuffDXB-filter/archive/refs/heads/main.zip)** и распакуй архив целиком.
 2. Закрой игру и дважды кликни **`INSTALL.bat`**. Сначала он покажет отказ от ответственности (Y — ставить, N — выйти без изменений). Потом сам найдёт папку игры (и в OneDrive), положит фильтр со звуками, выберет фильтр в настройках игры и включит звуки фильтра (прежние настройки сохраняются).
-3. Запускай игру. Установщик заодно включает **автообновление**: каждые 6 часов фильтр в игре сам берёт свежие цены с GitHub (твои тиры, настройки и звуки остаются, окна не выскакивают). `AUTO UPDATE OFF.bat` — выключить, `AUTO UPDATE ON.bat` — включить. **`UPDATE FROM GITHUB.bat`** скачает всю свежую версию целиком.
+3. Запускай игру. Установщик заодно включает **автообновление**: каждые 6 часов фильтр в игре сам берёт свежие цены с GitHub (твои тиры, настройки и звуки остаются, окна не выскакивают). Если игра открыта и тиры поменялись — уведомление Windows с коротким звуком попросит нажать перезагрузку фильтра. `AUTO UPDATE OFF.bat` — выключить, `AUTO UPDATE ON.bat` — включить. **`UPDATE FROM GITHUB.bat`** скачает всю свежую версию целиком.
 
 **Цены обновляются сами каждые 6 часов** с [poe.ninja](https://poe.ninja) (GitHub Action, без ручной работы): по ссылке на конструктор, в архиве и в установленном фильтре с автообновлением всегда свежие цены. Меняются только цены — разметка тиров остаётся как есть.
 
