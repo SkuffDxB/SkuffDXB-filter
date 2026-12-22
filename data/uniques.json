@@ -2,143 +2,103 @@
  "league": "Conquerors of Wraeclast",
  "date": "2026-12-22",
  "note": "price — в Divine Orb, по poe.ninja",
- "chaosPerDiv": 27.62,
+ "chaosPerDiv": 27.49,
  "items": [
   {
    "name": "Runeseeker's Call",
    "base": "Runic Fork",
    "filterBase": "Runic Fork",
    "type": "UniqueWeapons",
-   "price": 335.4,
-   "listings": 32
+   "price": 345.0,
+   "listings": 67
   },
   {
    "name": "Runeseeker's Call",
    "base": "Runemastered Runic Fork",
    "filterBase": "Runic Fork",
    "type": "UniqueWeapons",
-   "price": 320.0,
-   "listings": 19
+   "price": 330.0,
+   "listings": 17
   },
   {
    "name": "Makoto",
    "base": "Cursed Blade",
    "filterBase": "Cursed Blade",
    "type": "UniqueWeapons",
-   "price": 6.0,
-   "listings": 146
-  },
-  {
-   "name": "Belmund's Bane",
-   "base": "Winged Dagger",
-   "filterBase": "Winged Dagger",
-   "type": "UniqueWeapons",
-   "price": 5.0,
-   "listings": 1927
-  },
-  {
-   "name": "Saitha's Spear",
-   "base": "Runeforged Barbed Spear",
-   "filterBase": "Barbed Spear",
-   "type": "UniqueWeapons",
-   "price": 3.6,
-   "listings": 5
-  },
-  {
-   "name": "Benevolence",
-   "base": "Commander Sword",
-   "filterBase": "Commander Sword",
-   "type": "UniqueWeapons",
-   "price": 3.06,
-   "listings": 2577
+   "price": 7.0,
+   "listings": 160
   },
   {
    "name": "Brutus' Lead Sprinkler",
    "base": "Runeforged Morning Star",
    "filterBase": "Morning Star",
    "type": "UniqueWeapons",
-   "price": 2.63,
-   "listings": 49
+   "price": 5.0,
+   "listings": 48
   },
   {
-   "name": "Doomfletch",
-   "base": "Runeforged Composite Bow",
-   "filterBase": "Composite Bow",
+   "name": "Belmund's Bane",
+   "base": "Winged Dagger",
+   "filterBase": "Winged Dagger",
    "type": "UniqueWeapons",
-   "price": 1.72,
-   "listings": 25
-  },
-  {
-   "name": "Periphery",
-   "base": "Heartwood Shortbow",
-   "filterBase": "Heartwood Shortbow",
-   "type": "UniqueWeapons",
-   "price": 1.53,
-   "listings": 1399
+   "price": 4.91,
+   "listings": 1757
   },
   {
    "name": "Splinter of Lorrata",
    "base": "Runeforged Hardwood Spear",
    "filterBase": "Hardwood Spear",
    "type": "UniqueWeapons",
-   "price": 1.4,
-   "listings": 5
+   "price": 3.0,
+   "listings": 2
+  },
+  {
+   "name": "Benevolence",
+   "base": "Commander Sword",
+   "filterBase": "Commander Sword",
+   "type": "UniqueWeapons",
+   "price": 2.9,
+   "listings": 3010
+  },
+  {
+   "name": "Doomfletch",
+   "base": "Runeforged Composite Bow",
+   "filterBase": "Composite Bow",
+   "type": "UniqueWeapons",
+   "price": 1.94,
+   "listings": 26
   },
   {
    "name": "Tidebreaker",
    "base": "Runeforged Pointed Maul",
    "filterBase": "Pointed Maul",
    "type": "UniqueWeapons",
-   "price": 1.3,
-   "listings": 270
+   "price": 1.38,
+   "listings": 283
   },
   {
-   "name": "Agnar",
-   "base": "Vampiric Longsword",
-   "filterBase": "Vampiric Longsword",
+   "name": "Saitha's Spear",
+   "base": "Runeforged Barbed Spear",
+   "filterBase": "Barbed Spear",
    "type": "UniqueWeapons",
-   "price": 1.24,
-   "listings": 2972
+   "price": 1.3,
+   "listings": 23
   },
   {
    "name": "Agnar",
    "base": "Runemastered Vampiric Longsword",
    "filterBase": "Vampiric Longsword",
    "type": "UniqueWeapons",
-   "price": 1.13,
-   "listings": 562
-  },
-  {
-   "name": "Rampart Raptor",
-   "base": "Runemastered Tense Crossbow",
-   "filterBase": "Tense Crossbow",
-   "type": "UniqueWeapons",
    "price": 1.09,
-   "listings": 149
+   "listings": 603
   },
   {
-   "name": "Brutus' Lead Sprinkler",
-   "base": "Morning Star",
-   "filterBase": "Morning Star",
+   "name": "Agnar",
+   "base": "Vampiric Longsword",
+   "filterBase": "Vampiric Longsword",
    "type": "UniqueWeapons",
-   "price": 1.0,
-   "listings": 2405
-  },
-  {
-   "name": "Twisted Empyrean",
-   "base": "Aberrant Sledge",
-   "filterBase": "Aberrant Sledge",
-   "type": "UniqueWeapons",
-   "price": 1.0,
-   "listings": 533
-  },
-  {
-   "name": "Hysseg's Claw",
-   "base": "Runemastered Familial Talisman",
-   "filterBase": "Familial Talisman",
-   "type": "UniqueWeapons",
-   "price": 1.0,
-   "listings": 28
+   "price": 1.05,
+   "listings": 3256
   },
   {
    "name": "Pillar of the Caged God",
@@ -146,6 +106,62 @@
    "filterBase": "Long Quarterstaff",
    "type": "UniqueWeapons",
    "price": 1.0,
+   "listings": 20
+  },
+  {
+   "name": "Twisted Empyrean",
+   "base": "Runemastered Aberrant Sledge",
+   "filterBase": "Aberrant Sledge",
+   "type": "UniqueWeapons",
+   "price": 1.0,
+   "listings": 98
+  },
+  {
+   "name": "Rampart Raptor",
+   "base": "Runemastered Tense Crossbow",
+   "filterBase": "Tense Crossbow",
+   "type": "UniqueWeapons",
+   "price": 0.998,
+   "listings": 170
+  },
+  {
+   "name": "Mjölner",
+   "base": "Runemastered Torment Club",
+   "filterBase": "Torment Club",
+   "type": "UniqueWeapons",
+   "price": 0.973,
+   "listings": 135
+  },
+  {
+   "name": "Periphery",
+   "base": "Heartwood Shortbow",
+   "filterBase": "Heartwood Shortbow",
+   "type": "UniqueWeapons",
+   "price": 0.869,
+   "listings": 1704
+  },
+  {
+   "name": "Brutus' Lead Sprinkler",
+   "base": "Morning Star",
+   "filterBase": "Morning Star",
+   "type": "UniqueWeapons",
+   "price": 0.727,
+   "listings": 2555
+  },
+  {
+   "name": "Twisted Empyrean",
+   "base": "Aberrant Sledge",
+   "filterBase": "Aberrant Sledge",
+   "type": "UniqueWeapons",
+   "price": 0.727,
+   "listings": 636
+  },
+  {
+   "name": "Hysseg's Claw",
+   "base": "Runemastered Familial Talisman",
+   "filterBase": "Familial Talisman",
+   "type": "UniqueWeapons",
+   "price": 0.727,
    "listings": 35
   },
   {
@@ -153,47 +169,31 @@
    "base": "Runemastered Nettle Talisman",
    "filterBase": "Nettle Talisman",
    "type": "UniqueWeapons",
-   "price": 1.0,
-   "listings": 19
+   "price": 0.727,
+   "listings": 22
   },
   {
    "name": "Trenchtimbre",
    "base": "Runeforged Spiked Club",
    "filterBase": "Spiked Club",
    "type": "UniqueWeapons",
-   "price": 0.974,
-   "listings": 35
-  },
-  {
-   "name": "Shyaba",
-   "base": "Runeforged Temple Maul",
-   "filterBase": "Temple Maul",
-   "type": "UniqueWeapons",
-   "price": 0.922,
-   "listings": 22
-  },
-  {
-   "name": "Brain Rattler",
-   "base": "Runemastered Studded Greatclub",
-   "filterBase": "Studded Greatclub",
-   "type": "UniqueWeapons",
-   "price": 0.87,
-   "listings": 8
+   "price": 0.676,
+   "listings": 64
   },
   {
    "name": "Tangletongue",
    "base": "Runeforged Forked Spear",
    "filterBase": "Forked Spear",
    "type": "UniqueWeapons",
-   "price": 0.765,
-   "listings": 31
+   "price": 0.654,
+   "listings": 39
   },
   {
    "name": "The Sentry",
    "base": "Runemastered Gothic Quarterstaff",
    "filterBase": "Gothic Quarterstaff",
    "type": "UniqueWeapons",
-   "price": 0.754,
+   "price": 0.654,
    "listings": 15
   },
   {
@@ -201,7 +201,23 @@
    "base": "Runeforged Vicious Talisman",
    "filterBase": "Vicious Talisman",
    "type": "UniqueWeapons",
-   "price": 0.739,
+   "price": 0.563,
+   "listings": 12
+  },
+  {
+   "name": "Brain Rattler",
+   "base": "Runemastered Studded Greatclub",
+   "filterBase": "Studded Greatclub",
+   "type": "UniqueWeapons",
+   "price": 0.545,
+   "listings": 11
+  },
+  {
+   "name": "Matsya",
+   "base": "Runeforged Crescent Quarterstaff",
+   "filterBase": "Crescent Quarterstaff",
+   "type": "UniqueWeapons",
+   "price": 0.52,
    "listings": 14
   },
   {
@@ -209,519 +225,527 @@
    "base": "Shrine Sceptre",
    "filterBase": "Shrine Sceptre",
    "type": "UniqueWeapons",
-   "price": 0.661,
-   "listings": 600
+   "price": 0.509,
+   "listings": 801
   },
   {
-   "name": "Sculpted Suffering",
-   "base": "Runeforged Warpick",
-   "filterBase": "Warpick",
+   "name": "Shyaba",
+   "base": "Runeforged Temple Maul",
+   "filterBase": "Temple Maul",
    "type": "UniqueWeapons",
-   "price": 0.658,
-   "listings": 45
-  },
-  {
-   "name": "Guiding Palm of the Eye",
-   "base": "Shrine Sceptre",
-   "filterBase": "Shrine Sceptre",
-   "type": "UniqueWeapons",
-   "price": 0.646,
-   "listings": 476
-  },
-  {
-   "name": "Ironbound",
-   "base": "Runeforged Warden Bow",
-   "filterBase": "Warden Bow",
-   "type": "UniqueWeapons",
-   "price": 0.633,
-   "listings": 6
-  },
-  {
-   "name": "Guiding Palm of the Mind",
-   "base": "Shrine Sceptre",
-   "filterBase": "Shrine Sceptre",
-   "type": "UniqueWeapons",
-   "price": 0.623,
-   "listings": 627
-  },
-  {
-   "name": "Quill Rain",
-   "base": "Runeforged Shortbow",
-   "filterBase": "Shortbow",
-   "type": "UniqueWeapons",
-   "price": 0.62,
-   "listings": 25
-  },
-  {
-   "name": "Matsya",
-   "base": "Runeforged Crescent Quarterstaff",
-   "filterBase": "Crescent Quarterstaff",
-   "type": "UniqueWeapons",
-   "price": 0.574,
-   "listings": 14
+   "price": 0.509,
+   "listings": 38
   },
   {
    "name": "Skysliver",
    "base": "Runeforged Winged Spear",
    "filterBase": "Winged Spear",
    "type": "UniqueWeapons",
-   "price": 0.574,
-   "listings": 23
+   "price": 0.509,
+   "listings": 21
   },
   {
-   "name": "Twisted Empyrean",
-   "base": "Runemastered Aberrant Sledge",
-   "filterBase": "Aberrant Sledge",
+   "name": "Guiding Palm of the Mind",
+   "base": "Shrine Sceptre",
+   "filterBase": "Shrine Sceptre",
    "type": "UniqueWeapons",
-   "price": 0.555,
-   "listings": 106
+   "price": 0.472,
+   "listings": 776
   },
   {
-   "name": "Mjölner",
-   "base": "Runemastered Torment Club",
-   "filterBase": "Torment Club",
+   "name": "Guiding Palm of the Eye",
+   "base": "Shrine Sceptre",
+   "filterBase": "Shrine Sceptre",
    "type": "UniqueWeapons",
-   "price": 0.554,
-   "listings": 129
-  },
-  {
-   "name": "Sable Edge",
-   "base": "Covetous Blade",
-   "filterBase": "Covetous Blade",
-   "type": "UniqueWeapons",
-   "price": 0.536,
-   "listings": 3970
-  },
-  {
-   "name": "Hiltless",
-   "base": "Runeforged Arced Blade",
-   "filterBase": "Arced Blade",
-   "type": "UniqueWeapons",
-   "price": 0.459,
-   "listings": 175
+   "price": 0.462,
+   "listings": 637
   },
   {
    "name": "The Hammer of Faith",
    "base": "Giant Maul",
    "filterBase": "Giant Maul",
    "type": "UniqueWeapons",
-   "price": 0.421,
-   "listings": 2136
+   "price": 0.436,
+   "listings": 2003
   },
   {
-   "name": "Tyranny's Grip",
-   "base": "Runemastered Ironhead Spear",
-   "filterBase": "Ironhead Spear",
+   "name": "Hiltless",
+   "base": "Runeforged Arced Blade",
+   "filterBase": "Arced Blade",
    "type": "UniqueWeapons",
-   "price": 0.415,
-   "listings": 326
+   "price": 0.436,
+   "listings": 189
   },
   {
-   "name": "Hysseg's Claw",
-   "base": "Runeforged Familial Talisman",
-   "filterBase": "Familial Talisman",
+   "name": "Sable Edge",
+   "base": "Covetous Blade",
+   "filterBase": "Covetous Blade",
    "type": "UniqueWeapons",
-   "price": 0.383,
-   "listings": 40
+   "price": 0.436,
+   "listings": 4188
   },
   {
    "name": "Hrimnor's Hymn",
    "base": "Runeforged Oak Greathammer",
    "filterBase": "Oak Greathammer",
    "type": "UniqueWeapons",
-   "price": 0.379,
-   "listings": 50
+   "price": 0.4,
+   "listings": 43
   },
   {
-   "name": "Pillar of the Caged God",
-   "base": "Runeforged Long Quarterstaff",
-   "filterBase": "Long Quarterstaff",
+   "name": "Sculpted Suffering",
+   "base": "Runeforged Warpick",
+   "filterBase": "Warpick",
    "type": "UniqueWeapons",
-   "price": 0.367,
-   "listings": 19
+   "price": 0.4,
+   "listings": 57
   },
   {
-   "name": "Death's Harp",
-   "base": "Runeforged Dualstring Bow",
-   "filterBase": "Dualstring Bow",
+   "name": "Ironbound",
+   "base": "Runeforged Warden Bow",
+   "filterBase": "Warden Bow",
    "type": "UniqueWeapons",
-   "price": 0.344,
-   "listings": 18
+   "price": 0.389,
+   "listings": 8
   },
   {
-   "name": "Hrimnor's Hymn",
-   "base": "Runemastered Oak Greathammer",
-   "filterBase": "Oak Greathammer",
+   "name": "Quill Rain",
+   "base": "Runeforged Shortbow",
+   "filterBase": "Shortbow",
    "type": "UniqueWeapons",
-   "price": 0.339,
-   "listings": 233
-  },
-  {
-   "name": "Daevata's Wind",
-   "base": "Runeforged War Spear",
-   "filterBase": "War Spear",
-   "type": "UniqueWeapons",
-   "price": 0.314,
-   "listings": 9
-  },
-  {
-   "name": "Trephina",
-   "base": "Runeforged Forge Maul",
-   "filterBase": "Forge Maul",
-   "type": "UniqueWeapons",
-   "price": 0.306,
-   "listings": 10
-  },
-  {
-   "name": "Slivertongue",
-   "base": "Runeforged Zealot Bow",
-   "filterBase": "Zealot Bow",
-   "type": "UniqueWeapons",
-   "price": 0.302,
-   "listings": 63
-  },
-  {
-   "name": "Duality",
-   "base": "Runemastered Warding Quarterstaff",
-   "filterBase": "Warding Quarterstaff",
-   "type": "UniqueWeapons",
-   "price": 0.302,
-   "listings": 308
-  },
-  {
-   "name": "Nazir's Judgement",
-   "base": "Runeforged Steelpoint Quarterstaff",
-   "filterBase": "Steelpoint Quarterstaff",
-   "type": "UniqueWeapons",
-   "price": 0.298,
-   "listings": 39
-  },
-  {
-   "name": "Widowhail",
-   "base": "Runeforged Crude Bow",
-   "filterBase": "Crude Bow",
-   "type": "UniqueWeapons",
-   "price": 0.272,
-   "listings": 32
-  },
-  {
-   "name": "Double Vision",
-   "base": "Runeforged Dyad Crossbow",
-   "filterBase": "Dyad Crossbow",
-   "type": "UniqueWeapons",
-   "price": 0.268,
-   "listings": 24
+   "price": 0.389,
+   "listings": 28
   },
   {
    "name": "Rampart Raptor",
    "base": "Runeforged Tense Crossbow",
    "filterBase": "Tense Crossbow",
    "type": "UniqueWeapons",
-   "price": 0.268,
-   "listings": 174
+   "price": 0.363,
+   "listings": 146
+  },
+  {
+   "name": "Tyranny's Grip",
+   "base": "Runemastered Ironhead Spear",
+   "filterBase": "Ironhead Spear",
+   "type": "UniqueWeapons",
+   "price": 0.363,
+   "listings": 351
+  },
+  {
+   "name": "Hrimnor's Hymn",
+   "base": "Runemastered Oak Greathammer",
+   "filterBase": "Oak Greathammer",
+   "type": "UniqueWeapons",
+   "price": 0.36,
+   "listings": 220
+  },
+  {
+   "name": "Hysseg's Claw",
+   "base": "Runeforged Familial Talisman",
+   "filterBase": "Familial Talisman",
+   "type": "UniqueWeapons",
+   "price": 0.327,
+   "listings": 46
+  },
+  {
+   "name": "Daevata's Wind",
+   "base": "Runeforged War Spear",
+   "filterBase": "War Spear",
+   "type": "UniqueWeapons",
+   "price": 0.291,
+   "listings": 14
+  },
+  {
+   "name": "Pillar of the Caged God",
+   "base": "Runeforged Long Quarterstaff",
+   "filterBase": "Long Quarterstaff",
+   "type": "UniqueWeapons",
+   "price": 0.291,
+   "listings": 24
+  },
+  {
+   "name": "Duality",
+   "base": "Runemastered Warding Quarterstaff",
+   "filterBase": "Warding Quarterstaff",
+   "type": "UniqueWeapons",
+   "price": 0.291,
+   "listings": 367
+  },
+  {
+   "name": "Death's Harp",
+   "base": "Runeforged Dualstring Bow",
+   "filterBase": "Dualstring Bow",
+   "type": "UniqueWeapons",
+   "price": 0.283,
+   "listings": 15
   },
   {
    "name": "Quecholli",
    "base": "Runeforged Crumbling Maul",
    "filterBase": "Crumbling Maul",
    "type": "UniqueWeapons",
-   "price": 0.237,
-   "listings": 27
+   "price": 0.273,
+   "listings": 26
+  },
+  {
+   "name": "Nazir's Judgement",
+   "base": "Runeforged Steelpoint Quarterstaff",
+   "filterBase": "Steelpoint Quarterstaff",
+   "type": "UniqueWeapons",
+   "price": 0.254,
+   "listings": 58
+  },
+  {
+   "name": "Slivertongue",
+   "base": "Runeforged Zealot Bow",
+   "filterBase": "Zealot Bow",
+   "type": "UniqueWeapons",
+   "price": 0.254,
+   "listings": 64
   },
   {
    "name": "Amor Mandragora",
    "base": "Runeforged Changeling Talisman",
    "filterBase": "Changeling Talisman",
    "type": "UniqueWeapons",
-   "price": 0.222,
-   "listings": 39
-  },
-  {
-   "name": "The Searing Touch",
-   "base": "Pyrophyte Staff",
-   "filterBase": "Pyrophyte Staff",
-   "type": "UniqueWeapons",
-   "price": 0.191,
-   "listings": 4039
-  },
-  {
-   "name": "Splinterheart",
-   "base": "Runeforged Recurve Bow",
-   "filterBase": "Recurve Bow",
-   "type": "UniqueWeapons",
-   "price": 0.191,
-   "listings": 338
-  },
-  {
-   "name": "Frostbreath",
-   "base": "Runeforged Slim Mace",
-   "filterBase": "Slim Mace",
-   "type": "UniqueWeapons",
-   "price": 0.191,
-   "listings": 16
-  },
-  {
-   "name": "Winter's Bite",
-   "base": "Glass Shank",
-   "filterBase": "Glass Shank",
-   "type": "UniqueWeapons",
-   "price": 0.191,
-   "listings": 3536
-  },
-  {
-   "name": "Sacred Flame",
-   "base": "Shrine Sceptre",
-   "filterBase": "Shrine Sceptre",
-   "type": "UniqueWeapons",
-   "price": 0.189,
-   "listings": 1332
+   "price": 0.218,
+   "listings": 43
   },
   {
    "name": "Spiteful Floret",
    "base": "Runeforged Nettle Talisman",
    "filterBase": "Nettle Talisman",
    "type": "UniqueWeapons",
-   "price": 0.188,
-   "listings": 60
-  },
-  {
-   "name": "Shiversting",
-   "base": "Runeforged Bastard Sword",
-   "filterBase": "Bastard Sword",
-   "type": "UniqueWeapons",
-   "price": 0.188,
-   "listings": 165
-  },
-  {
-   "name": "Brynhand's Mark",
-   "base": "Runemastered Wooden Club",
-   "filterBase": "Wooden Club",
-   "type": "UniqueWeapons",
-   "price": 0.185,
-   "listings": 10
-  },
-  {
-   "name": "Hoghunt",
-   "base": "Runemastered Felled Greatclub",
-   "filterBase": "Felled Greatclub",
-   "type": "UniqueWeapons",
-   "price": 0.181,
-   "listings": 20
+   "price": 0.207,
+   "listings": 56
   },
   {
    "name": "The Empty Roar",
    "base": "Runeforged Cultist Greathammer",
    "filterBase": "Cultist Greathammer",
    "type": "UniqueWeapons",
-   "price": 0.157,
-   "listings": 22
-  },
-  {
-   "name": "Brain Rattler",
-   "base": "Runeforged Studded Greatclub",
-   "filterBase": "Studded Greatclub",
-   "type": "UniqueWeapons",
-   "price": 0.157,
-   "listings": 12
+   "price": 0.182,
+   "listings": 26
   },
   {
    "name": "Doomfletch",
    "base": "Composite Bow",
    "filterBase": "Composite Bow",
    "type": "UniqueWeapons",
-   "price": 0.153,
-   "listings": 700
+   "price": 0.182,
+   "listings": 696
   },
   {
-   "name": "The Sentry",
-   "base": "Runeforged Gothic Quarterstaff",
-   "filterBase": "Gothic Quarterstaff",
+   "name": "Double Vision",
+   "base": "Runeforged Dyad Crossbow",
+   "filterBase": "Dyad Crossbow",
    "type": "UniqueWeapons",
-   "price": 0.153,
-   "listings": 29
+   "price": 0.182,
+   "listings": 27
+  },
+  {
+   "name": "Trephina",
+   "base": "Runeforged Forge Maul",
+   "filterBase": "Forge Maul",
+   "type": "UniqueWeapons",
+   "price": 0.182,
+   "listings": 18
+  },
+  {
+   "name": "Widowhail",
+   "base": "Runeforged Crude Bow",
+   "filterBase": "Crude Bow",
+   "type": "UniqueWeapons",
+   "price": 0.182,
+   "listings": 34
+  },
+  {
+   "name": "Frostbreath",
+   "base": "Runeforged Slim Mace",
+   "filterBase": "Slim Mace",
+   "type": "UniqueWeapons",
+   "price": 0.182,
+   "listings": 18
+  },
+  {
+   "name": "Shiversting",
+   "base": "Runeforged Bastard Sword",
+   "filterBase": "Bastard Sword",
+   "type": "UniqueWeapons",
+   "price": 0.182,
+   "listings": 174
   },
   {
    "name": "Chainsting",
    "base": "Runeforged Hunting Spear",
    "filterBase": "Hunting Spear",
    "type": "UniqueWeapons",
-   "price": 0.153,
-   "listings": 8
+   "price": 0.164,
+   "listings": 6
   },
   {
-   "name": "Brynhand's Mark",
-   "base": "Runeforged Wooden Club",
-   "filterBase": "Wooden Club",
+   "name": "Brain Rattler",
+   "base": "Runeforged Studded Greatclub",
+   "filterBase": "Studded Greatclub",
    "type": "UniqueWeapons",
    "price": 0.153,
-   "listings": 17
+   "listings": 12
   },
   {
-   "name": "Seeing Stars",
-   "base": "Runeforged Marching Mace",
-   "filterBase": "Marching Mace",
+   "name": "The Sentry",
+   "base": "Runeforged Gothic Quarterstaff",
+   "filterBase": "Gothic Quarterstaff",
    "type": "UniqueWeapons",
-   "price": 0.153,
-   "listings": 9
-  },
-  {
-   "name": "Mist Whisper",
-   "base": "Runeforged Makeshift Crossbow",
-   "filterBase": "Makeshift Crossbow",
-   "type": "UniqueWeapons",
-   "price": 0.152,
-   "listings": 28
-  },
-  {
-   "name": "Ashcaller",
-   "base": "Searing Wand",
-   "filterBase": "Searing Wand",
-   "type": "UniqueWeapons",
-   "price": 0.151,
-   "listings": 2346
-  },
-  {
-   "name": "The Flame of Hope",
-   "base": "Tribal Bow",
-   "filterBase": "Tribal Bow",
-   "type": "UniqueWeapons",
-   "price": 0.151,
-   "listings": 10000
+   "price": 0.145,
+   "listings": 34
   },
   {
    "name": "Tyranny's Grip",
    "base": "Runeforged Ironhead Spear",
    "filterBase": "Ironhead Spear",
    "type": "UniqueWeapons",
-   "price": 0.134,
-   "listings": 119
+   "price": 0.145,
+   "listings": 124
   },
   {
-   "name": "The Blood Thorn",
-   "base": "Runeforged Wrapped Quarterstaff",
-   "filterBase": "Wrapped Quarterstaff",
+   "name": "Splinterheart",
+   "base": "Runeforged Recurve Bow",
+   "filterBase": "Recurve Bow",
    "type": "UniqueWeapons",
-   "price": 0.134,
-   "listings": 7
+   "price": 0.145,
+   "listings": 347
   },
   {
    "name": "Hoghunt",
-   "base": "Runeforged Felled Greatclub",
+   "base": "Runemastered Felled Greatclub",
    "filterBase": "Felled Greatclub",
    "type": "UniqueWeapons",
-   "price": 0.115,
-   "listings": 20
+   "price": 0.145,
+   "listings": 19
   },
   {
-   "name": "Serle's Grit",
-   "base": "Runeforged Kalguuran Forgehammer",
-   "filterBase": "Kalguuran Forgehammer",
+   "name": "Winter's Bite",
+   "base": "Glass Shank",
+   "filterBase": "Glass Shank",
    "type": "UniqueWeapons",
-   "price": 0.115,
-   "listings": 64
+   "price": 0.145,
+   "listings": 4019
   },
   {
-   "name": "Collapsing Horizon",
-   "base": "Aeonic Quarterstaff",
-   "filterBase": "Aeonic Quarterstaff",
+   "name": "The Searing Touch",
+   "base": "Pyrophyte Staff",
+   "filterBase": "Pyrophyte Staff",
    "type": "UniqueWeapons",
-   "price": 0.115,
-   "listings": 419
+   "price": 0.144,
+   "listings": 4503
   },
   {
-   "name": "Redemption",
-   "base": "Trarthan Cannon",
-   "filterBase": "Trarthan Cannon",
+   "name": "Brynhand's Mark",
+   "base": "Runemastered Wooden Club",
+   "filterBase": "Wooden Club",
    "type": "UniqueWeapons",
-   "price": 0.113,
-   "listings": 3073
+   "price": 0.133,
+   "listings": 11
   },
   {
-   "name": "Olrovasara",
-   "base": "Runemastered Torment Club",
-   "filterBase": "Torment Club",
+   "name": "Mist Whisper",
+   "base": "Runeforged Makeshift Crossbow",
+   "filterBase": "Makeshift Crossbow",
    "type": "UniqueWeapons",
-   "price": 0.113,
-   "listings": 254
+   "price": 0.11,
+   "listings": 33
   },
   {
-   "name": "Fury of the King",
-   "base": "Ashbark Talisman",
-   "filterBase": "Ashbark Talisman",
+   "name": "Sacred Flame",
+   "base": "Shrine Sceptre",
+   "filterBase": "Shrine Sceptre",
    "type": "UniqueWeapons",
-   "price": 0.077,
-   "listings": 3022
-  },
-  {
-   "name": "Chober Chaber",
-   "base": "Runeforged Leaden Greathammer",
-   "filterBase": "Leaden Greathammer",
-   "type": "UniqueWeapons",
-   "price": 0.077,
-   "listings": 99
-  },
-  {
-   "name": "Double Vision",
-   "base": "Runemastered Dyad Crossbow",
-   "filterBase": "Dyad Crossbow",
-   "type": "UniqueWeapons",
-   "price": 0.077,
-   "listings": 155
+   "price": 0.109,
+   "listings": 1458
   },
   {
    "name": "Mjölner",
    "base": "Torment Club",
    "filterBase": "Torment Club",
    "type": "UniqueWeapons",
-   "price": 0.075,
-   "listings": 1570
+   "price": 0.109,
+   "listings": 1384
+  },
+  {
+   "name": "Brynhand's Mark",
+   "base": "Runeforged Wooden Club",
+   "filterBase": "Wooden Club",
+   "type": "UniqueWeapons",
+   "price": 0.109,
+   "listings": 20
+  },
+  {
+   "name": "Ashcaller",
+   "base": "Searing Wand",
+   "filterBase": "Searing Wand",
+   "type": "UniqueWeapons",
+   "price": 0.109,
+   "listings": 3238
+  },
+  {
+   "name": "The Flame of Hope",
+   "base": "Tribal Bow",
+   "filterBase": "Tribal Bow",
+   "type": "UniqueWeapons",
+   "price": 0.109,
+   "listings": 10000
+  },
+  {
+   "name": "The Blood Thorn",
+   "base": "Runeforged Wrapped Quarterstaff",
+   "filterBase": "Wrapped Quarterstaff",
+   "type": "UniqueWeapons",
+   "price": 0.103,
+   "listings": 12
+  },
+  {
+   "name": "Seeing Stars",
+   "base": "Runeforged Marching Mace",
+   "filterBase": "Marching Mace",
+   "type": "UniqueWeapons",
+   "price": 0.086,
+   "listings": 16
+  },
+  {
+   "name": "Fury of the King",
+   "base": "Ashbark Talisman",
+   "filterBase": "Ashbark Talisman",
+   "type": "UniqueWeapons",
+   "price": 0.073,
+   "listings": 3201
+  },
+  {
+   "name": "Hoghunt",
+   "base": "Runeforged Felled Greatclub",
+   "filterBase": "Felled Greatclub",
+   "type": "UniqueWeapons",
+   "price": 0.073,
+   "listings": 24
   },
   {
    "name": "Sylvan's Effigy",
    "base": "Stoic Sceptre",
    "filterBase": "Stoic Sceptre",
    "type": "UniqueWeapons",
-   "price": 0.075,
-   "listings": 8071
+   "price": 0.073,
+   "listings": 8200
+  },
+  {
+   "name": "Redemption",
+   "base": "Trarthan Cannon",
+   "filterBase": "Trarthan Cannon",
+   "type": "UniqueWeapons",
+   "price": 0.073,
+   "listings": 3205
+  },
+  {
+   "name": "Serle's Grit",
+   "base": "Runeforged Kalguuran Forgehammer",
+   "filterBase": "Kalguuran Forgehammer",
+   "type": "UniqueWeapons",
+   "price": 0.073,
+   "listings": 67
+  },
+  {
+   "name": "Double Vision",
+   "base": "Runemastered Dyad Crossbow",
+   "filterBase": "Dyad Crossbow",
+   "type": "UniqueWeapons",
+   "price": 0.073,
+   "listings": 143
+  },
+  {
+   "name": "Olrovasara",
+   "base": "Runemastered Torment Club",
+   "filterBase": "Torment Club",
+   "type": "UniqueWeapons",
+   "price": 0.073,
+   "listings": 257
   },
   {
    "name": "Oro's Sacrifice",
    "base": "Twilight Longsword",
    "filterBase": "Twilight Longsword",
    "type": "UniqueWeapons",
-   "price": 0.07,
-   "listings": 8799
+   "price": 0.073,
+   "listings": 8626
   },
   {
-   "name": "Atziri's Contempt",
-   "base": "Pronged Spear",
-   "filterBase": "Pronged Spear",
+   "name": "Collapsing Horizon",
+   "base": "Aeonic Quarterstaff",
+   "filterBase": "Aeonic Quarterstaff",
    "type": "UniqueWeapons",
-   "price": 0.038,
-   "listings": 5333
+   "price": 0.07,
+   "listings": 660
+  },
+  {
+   "name": "Chober Chaber",
+   "base": "Runeforged Leaden Greathammer",
+   "filterBase": "Leaden Greathammer",
+   "type": "UniqueWeapons",
+   "price": 0.069,
+   "listings": 93
+  },
+  {
+   "name": "The Whispering Ice",
+   "base": "Permafrost Staff",
+   "filterBase": "Permafrost Staff",
+   "type": "UniqueWeapons",
+   "price": 0.036,
+   "listings": 2355
+  },
+  {
+   "name": "Quill Rain",
+   "base": "Shortbow",
+   "filterBase": "Shortbow",
+   "type": "UniqueWeapons",
+   "price": 0.036,
+   "listings": 1284
+  },
+  {
+   "name": "Marohi Erqi",
+   "base": "Totemic Greatclub",
+   "filterBase": "Totemic Greatclub",
+   "type": "UniqueWeapons",
+   "price": 0.036,
+   "listings": 2408
   },
   {
    "name": "The Ordained",
    "base": "Grand Spear",
    "filterBase": "Grand Spear",
    "type": "UniqueWeapons",
-   "price": 0.038,
-   "listings": 1675
+   "price": 0.036,
+   "listings": 1797
   },
   {
    "name": "The Raven's Flock",
    "base": "Perching Staff",
    "filterBase": "Perching Staff",
    "type": "UniqueWeapons",
-   "price": 0.038,
-   "listings": 1045
+   "price": 0.036,
+   "listings": 1094
+  },
+  {
+   "name": "Greentusk",
+   "base": "Sanctuary Sword",
+   "filterBase": "Sanctuary Sword",
+   "type": "UniqueWeapons",
+   "price": 0.036,
+   "listings": 10000
   },
   {
    "name": "The Sands of Time",
    "base": "Chronal Sceptre",
    "filterBase": "Chronal Sceptre",
    "type": "UniqueWeapons",
-   "price": 0.038,
+   "price": 0.036,
    "listings": 312
   },
   {
@@ -729,40 +753,16 @@
    "base": "Greatbow",
    "filterBase": "Greatbow",
    "type": "UniqueWeapons",
-   "price": 0.038,
-   "listings": 4837
+   "price": 0.036,
+   "listings": 4934
   },
   {
-   "name": "Marohi Erqi",
-   "base": "Totemic Greatclub",
-   "filterBase": "Totemic Greatclub",
-   "type": "UniqueWeapons",
-   "price": 0.038,
-   "listings": 2724
-  },
-  {
-   "name": "Greentusk",
-   "base": "Sanctuary Sword",
-   "filterBase": "Sanctuary Sword",
-   "type": "UniqueWeapons",
-   "price": 0.038,
-   "listings": 10000
-  },
-  {
-   "name": "Ancestral Arbalest",
-   "base": "Piercing Crossbow",
-   "filterBase": "Piercing Crossbow",
-   "type": "UniqueWeapons",
-   "price": 0.037,
-   "listings": 768
-  },
-  {
-   "name": "The Whispering Ice",
-   "base": "Permafrost Staff",
-   "filterBase": "Permafrost Staff",
+   "name": "Atziri's Contempt",
+   "base": "Pronged Spear",
+   "filterBase": "Pronged Spear",
    "type": "UniqueWeapons",
    "price": 0.033,
-   "listings": 2351
+   "listings": 5712
   },
   {
    "name": "Liminal Coil",
@@ -770,63 +770,39 @@
    "filterBase": "Twisted Wand",
    "type": "UniqueWeapons",
    "price": 0.033,
-   "listings": 1424
+   "listings": 1446
   },
   {
    "name": "Splinter of Lorrata",
    "base": "Hardwood Spear",
    "filterBase": "Hardwood Spear",
    "type": "UniqueWeapons",
-   "price": 0.023,
-   "listings": 394
-  },
-  {
-   "name": "The Watcher in the Dark",
-   "base": "Rotwood Oar",
-   "filterBase": "Rotwood Oar",
-   "type": "UniqueWeapons",
-   "price": 0.023,
-   "listings": 4170
+   "price": 0.033,
+   "listings": 357
   },
   {
    "name": "Voltaxic Rift",
    "base": "Fanatic Bow",
    "filterBase": "Fanatic Bow",
    "type": "UniqueWeapons",
-   "price": 0.017,
-   "listings": 2409
+   "price": 0.023,
+   "listings": 2448
   },
   {
-   "name": "Sadist's Mercy",
-   "base": "Flanged Mace",
-   "filterBase": "Flanged Mace",
+   "name": "The Last Lament",
+   "base": "Desolate Crossbow",
+   "filterBase": "Desolate Crossbow",
    "type": "UniqueWeapons",
    "price": 0.017,
-   "listings": 6857
+   "listings": 2550
   },
   {
-   "name": "Viper's Pledge",
-   "base": "Bloodletting Dagger",
-   "filterBase": "Bloodletting Dagger",
+   "name": "Spire of Ire",
+   "base": "Helix Spear",
+   "filterBase": "Helix Spear",
    "type": "UniqueWeapons",
    "price": 0.017,
-   "listings": 6116
-  },
-  {
-   "name": "Penance",
-   "base": "Conscripted Instrument",
-   "filterBase": "Conscripted Instrument",
-   "type": "UniqueWeapons",
-   "price": 0.017,
-   "listings": 1588
-  },
-  {
-   "name": "Adonia's Ego",
-   "base": "Siphoning Wand",
-   "filterBase": "Siphoning Wand",
-   "type": "UniqueWeapons",
-   "price": 0.017,
-   "listings": 2998
+   "listings": 1411
   },
   {
    "name": "Trenchtimbre",
@@ -834,7 +810,63 @@
    "filterBase": "Spiked Club",
    "type": "UniqueWeapons",
    "price": 0.017,
-   "listings": 3408
+   "listings": 3237
+  },
+  {
+   "name": "Saitha's Spear",
+   "base": "Barbed Spear",
+   "filterBase": "Barbed Spear",
+   "type": "UniqueWeapons",
+   "price": 0.017,
+   "listings": 1922
+  },
+  {
+   "name": "Pillar of the Caged God",
+   "base": "Long Quarterstaff",
+   "filterBase": "Long Quarterstaff",
+   "type": "UniqueWeapons",
+   "price": 0.017,
+   "listings": 1350
+  },
+  {
+   "name": "Hrimnor's Hymn",
+   "base": "Oak Greathammer",
+   "filterBase": "Oak Greathammer",
+   "type": "UniqueWeapons",
+   "price": 0.017,
+   "listings": 3123
+  },
+  {
+   "name": "Viper's Pledge",
+   "base": "Bloodletting Dagger",
+   "filterBase": "Bloodletting Dagger",
+   "type": "UniqueWeapons",
+   "price": 0.017,
+   "listings": 6148
+  },
+  {
+   "name": "The Watcher in the Dark",
+   "base": "Rotwood Oar",
+   "filterBase": "Rotwood Oar",
+   "type": "UniqueWeapons",
+   "price": 0.017,
+   "listings": 4417
+  },
+  {
+   "name": "Penance",
+   "base": "Conscripted Instrument",
+   "filterBase": "Conscripted Instrument",
+   "type": "UniqueWeapons",
+   "price": 0.017,
+   "listings": 1658
+  },
+  {
+   "name": "Tidebreaker",
+   "base": "Pointed Maul",
+   "filterBase": "Pointed Maul",
+   "type": "UniqueWeapons",
+   "price": 0.016,
+   "listings": 4503
   },
   {
    "name": "Lioneye's Glare",
@@ -842,55 +874,23 @@
    "filterBase": "Heavy Bow",
    "type": "UniqueWeapons",
    "price": 0.013,
-   "listings": 2396
+   "listings": 2387
   },
   {
-   "name": "The Last Lament",
-   "base": "Desolate Crossbow",
-   "filterBase": "Desolate Crossbow",
+   "name": "Duality",
+   "base": "Warding Quarterstaff",
+   "filterBase": "Warding Quarterstaff",
    "type": "UniqueWeapons",
    "price": 0.013,
-   "listings": 2502
+   "listings": 4384
   },
   {
-   "name": "Spire of Ire",
-   "base": "Helix Spear",
-   "filterBase": "Helix Spear",
+   "name": "Ancestral Arbalest",
+   "base": "Piercing Crossbow",
+   "filterBase": "Piercing Crossbow",
    "type": "UniqueWeapons",
    "price": 0.013,
-   "listings": 1382
-  },
-  {
-   "name": "Hrimnor's Hymn",
-   "base": "Oak Greathammer",
-   "filterBase": "Oak Greathammer",
-   "type": "UniqueWeapons",
-   "price": 0.013,
-   "listings": 3227
-  },
-  {
-   "name": "Tidebreaker",
-   "base": "Pointed Maul",
-   "filterBase": "Pointed Maul",
-   "type": "UniqueWeapons",
-   "price": 0.013,
-   "listings": 4481
-  },
-  {
-   "name": "Quill Rain",
-   "base": "Shortbow",
-   "filterBase": "Shortbow",
-   "type": "UniqueWeapons",
-   "price": 0.013,
-   "listings": 1545
-  },
-  {
-   "name": "Saitha's Spear",
-   "base": "Barbed Spear",
-   "filterBase": "Barbed Spear",
-   "type": "UniqueWeapons",
-   "price": 0.01,
-   "listings": 2010
+   "listings": 945
   },
   {
    "name": "Skysliver",
@@ -898,31 +898,39 @@
    "filterBase": "Winged Spear",
    "type": "UniqueWeapons",
    "price": 0.01,
-   "listings": 2446
+   "listings": 2506
   },
   {
-   "name": "Taryn's Shiver",
-   "base": "Gelid Staff",
-   "filterBase": "Gelid Staff",
+   "name": "Sadist's Mercy",
+   "base": "Flanged Mace",
+   "filterBase": "Flanged Mace",
    "type": "UniqueWeapons",
-   "price": 0.007,
-   "listings": 797
+   "price": 0.01,
+   "listings": 7071
   },
   {
-   "name": "Pillar of the Caged God",
-   "base": "Long Quarterstaff",
-   "filterBase": "Long Quarterstaff",
+   "name": "Riptide",
+   "base": "Seaglass Spear",
+   "filterBase": "Seaglass Spear",
    "type": "UniqueWeapons",
-   "price": 0.007,
-   "listings": 1634
+   "price": 0.01,
+   "listings": 6594
   },
   {
-   "name": "Seske's Spoon",
-   "base": "Crone Knife",
-   "filterBase": "Crone Knife",
+   "name": "Adonia's Ego",
+   "base": "Siphoning Wand",
+   "filterBase": "Siphoning Wand",
    "type": "UniqueWeapons",
    "price": 0.007,
-   "listings": 3317
+   "listings": 2790
+  },
+  {
+   "name": "Shyaba",
+   "base": "Temple Maul",
+   "filterBase": "Temple Maul",
+   "type": "UniqueWeapons",
+   "price": 0.007,
+   "listings": 2624
   },
   {
    "name": "Hiltless",
@@ -933,28 +941,12 @@
    "listings": 10000
   },
   {
-   "name": "Shyaba",
-   "base": "Temple Maul",
-   "filterBase": "Temple Maul",
+   "name": "Rampart Raptor",
+   "base": "Tense Crossbow",
+   "filterBase": "Tense Crossbow",
    "type": "UniqueWeapons",
-   "price": 0.007,
-   "listings": 2477
-  },
-  {
-   "name": "Duality",
-   "base": "Warding Quarterstaff",
-   "filterBase": "Warding Quarterstaff",
-   "type": "UniqueWeapons",
-   "price": 0.007,
-   "listings": 4455
-  },
-  {
-   "name": "Riptide",
-   "base": "Seaglass Spear",
-   "filterBase": "Seaglass Spear",
-   "type": "UniqueWeapons",
-   "price": 0.007,
-   "listings": 6567
+   "price": 0.006,
+   "listings": 5708
   },
   {
    "name": "Quecholli",
@@ -962,7 +954,7 @@
    "filterBase": "Crumbling Maul",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 1128
+   "listings": 1113
   },
   {
    "name": "Atziri's Rule",
@@ -970,7 +962,7 @@
    "filterBase": "Reflecting Staff",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 2211
+   "listings": 2292
   },
   {
    "name": "Amor Mandragora",
@@ -978,7 +970,7 @@
    "filterBase": "Changeling Talisman",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 7723
+   "listings": 7768
   },
   {
    "name": "The Burden of Shadows",
@@ -986,7 +978,7 @@
    "filterBase": "Chiming Staff",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 1150
+   "listings": 1169
   },
   {
    "name": "Matsya",
@@ -994,7 +986,7 @@
    "filterBase": "Crescent Quarterstaff",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 1012
+   "listings": 1038
   },
   {
    "name": "Death's Harp",
@@ -1002,7 +994,7 @@
    "filterBase": "Dualstring Bow",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 1389
+   "listings": 1416
   },
   {
    "name": "Nebuloch",
@@ -1010,7 +1002,23 @@
    "filterBase": "Execratus Hammer",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 1471
+   "listings": 1504
+  },
+  {
+   "name": "Taryn's Shiver",
+   "base": "Gelid Staff",
+   "filterBase": "Gelid Staff",
+   "type": "UniqueWeapons",
+   "price": 0.003,
+   "listings": 832
+  },
+  {
+   "name": "Chober Chaber",
+   "base": "Leaden Greathammer",
+   "filterBase": "Leaden Greathammer",
+   "type": "UniqueWeapons",
+   "price": 0.003,
+   "listings": 7337
   },
   {
    "name": "The Unborn Lich",
@@ -1026,7 +1034,31 @@
    "filterBase": "Recurve Bow",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 8445
+   "listings": 8691
+  },
+  {
+   "name": "Brain Rattler",
+   "base": "Studded Greatclub",
+   "filterBase": "Studded Greatclub",
+   "type": "UniqueWeapons",
+   "price": 0.003,
+   "listings": 751
+  },
+  {
+   "name": "Olrovasara",
+   "base": "Torment Club",
+   "filterBase": "Torment Club",
+   "type": "UniqueWeapons",
+   "price": 0.003,
+   "listings": 4383
+  },
+  {
+   "name": "The Flesh Poppet",
+   "base": "Vicious Talisman",
+   "filterBase": "Vicious Talisman",
+   "type": "UniqueWeapons",
+   "price": 0.003,
+   "listings": 1955
   },
   {
    "name": "Serle's Grit",
@@ -1034,7 +1066,31 @@
    "filterBase": "Kalguuran Forgehammer",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 3104
+   "listings": 3195
+  },
+  {
+   "name": "Ironbound",
+   "base": "Warden Bow",
+   "filterBase": "Warden Bow",
+   "type": "UniqueWeapons",
+   "price": 0.003,
+   "listings": 1072
+  },
+  {
+   "name": "Redbeak",
+   "base": "Shortsword",
+   "filterBase": "Shortsword",
+   "type": "UniqueWeapons",
+   "price": 0.003,
+   "listings": 6889
+  },
+  {
+   "name": "Seske's Spoon",
+   "base": "Crone Knife",
+   "filterBase": "Crone Knife",
+   "type": "UniqueWeapons",
+   "price": 0.003,
+   "listings": 3445
   },
   {
    "name": "Shiversting",
@@ -1045,12 +1101,20 @@
    "listings": 10000
   },
   {
+   "name": "Elysium",
+   "base": "Sickle Sword",
+   "filterBase": "Sickle Sword",
+   "type": "UniqueWeapons",
+   "price": 0.003,
+   "listings": 10000
+  },
+  {
    "name": "Edge of Confluence",
    "base": "Arced Blade",
    "filterBase": "Arced Blade",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 6966
+   "listings": 7136
   },
   {
    "name": "Screamcatcher",
@@ -1066,7 +1130,7 @@
    "filterBase": "Druidic Staff",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 2413
+   "listings": 2428
   },
   {
    "name": "Ako's Answer",
@@ -1074,7 +1138,7 @@
    "filterBase": "Barrier Quarterstaff",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 1444
+   "listings": 1476
   },
   {
    "name": "Shattered Moon",
@@ -1082,7 +1146,7 @@
    "filterBase": "Frigid Wand",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 1979
+   "listings": 1860
   },
   {
    "name": "Hand of Weeping Black",
@@ -1090,319 +1154,7 @@
    "filterBase": "Rattling Sceptre",
    "type": "UniqueWeapons",
    "price": 0.003,
-   "listings": 881
-  },
-  {
-   "name": "Brain Rattler",
-   "base": "Studded Greatclub",
-   "filterBase": "Studded Greatclub",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 746
-  },
-  {
-   "name": "Rampart Raptor",
-   "base": "Tense Crossbow",
-   "filterBase": "Tense Crossbow",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 5646
-  },
-  {
-   "name": "Olrovasara",
-   "base": "Torment Club",
-   "filterBase": "Torment Club",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 4450
-  },
-  {
-   "name": "The Flesh Poppet",
-   "base": "Vicious Talisman",
-   "filterBase": "Vicious Talisman",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 1953
-  },
-  {
-   "name": "Ironbound",
-   "base": "Warden Bow",
-   "filterBase": "Warden Bow",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 1019
-  },
-  {
-   "name": "Redbeak",
-   "base": "Shortsword",
-   "filterBase": "Shortsword",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 6301
-  },
-  {
-   "name": "Elysium",
-   "base": "Sickle Sword",
-   "filterBase": "Sickle Sword",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 10000
-  },
-  {
-   "name": "Widowhail",
-   "base": "Crude Bow",
-   "filterBase": "Crude Bow",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 10000
-  },
-  {
-   "name": "Cursecarver",
-   "base": "Acrid Wand",
-   "filterBase": "Acrid Wand",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 6887
-  },
-  {
-   "name": "Fairgraves' Curse",
-   "base": "Artillery Bow",
-   "filterBase": "Artillery Bow",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 7884
-  },
-  {
-   "name": "Dusk Vigil",
-   "base": "Ashen Staff",
-   "filterBase": "Ashen Staff",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 9548
-  },
-  {
-   "name": "Lifesprig",
-   "base": "Attuned Wand",
-   "filterBase": "Attuned Wand",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 9565
-  },
-  {
-   "name": "Sanguine Diviner",
-   "base": "Bone Wand",
-   "filterBase": "Bone Wand",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 4846
-  },
-  {
-   "name": "Sire of Shards",
-   "base": "Chiming Staff",
-   "filterBase": "Chiming Staff",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 5773
-  },
-  {
-   "name": "The Empty Roar",
-   "base": "Cultist Greathammer",
-   "filterBase": "Cultist Greathammer",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 3631
-  },
-  {
-   "name": "Double Vision",
-   "base": "Dyad Crossbow",
-   "filterBase": "Dyad Crossbow",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 7802
-  },
-  {
-   "name": "Hysseg's Claw",
-   "base": "Familial Talisman",
-   "filterBase": "Familial Talisman",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 8264
-  },
-  {
-   "name": "Hoghunt",
-   "base": "Felled Greatclub",
-   "filterBase": "Felled Greatclub",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 6333
-  },
-  {
-   "name": "Trephina",
-   "base": "Forge Maul",
-   "filterBase": "Forge Maul",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 3591
-  },
-  {
-   "name": "Tangletongue",
-   "base": "Forked Spear",
-   "filterBase": "Forked Spear",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 6903
-  },
-  {
-   "name": "The Sentry",
-   "base": "Gothic Quarterstaff",
-   "filterBase": "Gothic Quarterstaff",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 5936
-  },
-  {
-   "name": "Chainsting",
-   "base": "Hunting Spear",
-   "filterBase": "Hunting Spear",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 3320
-  },
-  {
-   "name": "Tyranny's Grip",
-   "base": "Ironhead Spear",
-   "filterBase": "Ironhead Spear",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 10000
-  },
-  {
-   "name": "Chober Chaber",
-   "base": "Leaden Greathammer",
-   "filterBase": "Leaden Greathammer",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 7351
-  },
-  {
-   "name": "Mist Whisper",
-   "base": "Makeshift Crossbow",
-   "filterBase": "Makeshift Crossbow",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 8405
-  },
-  {
-   "name": "Seeing Stars",
-   "base": "Marching Mace",
-   "filterBase": "Marching Mace",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 1827
-  },
-  {
-   "name": "Font of Power",
-   "base": "Omen Sceptre",
-   "filterBase": "Omen Sceptre",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 4667
-  },
-  {
-   "name": "The Dark Defiler",
-   "base": "Rattling Sceptre",
-   "filterBase": "Rattling Sceptre",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 5681
-  },
-  {
-   "name": "Surge of the Tide",
-   "base": "Lumbering Talisman",
-   "filterBase": "Lumbering Talisman",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 5670
-  },
-  {
-   "name": "Spiteful Floret",
-   "base": "Nettle Talisman",
-   "filterBase": "Nettle Talisman",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 4695
-  },
-  {
-   "name": "Grasp of Undeath",
-   "base": "Galvanic Wand",
-   "filterBase": "Galvanic Wand",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 6351
-  },
-  {
-   "name": "Death's Hand",
-   "base": "Clasped Sceptre",
-   "filterBase": "Clasped Sceptre",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 7024
-  },
-  {
-   "name": "Frostbreath",
-   "base": "Slim Mace",
-   "filterBase": "Slim Mace",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 4110
-  },
-  {
-   "name": "Nazir's Judgement",
-   "base": "Steelpoint Quarterstaff",
-   "filterBase": "Steelpoint Quarterstaff",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 4296
-  },
-  {
-   "name": "Enezun's Charge",
-   "base": "Volatile Wand",
-   "filterBase": "Volatile Wand",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 5093
-  },
-  {
-   "name": "Earthbound",
-   "base": "Voltaic Staff",
-   "filterBase": "Voltaic Staff",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 6443
-  },
-  {
-   "name": "Daevata's Wind",
-   "base": "War Spear",
-   "filterBase": "War Spear",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 4710
-  },
-  {
-   "name": "Sculpted Suffering",
-   "base": "Warpick",
-   "filterBase": "Warpick",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 3909
-  },
-  {
-   "name": "The Wicked Quill",
-   "base": "Withered Wand",
-   "filterBase": "Withered Wand",
-   "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 7651
+   "listings": 888
   },
   {
    "name": "Brynhand's Mark",
@@ -1429,12 +1181,260 @@
    "listings": 10000
   },
   {
+   "name": "Widowhail",
+   "base": "Crude Bow",
+   "filterBase": "Crude Bow",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 10000
+  },
+  {
+   "name": "Cursecarver",
+   "base": "Acrid Wand",
+   "filterBase": "Acrid Wand",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 7415
+  },
+  {
+   "name": "Fairgraves' Curse",
+   "base": "Artillery Bow",
+   "filterBase": "Artillery Bow",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 8245
+  },
+  {
+   "name": "Dusk Vigil",
+   "base": "Ashen Staff",
+   "filterBase": "Ashen Staff",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 9984
+  },
+  {
+   "name": "Lifesprig",
+   "base": "Attuned Wand",
+   "filterBase": "Attuned Wand",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 10000
+  },
+  {
+   "name": "Sanguine Diviner",
+   "base": "Bone Wand",
+   "filterBase": "Bone Wand",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 5136
+  },
+  {
+   "name": "Sire of Shards",
+   "base": "Chiming Staff",
+   "filterBase": "Chiming Staff",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 5960
+  },
+  {
+   "name": "The Empty Roar",
+   "base": "Cultist Greathammer",
+   "filterBase": "Cultist Greathammer",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 3801
+  },
+  {
+   "name": "Double Vision",
+   "base": "Dyad Crossbow",
+   "filterBase": "Dyad Crossbow",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 8076
+  },
+  {
+   "name": "Hysseg's Claw",
+   "base": "Familial Talisman",
+   "filterBase": "Familial Talisman",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 8466
+  },
+  {
+   "name": "Hoghunt",
+   "base": "Felled Greatclub",
+   "filterBase": "Felled Greatclub",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 6782
+  },
+  {
+   "name": "Trephina",
+   "base": "Forge Maul",
+   "filterBase": "Forge Maul",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 3783
+  },
+  {
+   "name": "Tangletongue",
+   "base": "Forked Spear",
+   "filterBase": "Forked Spear",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 7082
+  },
+  {
+   "name": "The Sentry",
+   "base": "Gothic Quarterstaff",
+   "filterBase": "Gothic Quarterstaff",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 6240
+  },
+  {
+   "name": "Chainsting",
+   "base": "Hunting Spear",
+   "filterBase": "Hunting Spear",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 3421
+  },
+  {
+   "name": "Tyranny's Grip",
+   "base": "Ironhead Spear",
+   "filterBase": "Ironhead Spear",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 10000
+  },
+  {
+   "name": "Mist Whisper",
+   "base": "Makeshift Crossbow",
+   "filterBase": "Makeshift Crossbow",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 8803
+  },
+  {
+   "name": "Seeing Stars",
+   "base": "Marching Mace",
+   "filterBase": "Marching Mace",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 1894
+  },
+  {
+   "name": "Font of Power",
+   "base": "Omen Sceptre",
+   "filterBase": "Omen Sceptre",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 4855
+  },
+  {
+   "name": "The Dark Defiler",
+   "base": "Rattling Sceptre",
+   "filterBase": "Rattling Sceptre",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 5853
+  },
+  {
+   "name": "Frostbreath",
+   "base": "Slim Mace",
+   "filterBase": "Slim Mace",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 4193
+  },
+  {
+   "name": "Nazir's Judgement",
+   "base": "Steelpoint Quarterstaff",
+   "filterBase": "Steelpoint Quarterstaff",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 4345
+  },
+  {
+   "name": "Enezun's Charge",
+   "base": "Volatile Wand",
+   "filterBase": "Volatile Wand",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 5241
+  },
+  {
+   "name": "Earthbound",
+   "base": "Voltaic Staff",
+   "filterBase": "Voltaic Staff",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 6723
+  },
+  {
+   "name": "Daevata's Wind",
+   "base": "War Spear",
+   "filterBase": "War Spear",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 4917
+  },
+  {
+   "name": "Sculpted Suffering",
+   "base": "Warpick",
+   "filterBase": "Warpick",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 3991
+  },
+  {
+   "name": "The Wicked Quill",
+   "base": "Withered Wand",
+   "filterBase": "Withered Wand",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 7881
+  },
+  {
+   "name": "Surge of the Tide",
+   "base": "Lumbering Talisman",
+   "filterBase": "Lumbering Talisman",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 5878
+  },
+  {
+   "name": "Spiteful Floret",
+   "base": "Nettle Talisman",
+   "filterBase": "Nettle Talisman",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 4883
+  },
+  {
    "name": "Bluetongue",
    "base": "Shortsword",
    "filterBase": "Shortsword",
    "type": "UniqueWeapons",
-   "price": 0.003,
-   "listings": 7387
+   "price": 0.002,
+   "listings": 7440
+  },
+  {
+   "name": "Grasp of Undeath",
+   "base": "Galvanic Wand",
+   "filterBase": "Galvanic Wand",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 6650
+  },
+  {
+   "name": "Death's Hand",
+   "base": "Clasped Sceptre",
+   "filterBase": "Clasped Sceptre",
+   "type": "UniqueWeapons",
+   "price": 0.002,
+   "listings": 7202
   },
   {
    "name": "Temporalis",
