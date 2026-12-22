@@ -1,7 +1,7 @@
 {
  "league": "Conquerors of Wraeclast",
  "date": "2026-12-22",
- "exPerDiv": 301,
+ "exPerDiv": 304,
  "categories": [
   {
    "title": "Основные орбы",
@@ -10,7 +10,7 @@
     {
      "name": "Mirror of Kalandra",
      "icon": "Currency_CurrencyDuplicate.webp",
-     "price": 1980.0
+     "price": 1960.0
     },
     {
      "name": "Divine Orb",
@@ -20,37 +20,37 @@
     {
      "name": "Hinekora's Lock",
      "icon": "Currency_HinekorasLock.webp",
-     "price": 525.0
+     "price": 524.0
     },
     {
      "name": "Fracturing Orb",
      "icon": "Currency_FracturingOrb.webp",
-     "price": 2.28
+     "price": 2.32
     },
     {
      "name": "Orb of Annulment",
      "icon": "Currency_AnnullOrb.webp",
-     "price": 0.371
+     "price": 0.333
     },
     {
      "name": "Exalted Orb",
      "icon": "Currency_CurrencyAddModToRare.webp",
-     "price": 0.00332
+     "price": 0.0033
     },
     {
      "name": "Greater Exalted Orb",
      "icon": "Currency_CurrencyAddModToRare.webp",
-     "price": 0.0248
+     "price": 0.0231
     },
     {
      "name": "Perfect Exalted Orb",
      "icon": "Currency_CurrencyAddModToRare.webp",
-     "price": 2.15
+     "price": 2.32
     },
     {
      "name": "Chaos Orb",
      "icon": "Currency_CurrencyRerollRare.webp",
-     "price": 0.0363
+     "price": 0.0362
     },
     {
      "name": "Greater Chaos Orb",
@@ -60,47 +60,47 @@
     {
      "name": "Perfect Chaos Orb",
      "icon": "Currency_CurrencyRerollRare.webp",
-     "price": 2.92
+     "price": 2.67
     },
     {
      "name": "Regal Orb",
      "icon": "Currency_CurrencyUpgradeMagicToRare.webp",
-     "price": 0.00252
+     "price": 0.00229
     },
     {
      "name": "Greater Regal Orb",
      "icon": "Currency_CurrencyUpgradeMagicToRare.webp",
-     "price": 0.00729
+     "price": 0.00673
     },
     {
      "name": "Perfect Regal Orb",
      "icon": "Currency_CurrencyUpgradeMagicToRare.webp",
-     "price": 0.0789
+     "price": 0.0795
     },
     {
      "name": "Orb of Alchemy",
      "icon": "Currency_CurrencyUpgradeToRare.webp",
-     "price": 0.00345
+     "price": 0.0035
     },
     {
      "name": "Orb of Chance",
      "icon": "Currency_CurrencyUpgradeToUnique.webp",
-     "price": 0.0614
+     "price": 0.0554
     },
     {
      "name": "Orb of Transmutation",
      "icon": "Currency_CurrencyUpgradeToMagic.webp",
-     "price": 0.000685
+     "price": 0.000725
     },
     {
      "name": "Greater Orb of Transmutation",
      "icon": "Currency_CurrencyUpgradeToMagic.webp",
-     "price": 0.00246
+     "price": 0.00185
     },
     {
      "name": "Perfect Orb of Transmutation",
      "icon": "Currency_CurrencyUpgradeToMagic.webp",
-     "price": 0.0657
+     "price": 0.0654
     },
     {
      "name": "Orb of Augmentation",
@@ -110,67 +110,67 @@
     {
      "name": "Greater Orb of Augmentation",
      "icon": "Currency_CurrencyAddModToMagic.webp",
-     "price": 0.00188
+     "price": 0.00184
     },
     {
      "name": "Perfect Orb of Augmentation",
      "icon": "Currency_CurrencyAddModToMagic.webp",
-     "price": 0.197
+     "price": 0.196
     },
     {
      "name": "Lesser Jeweller's Orb",
      "icon": "Currency_CurrencyRerollSocketNumbers01.webp",
-     "price": 0.000207
+     "price": 0.00015
     },
     {
      "name": "Greater Jeweller's Orb",
      "icon": "Currency_CurrencyRerollSocketNumbers02.webp",
-     "price": 0.0056
+     "price": 0.0055
     },
     {
      "name": "Perfect Jeweller's Orb",
      "icon": "Currency_CurrencyRerollSocketNumbers03.webp",
-     "price": 0.409
+     "price": 0.455
     },
     {
      "name": "Artificer's Orb",
      "icon": "Currency_CurrencyAddEquipmentSocket.webp",
-     "price": 0.00323
+     "price": 0.00283
     },
     {
      "name": "Vaal Orb",
      "icon": "Currency_CurrencyVaal.webp",
-     "price": 0.0127
+     "price": 0.0109
     },
     {
      "name": "Gemcutter's Prism",
      "icon": "Currency_CurrencyGemQuality.webp",
-     "price": 0.00827
+     "price": 0.00824
     },
     {
      "name": "Glassblower's Bauble",
      "icon": "Currency_CurrencyFlaskQuality.webp",
-     "price": 0.00717
+     "price": 0.00649
     },
     {
      "name": "Blacksmith's Whetstone",
      "icon": "Currency_CurrencyWeaponQuality.webp",
-     "price": 0.00547
+     "price": 0.00548
     },
     {
      "name": "Arcanist's Etcher",
      "icon": "Currency_CurrencyWeaponMagicQuality.webp",
-     "price": 0.00427
+     "price": 0.00453
     },
     {
      "name": "Armourer's Scrap",
      "icon": "Currency_CurrencyArmourQuality.webp",
-     "price": 0.00691
+     "price": 0.00676
     },
     {
      "name": "Scroll of Wisdom",
      "icon": "Currency_CurrencyIdentification.webp",
-     "price": 2.8e-05
+     "price": 2.99e-05
     },
     {
      "name": "Albino Rhoa Feather",
@@ -191,137 +191,137 @@
     {
      "name": "Uul-Netol's Embrace",
      "icon": "ninja_lineageuulnetol.webp",
-     "price": 189.0
+     "price": 203.0
     },
     {
      "name": "Azmeri Reliquary Key",
      "icon": "ninja_twilightorderreliquarykeyazmeri.webp",
-     "price": 189.0
+     "price": 163.0
     },
     {
      "name": "Atziri's Communion",
      "icon": "ninja_atziricommunion.webp",
-     "price": 171.0
+     "price": 165.0
     },
     {
      "name": "Silas' Hunger",
      "icon": "ninja_sevirashunger.webp",
-     "price": 128.0
+     "price": 134.0
     },
     {
      "name": "Seraph's Heart",
      "icon": "ninja_seraphsheart.webp",
-     "price": 87.2
+     "price": 90.7
     },
     {
      "name": "Raven-Touched Shard",
      "icon": "ninja_deliriumendgamesocketable.webp",
-     "price": 124.0
+     "price": 134.0
     },
     {
      "name": "Her Declaration",
      "icon": "ninja_mothersdeclaration.webp",
-     "price": 64.9
+     "price": 67.7
     },
     {
      "name": "Dialla's Desire",
      "icon": "ninja_dialla.webp",
-     "price": 89.7
+     "price": 85.0
     },
     {
      "name": "Aldur's Legacy",
      "icon": "ninja_gamewarpruneunique.webp",
-     "price": 119.0
+     "price": 126.0
     },
     {
      "name": "Tangmazu's Reliquary Key",
      "icon": "ninja_twilightorderreliquarykeydelirium.webp",
-     "price": 47.5
+     "price": 47.0
     },
     {
      "name": "Jiquani's Thesis",
      "icon": "ninja_soulcoresoul.webp",
-     "price": 69.8
+     "price": 79.5
     },
     {
      "name": "Rigwald's Ferocity",
      "icon": "ninja_rigwald.webp",
-     "price": 41.4
+     "price": 38.2
     },
     {
      "name": "Atalui's Bloodletting",
      "icon": "ninja_lineagelifetap.webp",
-     "price": 37.5
+     "price": 37.9
     },
     {
      "name": "Omen of Chaotic Monsters",
      "icon": "ninja_omenonchaosmapitemquantity.webp",
-     "price": 6.5
+     "price": 7.5
     },
     {
      "name": "Rakiata's Flow",
      "icon": "ninja_rakiata.webp",
-     "price": 20.1
+     "price": 20.3
     },
     {
      "name": "Vorana's Siege",
      "icon": "ninja_voranassiege.webp",
-     "price": 37.2
+     "price": 37.4
     },
     {
      "name": "Tul's Stillness",
      "icon": "ninja_lineagetul.webp",
-     "price": 16.6
+     "price": 16.1
     },
     {
      "name": "Uhtred's Exodus",
      "icon": "ninja_lineageuhtredlesser.webp",
-     "price": 33.6
+     "price": 35.8
     },
     {
      "name": "Xoph's Pyre",
      "icon": "ninja_lineagexoph.webp",
-     "price": 22.1
+     "price": 20.8
     },
     {
      "name": "Khatal's Rejuvenation",
      "icon": "ninja_lineagekhatal.webp",
-     "price": 25.4
+     "price": 26.1
     },
     {
      "name": "Emergent Vigour",
      "icon": "ninja_expeditionreligionancientaugment.webp",
-     "price": 18.8
+     "price": 17.8
     },
     {
      "name": "Tecrod's Gaze",
      "icon": "ninja_tecrodsgaze.webp",
-     "price": 19.2
+     "price": 19.3
     },
     {
      "name": "The Trialmaster's Reliquary Key",
      "icon": "ninja_twilightorderreliquarykeyultimatum.webp",
-     "price": 11.3
+     "price": 12.2
     },
     {
      "name": "Zarokh's Reliquary Key: Against the Darkness",
      "icon": "ninja_twilightorderreliquarykeysanctum2.webp",
-     "price": 30.7
+     "price": 26.8
     },
     {
      "name": "Esh's Radiance",
      "icon": "ninja_lineageesh.webp",
-     "price": 16.3
+     "price": 14.7
     },
     {
      "name": "Guatelitzi's Thesis",
      "icon": "ninja_soulcoreblood.webp",
-     "price": 38.9
+     "price": 39.0
     },
     {
      "name": "Uhtred's Augury",
      "icon": "ninja_lineageuhtredgreater.webp",
-     "price": 20.0
+     "price": 19.5
     },
     {
      "name": "Carved Majesty",
@@ -331,322 +331,322 @@
     {
      "name": "Jiquani's Soul Core of Radiance",
      "icon": "ninja_raresoulcoreheralds.webp",
-     "price": 8.02
+     "price": 6.92
     },
     {
      "name": "The Arbiter's Reliquary Key",
      "icon": "ninja_twilightorderreliquarykeypinnacle.webp",
-     "price": 11.8
+     "price": 11.7
     },
     {
      "name": "Opiloti's Soul Core of Assault",
      "icon": "ninja_newsoulcorefrenzycharge.webp",
-     "price": 7.07
+     "price": 5.3
     },
     {
      "name": "Omen of Light",
      "icon": "ninja_omenonannulremoveabyssmod.webp",
-     "price": 14.1
+     "price": 12.7
     },
     {
      "name": "Simulacrum",
      "icon": "ninja_deliriumfragment.webp",
-     "price": 8.96
+     "price": 8.92
     },
     {
      "name": "Zerphi's Infamy",
      "icon": "ninja_zerphislegacy.webp",
-     "price": 3.69
+     "price": 3.86
     },
     {
      "name": "Amanamu's Gaze",
      "icon": "ninja_amanamusgaze.webp",
-     "price": 5.68
+     "price": 5.46
     },
     {
      "name": "Omen of Chance",
      "icon": "ninja_omenonchancenotdestroy.webp",
-     "price": 9.99
+     "price": 9.53
     },
     {
      "name": "Xesht's Reliquary Key",
      "icon": "ninja_twilightorderreliquarykeybreach.webp",
-     "price": 6.29
+     "price": 6.12
     },
     {
      "name": "Jiquani's Soul Core of Severing",
      "icon": "ninja_raresoulcorestrikes.webp",
-     "price": 10.5
+     "price": 9.51
     },
     {
      "name": "Medved's Felling",
      "icon": "ninja_medvedsfelling.webp",
-     "price": 3.92
+     "price": 3.7
     },
     {
      "name": "Quipolatl's Thesis",
      "icon": "ninja_soulcorescience.webp",
-     "price": 2.71
+     "price": 1.38
     },
     {
      "name": "Omen of Chaotic Quantity",
      "icon": "ninja_omenonchaosmappacksize.webp",
-     "price": 29.4
+     "price": 22.7
     },
     {
      "name": "Breachlord Sac",
      "icon": "ninja_breachlordsac.webp",
-     "price": 5.38
+     "price": 5.84
     },
     {
      "name": "Breachlord's Rift",
      "icon": "ninja_breachlordsremorse.webp",
-     "price": 3.67
+     "price": 4.05
     },
     {
      "name": "Sevira's Devotion",
      "icon": "ninja_sevirasdevotion.webp",
-     "price": 3.67
+     "price": 3.63
     },
     {
      "name": "Emergent Possibility",
      "icon": "ninja_expeditionscienceancientaugment.webp",
-     "price": 7.21
+     "price": 7.55
     },
     {
      "name": "Breachlord's Amalgam",
      "icon": "ninja_breachlordsamalgam.webp",
-     "price": 1.1
+     "price": 0.951
     },
     {
      "name": "Omen of Chaotic Rarity",
      "icon": "ninja_omenonchaosmapitemrarity.webp",
-     "price": 22.6
+     "price": 22.2
     },
     {
      "name": "Uhtred's Omen",
      "icon": "ninja_lineageuhtredstandard.webp",
-     "price": 6.8
+     "price": 7.31
     },
     {
      "name": "Omen of Dextral Annulment",
      "icon": "ninja_voodooomens3purple.webp",
-     "price": 4.38
+     "price": 4.41
     },
     {
      "name": "Omen of Sinistral Erasure",
      "icon": "ninja_voodooomens2dark.webp",
-     "price": 4.34
+     "price": 4.59
     },
     {
      "name": "Raven's Reflection",
      "icon": "ninja_tangamazukey.webp",
-     "price": 3.49
+     "price": 3.33
     },
     {
      "name": "Omen of Dextral Erasure",
      "icon": "ninja_voodooomens3dark.webp",
-     "price": 4.18
+     "price": 4.47
     },
     {
      "name": "Omen of Sinistral Annulment",
      "icon": "ninja_voodooomens2purple.webp",
-     "price": 4.49
+     "price": 4.92
     },
     {
      "name": "Origin Core",
      "icon": "ninja_precursorseedeggcombined.webp",
-     "price": 2.76
+     "price": 2.61
     },
     {
      "name": "Hyrri's Draw",
      "icon": "ninja_hyrrisdraw.webp",
-     "price": 1.21
+     "price": 1.07
     },
     {
      "name": "Sevira's Second Signet",
      "icon": "ninja_sevirassecondsignet.webp",
-     "price": 2.4
+     "price": 2.37
     },
     {
      "name": "Omen of Whittling",
      "icon": "ninja_voodooomens1dark.webp",
-     "price": 3.77
+     "price": 3.9
     },
     {
      "name": "Uncut Skill Gem (Level 20)",
      "icon": "ninja_uncutskillgem.webp",
-     "price": 3.3
+     "price": 3.31
     },
     {
      "name": "Sevira's Third Signet",
      "icon": "ninja_sevirasthirdsignet.webp",
-     "price": 2.42
+     "price": 2.18
     },
     {
      "name": "Kulemak's Invitation",
      "icon": "ninja_kulemaksinvitation.webp",
-     "price": 2.7
+     "price": 2.67
     },
     {
      "name": "Omen of Abyssal Echoes",
      "icon": "ninja_omenonabyssrerolloptions.webp",
-     "price": 2.13
+     "price": 1.84
     },
     {
      "name": "Greater Rune of Alacrity",
      "icon": "ninja_lightningrunespecial3.webp",
-     "price": 5.77
+     "price": 5.02
     },
     {
      "name": "Uncut Spirit Gem (Level 20)",
      "icon": "ninja_uncutskillgembuff.webp",
-     "price": 3.35
+     "price": 3.14
     },
     {
      "name": "Idol of Sirrius",
      "icon": "ninja_azmerisocketablewolfspecial.webp",
-     "price": 1.86
+     "price": 1.84
     },
     {
      "name": "Weathered Crisis Fragment",
      "icon": "ninja_pinnaclekey3.webp",
-     "price": 2.61
+     "price": 2.52
     },
     {
      "name": "Ancient Crisis Fragment",
      "icon": "ninja_pinnaclekey1.webp",
-     "price": 2.46
+     "price": 2.42
     },
     {
      "name": "Ulaman's Gaze",
      "icon": "ninja_ulamansgaze.webp",
-     "price": 7.42
+     "price": 7.35
     },
     {
      "name": "Faded Crisis Fragment",
      "icon": "ninja_pinnaclekey2.webp",
-     "price": 2.4
+     "price": 2.33
     },
     {
      "name": "Origin Spark",
      "icon": "ninja_precursorseed.webp",
-     "price": 1.6
+     "price": 1.51
     },
     {
      "name": "Omen of Chaotic Effectiveness",
      "icon": "ninja_omenonchaosmapmonstereffectiveness.webp",
-     "price": 16.0
+     "price": 14.5
     },
     {
      "name": "Tzamoto's Soul Core of Ferocity",
      "icon": "ninja_newsoulcorerage.webp",
-     "price": 2.4
+     "price": 1.94
     },
     {
      "name": "Astrid's Creativity",
      "icon": "ninja_gamewarprune1.webp",
-     "price": 2.35
+     "price": 2.23
     },
     {
      "name": "Jiquani's Soul Core of Quaking",
      "icon": "ninja_raresoulcoreslams.webp",
-     "price": 4.04
+     "price": 3.29
     },
     {
      "name": "Garukhan's Resolve",
      "icon": "ninja_garukhan.webp",
-     "price": 1.26
+     "price": 1.33
     },
     {
      "name": "Sevira's First Signet",
      "icon": "ninja_sevirasfirstsignet.webp",
-     "price": 1.99
+     "price": 2.05
     },
     {
      "name": "Soul Core of Azcapa",
      "icon": "ninja_greatersoulcorewealthrarity.webp",
-     "price": 2.26
+     "price": 2.1
     },
     {
      "name": "Perfect Charging Rune",
      "icon": "ninja_wardregenerationperfect.webp",
-     "price": 1.11
+     "price": 1.4
     },
     {
      "name": "Head of the King",
      "icon": "ninja_kingofthemisthead.webp",
-     "price": 1.72
+     "price": 1.6
     },
     {
      "name": "Ritualistic Reliquary Key",
      "icon": "ninja_twilightorderreliquarykeyritual.webp",
-     "price": 1.78
+     "price": 1.1
     },
     {
      "name": "Rabbit Idol",
      "icon": "ninja_azmerisocketablerabbit.webp",
-     "price": 0.699
+     "price": 0.59
     },
     {
      "name": "Mórrigan's Insight",
      "icon": "ninja_morrigansrefuge.webp",
-     "price": 1.29
+     "price": 1.16
     },
     {
      "name": "Idol of Ralakesh",
      "icon": "ninja_azmerisocketablemonkeyspecial.webp",
-     "price": 0.468
+     "price": 0.479
     },
     {
      "name": "Perfect Resolve Rune",
      "icon": "ninja_perfectruneintelligence.webp",
-     "price": 1.71
+     "price": 1.65
     },
     {
      "name": "Greater Rune of Leadership",
      "icon": "ninja_lightningrunespecial1.webp",
-     "price": 0.632
+     "price": 0.649
     },
     {
      "name": "Olroth's Reliquary Key",
      "icon": "ninja_twilightorderreliquarykeyexpedition.webp",
-     "price": 1.8
+     "price": 1.35
     },
     {
      "name": "Perfect Rebirth Rune",
      "icon": "ninja_perfectruneliferecovery.webp",
-     "price": 1.65
+     "price": 1.54
     },
     {
      "name": "Arbiter's Ignition",
      "icon": "ninja_lineagearbiter.webp",
-     "price": 0.381
+     "price": 0.388
     },
     {
      "name": "Kurgal's Gaze",
      "icon": "ninja_kurgalsgaze.webp",
-     "price": 1.98
+     "price": 2.48
     },
     {
      "name": "Perfect Robust Rune",
      "icon": "ninja_perfectrunestrength.webp",
-     "price": 1.63
+     "price": 1.49
     },
     {
      "name": "Emergent Protection",
      "icon": "ninja_expeditionvalorancientaugment.webp",
-     "price": 1.5
+     "price": 2.07
     },
     {
      "name": "Perfect Ward Rune",
      "icon": "ninja_addedwardperfect.webp",
-     "price": 1.57
+     "price": 1.21
     },
     {
      "name": "Lundara's Gale",
      "icon": "ninja_lundarasgale.webp",
-     "price": 0.449
+     "price": 0.445
     },
     {
      "name": "Perfect Desert Rune",
@@ -656,397 +656,397 @@
     {
      "name": "Perfect Stone Rune",
      "icon": "ninja_perfectrunestun.webp",
-     "price": 1.18
+     "price": 1.5
     },
     {
      "name": "Perfect Glacial Rune",
      "icon": "ninja_perfectrunecold.webp",
-     "price": 1.52
+     "price": 1.28
     },
     {
      "name": "Perfect Inspiration Rune",
      "icon": "ninja_perfectrunemanarecovery.webp",
-     "price": 0.938
+     "price": 1.58
     },
     {
      "name": "Perfect Body Rune",
      "icon": "ninja_perfectrunelife.webp",
-     "price": 1.19
+     "price": 1.28
     },
     {
      "name": "Perfect Mind Rune",
      "icon": "ninja_perfectrunemana.webp",
-     "price": 1.2
+     "price": 1.56
     },
     {
      "name": "Perfect Storm Rune",
      "icon": "ninja_perfectrunelightning.webp",
-     "price": 1.16
+     "price": 1.3
     },
     {
      "name": "Carved Cunning",
      "icon": "ninja_ritualambushpredators.webp",
-     "price": 0.833
+     "price": 0.785
     },
     {
      "name": "An Audience with the King",
      "icon": "ninja_voodookingeffigy.webp",
-     "price": 0.962
+     "price": 0.944
     },
     {
      "name": "Perfect Iron Rune",
      "icon": "ninja_perfectruneenhance.webp",
-     "price": 1.08
+     "price": 1.11
     },
     {
      "name": "Perfect Adept Rune",
      "icon": "ninja_perfectrunedexterity.webp",
-     "price": 1.9
+     "price": 1.6
     },
     {
      "name": "Idol of Eeshta",
      "icon": "ninja_azmerisocketableowlspecial.webp",
-     "price": 0.381
+     "price": 0.411
     },
     {
      "name": "Uncut Spirit Gem (Level 8)",
      "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.728
+     "price": 0.724
     },
     {
      "name": "Origin Cradle",
      "icon": "ninja_precursoregg.webp",
-     "price": 0.711
+     "price": 0.692
     },
     {
      "name": "Jiquani's Soul Core of Malediction",
      "icon": "ninja_raresoulcorecurses.webp",
-     "price": 0.953
+     "price": 0.661
     },
     {
      "name": "Jiquani's Soul Core of Abundance",
      "icon": "ninja_raresoulcoreplants.webp",
-     "price": 0.225
+     "price": 0.219
     },
     {
      "name": "Breachstone",
      "icon": "ninja_breachstone.webp",
-     "price": 0.668
+     "price": 0.642
     },
     {
      "name": "Greatwolf's Bane",
      "icon": "ninja_seviraswrath.webp",
-     "price": 0.258
+     "price": 0.319
     },
     {
      "name": "Uhtred's Saga",
      "icon": "ninja_specialexpeditionpage4.webp",
-     "price": 0.434
+     "price": 0.419
     },
     {
      "name": "Soul Core of Quipolatl",
      "icon": "ninja_greatersoulcorespeed.webp",
-     "price": 0.352
+     "price": 0.306
     },
     {
      "name": "Masterwork Rune",
      "icon": "ninja_upgraderune.webp",
-     "price": 0.427
+     "price": 0.448
     },
     {
      "name": "Soul Core of Jiquani",
      "icon": "ninja_greatersoulcorelife.webp",
-     "price": 0.582
+     "price": 0.551
     },
     {
      "name": "Doedre's Undoing",
      "icon": "ninja_lineagedoedre.webp",
-     "price": 0.208
+     "price": 0.209
     },
     {
      "name": "Kaom's Madness",
      "icon": "ninja_lineagekaom.webp",
-     "price": 0.144
+     "price": 0.161
     },
     {
      "name": "Meginord's Pride",
      "icon": "ninja_meginordspride.webp",
-     "price": 0.161
+     "price": 0.183
     },
     {
      "name": "Xopec's Soul Core of Power",
      "icon": "ninja_newsoulcorepowercharge.webp",
-     "price": 0.114
+     "price": 0.112
     },
     {
      "name": "Citaqualotl's Thesis",
      "icon": "ninja_soulcoresacrifice.webp",
-     "price": 0.576
+     "price": 0.55
     },
     {
      "name": "Idol of Maxarius",
      "icon": "ninja_azmerisocketablestagspecial.webp",
-     "price": 0.156
+     "price": 0.158
     },
     {
      "name": "Serle's Triumph",
      "icon": "ninja_gamewarprune2.webp",
-     "price": 0.409
+     "price": 0.432
     },
     {
      "name": "Omen of Sinistral Necromancy",
      "icon": "ninja_omenonabyssaddprefixes.webp",
-     "price": 0.545
+     "price": 0.5
     },
     {
      "name": "Esh's Prowess",
      "icon": "ninja_eshsprowess.webp",
-     "price": 1.27
+     "price": 1.09
     },
     {
      "name": "Carved Mischief",
      "icon": "ninja_ritualmischievouscreatures.webp",
-     "price": 0.168
+     "price": 0.217
     },
     {
      "name": "Omen of Sanctification",
      "icon": "ninja_omenondivinesanctify.webp",
-     "price": 0.409
+     "price": 0.423
     },
     {
      "name": "Katla's Gloom",
      "icon": "ninja_gamewarprunechaos.webp",
-     "price": 0.306
+     "price": 0.315
     },
     {
      "name": "Soul Core of Tacati",
      "icon": "ninja_greatersoulcorechaos.webp",
-     "price": 0.242
+     "price": 0.208
     },
     {
      "name": "Kolr's Hunt",
      "icon": "ninja_gamewarprunedex.webp",
-     "price": 0.385
+     "price": 0.439
     },
     {
      "name": "Victorious Fate",
      "icon": "ninja_trialmasterkey3.webp",
-     "price": 0.282
+     "price": 0.283
     },
     {
      "name": "Jiquani's Soul Core of Squalls",
      "icon": "ninja_raresoulcorewind.webp",
-     "price": 0.112
+     "price": 0.0887
     },
     {
      "name": "Omen of Dextral Crystallisation",
      "icon": "ninja_omenonperfectessencesuffix.webp",
-     "price": 0.224
+     "price": 0.203
     },
     {
      "name": "Deadly Fate",
      "icon": "ninja_trialmasterkey2.webp",
-     "price": 0.288
+     "price": 0.283
     },
     {
      "name": "Greater Rune of Nobility",
      "icon": "ninja_lightningrunespecial4.webp",
-     "price": 0.335
+     "price": 0.328
     },
     {
      "name": "Cowardly Fate",
      "icon": "ninja_trialmasterkey1.webp",
-     "price": 0.253
+     "price": 0.25
     },
     {
      "name": "Sione's Temper",
      "icon": "ninja_wildshards.webp",
-     "price": 0.184
+     "price": 0.171
     },
     {
      "name": "Ixchel's Torment",
      "icon": "ninja_trialmaster.webp",
-     "price": 0.208
+     "price": 0.235
     },
     {
      "name": "Trickster's Shard",
      "icon": "ninja_trickstersshard.webp",
-     "price": 0.255
+     "price": 0.282
     },
     {
      "name": "Styrn's Ferocity",
      "icon": "ninja_knightsferocity.webp",
-     "price": 0.172
+     "price": 0.354
     },
     {
      "name": "Cadigan's Epiphany",
      "icon": "ninja_gamewarprune3.webp",
-     "price": 0.245
+     "price": 0.198
     },
     {
      "name": "Dominus' Grasp",
      "icon": "ninja_lineagemercy.webp",
-     "price": 0.111
+     "price": 0.144
     },
     {
      "name": "Uhtred's Constellation",
      "icon": "ninja_uhtredsconstellation.webp",
-     "price": 0.137
+     "price": 0.117
     },
     {
      "name": "Amanamu's Tithe",
      "icon": "ninja_lineageamanamu.webp",
-     "price": 0.957
+     "price": 0.916
     },
     {
      "name": "Tecrod's Revenge",
      "icon": "ninja_lineagetecrod.webp",
-     "price": 0.168
+     "price": 0.164
     },
     {
      "name": "Soul Core of Puhuarte",
      "icon": "ninja_greatersoulcorefire.webp",
-     "price": 0.0779
+     "price": 0.0601
     },
     {
      "name": "Olroth's Saga",
      "icon": "ninja_specialexpeditionpage1.webp",
-     "price": 0.141
+     "price": 0.163
     },
     {
      "name": "Expedition Logbook",
      "icon": "ninja_expeditionlogbook5.webp",
-     "price": 0.091
+     "price": 0.0949
     },
     {
      "name": "Carved Tenacity",
      "icon": "ninja_ritualtenaciousbeasts.webp",
-     "price": 1.61
+     "price": 1.79
     },
     {
      "name": "Ahn's Citadel",
      "icon": "ninja_lineageahnchisel.webp",
-     "price": 0.0688
+     "price": 0.0585
     },
     {
      "name": "Farrul's Rune of the Chase",
      "icon": "ninja_newrune5.webp",
-     "price": 0.189
+     "price": 0.254
     },
     {
      "name": "Greater Rune of Tithing",
      "icon": "ninja_lightningrunespecial2.webp",
-     "price": 0.0936
+     "price": 0.105
     },
     {
      "name": "Omen of the Blessed",
      "icon": "ninja_omenondivinererollimplicits.webp",
-     "price": 0.173
+     "price": 0.176
     },
     {
      "name": "Atziri's Soul Core of Vitality",
      "icon": "ninja_soulcorespecialbodyarmour.webp",
-     "price": 0.324
+     "price": 0.288
     },
     {
      "name": "Countess Seske's Rune of Archery",
      "icon": "ninja_newrune14.webp",
-     "price": 0.111
+     "price": 0.104
     },
     {
      "name": "Uhtred's Sidereus",
      "icon": "ninja_gamewarprunetime.webp",
-     "price": 0.131
+     "price": 0.159
     },
     {
      "name": "Omen of Sinistral Crystallisation",
      "icon": "ninja_omenonperfectessenceprefix.webp",
-     "price": 0.178
+     "price": 0.167
     },
     {
      "name": "Medved's Tending",
      "icon": "ninja_gamewarprunecold.webp",
-     "price": 0.0845
+     "price": 0.111
     },
     {
      "name": "Omen of Amelioration",
      "icon": "ninja_voodooomens3blue.webp",
-     "price": 0.117
+     "price": 0.124
     },
     {
      "name": "Uncut Spirit Gem (Level 9)",
      "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.192
+     "price": 0.164
     },
     {
      "name": "Uncut Spirit Gem (Level 14)",
      "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.112
+     "price": 0.114
     },
     {
      "name": "Vorana's Saga",
      "icon": "ninja_specialexpeditionpage2.webp",
-     "price": 0.0594
+     "price": 0.0654
     },
     {
      "name": "Zarokh's Refrain",
      "icon": "ninja_zarokh.webp",
-     "price": 0.0667
+     "price": 0.0633
     },
     {
      "name": "Idol of Kraityn",
      "icon": "ninja_idolokraityn.webp",
-     "price": 0.0407
+     "price": 0.0424
     },
     {
      "name": "Hedgewitch Assandra's Rune of Wisdom",
      "icon": "ninja_newrune1.webp",
-     "price": 0.0919
+     "price": 0.0904
     },
     {
      "name": "Soul Core of Citaqualotl",
      "icon": "ninja_greatersoulcoreelementalresist.webp",
-     "price": 0.155
+     "price": 0.127
     },
     {
      "name": "Uruk's Smelting",
      "icon": "ninja_lineagearmourbreak.webp",
-     "price": 0.0565
+     "price": 0.0545
     },
     {
      "name": "Atziri's Soul Core of Alacrity",
      "icon": "ninja_soulcorespecialgloves.webp",
-     "price": 0.11
+     "price": 0.12
     },
     {
      "name": "Vorana's Carnage",
      "icon": "ninja_gamewarprunephysical.webp",
-     "price": 0.101
+     "price": 0.0793
     },
     {
      "name": "Jiquani's Soul Core of Rippling",
      "icon": "ninja_raresoulcorenovas.webp",
-     "price": 0.0222
+     "price": 0.0178
     },
     {
      "name": "Atziri's Soul Core of Devotion",
      "icon": "ninja_soulcorespecialhelmet.webp",
-     "price": 0.161
+     "price": 0.137
     },
     {
      "name": "Medved's Saga",
      "icon": "ninja_specialexpeditionpage3.webp",
-     "price": 0.127
+     "price": 0.118
     },
     {
      "name": "Uncut Spirit Gem (Level 15)",
      "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.0933
+     "price": 0.103
     },
     {
      "name": "Uncut Spirit Gem (Level 19)",
      "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.115
+     "price": 0.114
     }
    ]
   },
@@ -1057,22 +1057,22 @@
     {
      "name": "Transmutation Shard",
      "icon": "Currency_CurrencyUpgradeToMagicShard.webp",
-     "price": 0.00403
+     "price": 0.00424
     },
     {
      "name": "Chance Shard",
      "icon": "Currency_CurrencyUpgradeToUniqueShard.webp",
-     "price": 0.00441
+     "price": 0.00404
     },
     {
      "name": "Regal Shard",
      "icon": "Currency_CurrencyUpgradeMagicToRareShard.webp",
-     "price": 0.000475
+     "price": 0.000599
     },
     {
      "name": "Artificer's Shard",
      "icon": "Currency_CurrencyAddEquipmentSocketShard.webp",
-     "price": 0.00237
+     "price": 0.003
     }
    ]
   },
@@ -1083,67 +1083,67 @@
     {
      "name": "Architect's Orb",
      "icon": "Currency_IncursionCraftingOrbs_IncursionGreaterVaalOrb.webp",
-     "price": 1.18
+     "price": 1.22
     },
     {
      "name": "Crystallised Corruption",
      "icon": "Currency_IncursionCraftingOrbs_IncursionCrystallisedCorruption.webp",
-     "price": 0.484
+     "price": 0.497
     },
     {
      "name": "Core Destabiliser",
      "icon": "Currency_IncursionCraftingOrbs_IncursionCoreDestabliser.webp",
-     "price": 0.44
+     "price": 0.497
     },
     {
      "name": "Ancient Infuser",
      "icon": "Currency_IncursionCraftingOrbs_IncursionAncientInfusion.webp",
-     "price": 0.0906
+     "price": 0.095
     },
     {
      "name": "Vaal Cultivation Orb",
      "icon": "Currency_IncursionCraftingOrbs_IncursionHistoricVaalOrb.webp",
-     "price": 0.723
+     "price": 0.762
     },
     {
      "name": "Yaomac's Orb of Sacrifice",
      "icon": "Currency_IncursionCraftingOrbs_IncursionCorruptionOrb1.webp",
-     "price": 0.0294
+     "price": 0.0118
     },
     {
      "name": "Kopec's Orb of Sacrifice",
      "icon": "Currency_IncursionCraftingOrbs_IncursionCorruptionOrb2.webp",
-     "price": 0.056
+     "price": 0.051
     },
     {
      "name": "Kamasa's Orb of Sacrifice",
      "icon": "Currency_IncursionCraftingOrbs_IncursionCorruptionOrb3.webp",
-     "price": 0.214
+     "price": 0.178
     },
     {
      "name": "Yugul's Orb of Sacrifice",
      "icon": "Currency_IncursionCraftingOrbs_IncursionCorruptionOrb4.webp",
-     "price": 0.0288
+     "price": 0.0367
     },
     {
      "name": "Vaal Armourer's Infuser",
      "icon": "Currency_IncursionCraftingOrbs_VaakArmourersScrap.webp",
-     "price": 0.0972
+     "price": 0.103
     },
     {
      "name": "Vaal Blacksmith's Infuser",
      "icon": "Currency_IncursionCraftingOrbs_VaalBlacksmithsWhetstone.webp",
-     "price": 0.346
+     "price": 0.326
     },
     {
      "name": "Vaal Arcanist's Infuser",
      "icon": "Currency_IncursionCraftingOrbs_VaalArcanistsEtcher.webp",
-     "price": 0.00102
+     "price": 0.00222
     },
     {
      "name": "Vaal Catalysing Infuser",
      "icon": "Currency_IncursionCraftingOrbs_VaalCatalyst.webp",
-     "price": 1.82
+     "price": 1.84
     },
     {
      "name": "Orb of Extraction",
@@ -1159,132 +1159,132 @@
     {
      "name": "Diluted Liquid Ire",
      "icon": "Currency_DistilledEmotions_DilutedDistilledIre.webp",
-     "price": 0.00216
+     "price": 0.00237
     },
     {
      "name": "Diluted Liquid Guilt",
      "icon": "Currency_DistilledEmotions_DilutedDistilledGuilt.webp",
-     "price": 0.00407
+     "price": 0.00333
     },
     {
      "name": "Diluted Liquid Greed",
      "icon": "Currency_DistilledEmotions_DilutedDistilledGreed.webp",
-     "price": 0.00847
+     "price": 0.0089
     },
     {
      "name": "Liquid Paranoia",
      "icon": "Currency_DistilledEmotions_DistilledParanoia.webp",
-     "price": 0.0263
+     "price": 0.0274
     },
     {
      "name": "Liquid Envy",
      "icon": "Currency_DistilledEmotions_DistilledEnvy.webp",
-     "price": 0.0225
+     "price": 0.0206
     },
     {
      "name": "Liquid Disgust",
      "icon": "Currency_DistilledEmotions_DistilledDisgust.webp",
-     "price": 0.0734
+     "price": 0.0672
     },
     {
      "name": "Liquid Despair",
      "icon": "Currency_DistilledEmotions_DistilledDespair.webp",
-     "price": 0.227
+     "price": 0.228
     },
     {
      "name": "Concentrated Liquid Fear",
      "icon": "Currency_DistilledEmotions_ConcentratedDistilledFear.webp",
-     "price": 0.717
+     "price": 0.691
     },
     {
      "name": "Concentrated Liquid Suffering",
      "icon": "Currency_DistilledEmotions_ConcentratedDistilledSuffering.webp",
-     "price": 2.12
+     "price": 2.09
     },
     {
      "name": "Concentrated Liquid Isolation",
      "icon": "Currency_DistilledEmotions_ConcentratedDistilledIsolation.webp",
-     "price": 6.9
+     "price": 6.84
     },
     {
      "name": "Potent Liquid Melancholy",
      "icon": "Currency_DistilledEmotions_UniqueHumansEmotion.webp",
-     "price": 0.0575
+     "price": 0.0583
     },
     {
      "name": "Potent Liquid Ferocity",
      "icon": "Currency_DistilledEmotions_UniqueConstructsEmotion.webp",
-     "price": 1.91
+     "price": 2.83
     },
     {
      "name": "Potent Liquid Contempt",
      "icon": "Currency_DistilledEmotions_UniqueBeastEmotion.webp",
-     "price": 0.15
+     "price": 0.162
     },
     {
      "name": "Ancient Diluted Liquid Ire",
      "icon": "Currency_DistilledEmotions_TimelostDilutedDistilledIre.webp",
-     "price": 0.00142
+     "price": 0.00182
     },
     {
      "name": "Ancient Diluted Liquid Guilt",
      "icon": "Currency_DistilledEmotions_TimelostDilutedDistilledGuilt.webp",
-     "price": 0.00696
+     "price": 0.02
     },
     {
      "name": "Ancient Diluted Liquid Greed",
      "icon": "Currency_DistilledEmotions_TimelostDilutedDistilledGreed.webp",
-     "price": 0.00547
+     "price": 0.0133
     },
     {
      "name": "Ancient Liquid Paranoia",
      "icon": "Currency_DistilledEmotions_TimelostDistilledParanoia.webp",
-     "price": 0.0154
+     "price": 0.0193
     },
     {
      "name": "Ancient Liquid Envy",
      "icon": "Currency_DistilledEmotions_TimelostDistilledEnvy.webp",
-     "price": 0.00564
+     "price": 0.00706
     },
     {
      "name": "Ancient Liquid Disgust",
      "icon": "Currency_DistilledEmotions_TimelostDistilledDisgust.webp",
-     "price": 0.0159
+     "price": 0.0253
     },
     {
      "name": "Ancient Liquid Despair",
      "icon": "Currency_DistilledEmotions_TimelostDistilledDespair.webp",
-     "price": 0.0177
+     "price": 0.0219
     },
     {
      "name": "Ancient Concentrated Liquid Fear",
      "icon": "Currency_DistilledEmotions_TimelostConcentratedDistilledFear.webp",
-     "price": 0.0552
+     "price": 0.0615
     },
     {
      "name": "Ancient Concentrated Liquid Suffering",
      "icon": "Currency_DistilledEmotions_TimelostConcentratedDistilledSuffering.webp",
-     "price": 0.089
+     "price": 0.0989
     },
     {
      "name": "Ancient Concentrated Liquid Isolation",
      "icon": "Currency_DistilledEmotions_TimelostConcentratedDistilledIsolation.webp",
-     "price": 0.176
+     "price": 0.178
     },
     {
      "name": "Ancient Potent Liquid Melancholy",
      "icon": "Currency_DistilledEmotions_TimelessUniqueHumansEmotion.webp",
-     "price": 0.0166
+     "price": 0.0215
     },
     {
      "name": "Ancient Potent Liquid Ferocity",
      "icon": "Currency_DistilledEmotions_TimlessUniqueConstructsEmotion.webp",
-     "price": 0.0202
+     "price": 0.022
     },
     {
      "name": "Ancient Potent Liquid Contempt",
      "icon": "Currency_DistilledEmotions_TimelessUniqueBeastEmotion.webp",
-     "price": 0.0658
+     "price": 0.0713
     }
    ]
   },
@@ -1295,162 +1295,162 @@
     {
      "name": "Lesser Essence of the Body",
      "icon": "Currency_Essence_LifeEssenceLesser.webp",
-     "price": 0.00545
+     "price": 0.00436
     },
     {
      "name": "Essence of the Body",
      "icon": "Currency_Essence_LifeEssence.webp",
-     "price": 0.0328
+     "price": 0.0285
     },
     {
      "name": "Greater Essence of the Body",
      "icon": "Currency_Essence_GreaterLifeEssence.webp",
-     "price": 0.00272
+     "price": 0.00184
     },
     {
      "name": "Perfect Essence of the Body",
      "icon": "Currency_Essence_LifeEssencePerfect.webp",
-     "price": 0.00327
+     "price": 0.00384
     },
     {
      "name": "Lesser Essence of the Mind",
      "icon": "Currency_Essence_ManaEssenceLesser.webp",
-     "price": 0.0019
+     "price": 0.00152
     },
     {
      "name": "Essence of the Mind",
      "icon": "Currency_Essence_ManaEssence.webp",
-     "price": 0.00305
+     "price": 0.00225
     },
     {
      "name": "Greater Essence of the Mind",
      "icon": "Currency_Essence_GreaterManaEssence.webp",
-     "price": 0.000798
+     "price": 0.000368
     },
     {
      "name": "Perfect Essence of the Mind",
      "icon": "Currency_Essence_ManaEssencePerfect.webp",
-     "price": 0.00886
+     "price": 0.0105
     },
     {
      "name": "Lesser Essence of Enhancement",
      "icon": "Currency_Essence_DefencesEssenceLesser.webp",
-     "price": 0.00295
+     "price": 0.00326
     },
     {
      "name": "Essence of Enhancement",
      "icon": "Currency_Essence_DefencesEssence.webp",
-     "price": 0.015
+     "price": 0.0141
     },
     {
      "name": "Greater Essence of Enhancement",
      "icon": "Currency_Essence_GreaterDefencesEssence.webp",
-     "price": 0.00296
+     "price": 0.00254
     },
     {
      "name": "Perfect Essence of Enhancement",
      "icon": "Currency_Essence_DefencesEssencePerfect.webp",
-     "price": 0.108
+     "price": 0.0352
     },
     {
      "name": "Lesser Essence of Abrasion",
      "icon": "Currency_Essence_PhysicalEssenceLesser.webp",
-     "price": 0.0458
+     "price": 0.0431
     },
     {
      "name": "Essence of Abrasion",
      "icon": "Currency_Essence_PhysicalEssence.webp",
-     "price": 0.0893
+     "price": 0.077
     },
     {
      "name": "Greater Essence of Abrasion",
      "icon": "Currency_Essence_GreaterPhysicalEssence.webp",
-     "price": 0.0143
+     "price": 0.0128
     },
     {
      "name": "Perfect Essence of Abrasion",
      "icon": "Currency_Essence_PhysicalEssencePerfect.webp",
-     "price": 0.0113
+     "price": 0.0108
     },
     {
      "name": "Lesser Essence of Flames",
      "icon": "Currency_Essence_FireEssenceLesser.webp",
-     "price": 0.00929
+     "price": 0.0242
     },
     {
      "name": "Essence of Flames",
      "icon": "Currency_Essence_FireEssence.webp",
-     "price": 0.00655
+     "price": 0.01
     },
     {
      "name": "Greater Essence of Flames",
      "icon": "Currency_Essence_GreaterFireEssence.webp",
-     "price": 0.00246
+     "price": 0.0016
     },
     {
      "name": "Perfect Essence of Flames",
      "icon": "Currency_Essence_FireEssencePerfect.webp",
-     "price": 0.00715
+     "price": 0.00709
     },
     {
      "name": "Lesser Essence of Ice",
      "icon": "Currency_Essence_ColdEssenceLesser.webp",
-     "price": 0.00377
+     "price": 0.00286
     },
     {
      "name": "Essence of Ice",
      "icon": "Currency_Essence_ColdEssence.webp",
-     "price": 0.00769
+     "price": 0.013
     },
     {
      "name": "Greater Essence of Ice",
      "icon": "Currency_Essence_GreaterColdEssence.webp",
-     "price": 0.00205
+     "price": 0.00143
     },
     {
      "name": "Perfect Essence of Ice",
      "icon": "Currency_Essence_ColdEssencePerfect.webp",
-     "price": 0.00611
+     "price": 0.00957
     },
     {
      "name": "Lesser Essence of Electricity",
      "icon": "Currency_Essence_LightningEssenceLesser.webp",
-     "price": 0.00458
+     "price": 0.0115
     },
     {
      "name": "Essence of Electricity",
      "icon": "Currency_Essence_LightningEssence.webp",
-     "price": 0.00545
+     "price": 0.00482
     },
     {
      "name": "Greater Essence of Electricity",
      "icon": "Currency_Essence_GreaterLightningEssence.webp",
-     "price": 0.00155
+     "price": 0.00123
     },
     {
      "name": "Perfect Essence of Electricity",
      "icon": "Currency_Essence_LightningEssencePerfect.webp",
-     "price": 0.00821
+     "price": 0.0114
     },
     {
      "name": "Lesser Essence of Ruin",
      "icon": "Currency_Essence_ChaosEssenceLesser.webp",
-     "price": 0.036
+     "price": 0.0176
     },
     {
      "name": "Essence of Ruin",
      "icon": "Currency_Essence_ChaosEssence.webp",
-     "price": 0.0148
+     "price": 0.0149
     },
     {
      "name": "Greater Essence of Ruin",
      "icon": "Currency_Essence_GreaterChaosEssence.webp",
-     "price": 0.024
+     "price": 0.022
     },
     {
      "name": "Perfect Essence of Ruin",
      "icon": "Currency_Essence_ChaosEssencePerfect.webp",
-     "price": 0.00479
+     "price": 0.00838
     },
     {
      "name": "Lesser Essence of Battle",
@@ -1460,17 +1460,17 @@
     {
      "name": "Essence of Battle",
      "icon": "Currency_Essence_AttackEssence.webp",
-     "price": 0.00296
+     "price": 0.0033
     },
     {
      "name": "Greater Essence of Battle",
      "icon": "Currency_Essence_GreaterAttackEssence.webp",
-     "price": 0.00125
+     "price": 0.000692
     },
     {
      "name": "Perfect Essence of Battle",
      "icon": "Currency_Essence_AttackEssencePerfect.webp",
-     "price": 0.134
+     "price": 0.128
     },
     {
      "name": "Lesser Essence of Sorcery",
@@ -1480,227 +1480,227 @@
     {
      "name": "Essence of Sorcery",
      "icon": "Currency_Essence_CasterEssence.webp",
-     "price": 0.0117
+     "price": 0.0144
     },
     {
      "name": "Greater Essence of Sorcery",
      "icon": "Currency_Essence_GreaterCasterEssence.webp",
-     "price": 0.002
+     "price": 0.00183
     },
     {
      "name": "Perfect Essence of Sorcery",
      "icon": "Currency_Essence_CasterEssencePerfect.webp",
-     "price": 0.00657
+     "price": 0.00645
     },
     {
      "name": "Lesser Essence of Haste",
      "icon": "Currency_Essence_SpeedEssenceLesser.webp",
-     "price": 0.025
+     "price": 0.0162
     },
     {
      "name": "Essence of Haste",
      "icon": "Currency_Essence_SpeedEssence.webp",
-     "price": 0.0212
+     "price": 0.0368
     },
     {
      "name": "Greater Essence of Haste",
      "icon": "Currency_Essence_GreaterSpeedEssence.webp",
-     "price": 0.0248
+     "price": 0.0277
     },
     {
      "name": "Perfect Essence of Haste",
      "icon": "Currency_Essence_SpeedEssencePerfect.webp",
-     "price": 0.0352
+     "price": 0.0424
     },
     {
      "name": "Lesser Essence of the Infinite",
      "icon": "Currency_Essence_AttributeEssenceLesser.webp",
-     "price": 0.0113
+     "price": 0.00593
     },
     {
      "name": "Essence of the Infinite",
      "icon": "Currency_Essence_AttributeEssence.webp",
-     "price": 0.0211
+     "price": 0.0208
     },
     {
      "name": "Greater Essence of the Infinite",
      "icon": "Currency_Essence_GreaterAttributeEssence.webp",
-     "price": 0.0031
+     "price": 0.00326
     },
     {
      "name": "Perfect Essence of the Infinite",
      "icon": "Currency_Essence_AttributeEssencePerfect.webp",
-     "price": 0.00792
+     "price": 0.015
     },
     {
      "name": "Lesser Essence of Seeking",
      "icon": "Currency_Essence_CriticalEssenceLesser.webp",
-     "price": 0.0027
+     "price": 0.00285
     },
     {
      "name": "Essence of Seeking",
      "icon": "Currency_Essence_CriticalEssence.webp",
-     "price": 0.0207
+     "price": 0.00965
     },
     {
      "name": "Greater Essence of Seeking",
      "icon": "Currency_Essence_GreaterCriticalEssence.webp",
-     "price": 0.00525
+     "price": 0.00479
     },
     {
      "name": "Perfect Essence of Seeking",
      "icon": "Currency_Essence_CriticalEssencePerfect.webp",
-     "price": 0.00962
+     "price": 0.00827
     },
     {
      "name": "Lesser Essence of Insulation",
      "icon": "Currency_Essence_FireResistanceEssenceLesser.webp",
-     "price": 0.00299
+     "price": 0.00281
     },
     {
      "name": "Essence of Insulation",
      "icon": "Currency_Essence_FireResistanceEssence.webp",
-     "price": 0.0126
+     "price": 0.014
     },
     {
      "name": "Greater Essence of Insulation",
      "icon": "Currency_Essence_GreaterFireResistanceEssence.webp",
-     "price": 0.00715
+     "price": 0.00722
     },
     {
      "name": "Perfect Essence of Insulation",
      "icon": "Currency_Essence_FireResistanceEssencePerfect.webp",
-     "price": 0.00264
+     "price": 0.00308
     },
     {
      "name": "Lesser Essence of Thawing",
      "icon": "Currency_Essence_ColdResistanceEssenceLesser.webp",
-     "price": 0.00441
+     "price": 0.0132
     },
     {
      "name": "Essence of Thawing",
      "icon": "Currency_Essence_ColdResistanceEssence.webp",
-     "price": 0.0101
+     "price": 0.00795
     },
     {
      "name": "Greater Essence of Thawing",
      "icon": "Currency_Essence_GreaterColdResistanceEssence.webp",
-     "price": 0.00739
+     "price": 0.00723
     },
     {
      "name": "Perfect Essence of Thawing",
      "icon": "Currency_Essence_ColdResistanceEssencePerfect.webp",
-     "price": 0.00388
+     "price": 0.00495
     },
     {
      "name": "Lesser Essence of Grounding",
      "icon": "Currency_Essence_LightningResistanceEssenceLesser.webp",
-     "price": 0.0018
+     "price": 0.00563
     },
     {
      "name": "Essence of Grounding",
      "icon": "Currency_Essence_LightningResistanceEssence.webp",
-     "price": 0.00804
+     "price": 0.0109
     },
     {
      "name": "Greater Essence of Grounding",
      "icon": "Currency_Essence_GreaterLightningResistanceEssence.webp",
-     "price": 0.00756
+     "price": 0.00654
     },
     {
      "name": "Perfect Essence of Grounding",
      "icon": "Currency_Essence_LightningResistanceEssencePerfect.webp",
-     "price": 0.0184
+     "price": 0.0161
     },
     {
      "name": "Lesser Essence of Alacrity",
      "icon": "Currency_Essence_SpeedCasterEssenceLesser.webp",
-     "price": 0.00443
+     "price": 0.0121
     },
     {
      "name": "Essence of Alacrity",
      "icon": "Currency_Essence_SpeedCasterEssence.webp",
-     "price": 0.00402
+     "price": 0.0033
     },
     {
      "name": "Greater Essence of Alacrity",
      "icon": "Currency_Essence_GreaterSpeedCasterEssence.webp",
-     "price": 0.00189
+     "price": 0.00217
     },
     {
      "name": "Perfect Essence of Alacrity",
      "icon": "Currency_Essence_SpeedCasterEssencePerfect.webp",
-     "price": 0.0023
+     "price": 0.00261
     },
     {
      "name": "Lesser Essence of Opulence",
      "icon": "Currency_Essence_RarityResistanceEssenceLesser.webp",
-     "price": 0.0226
+     "price": 0.0323
     },
     {
      "name": "Essence of Opulence",
      "icon": "Currency_Essence_RarityResistanceEssence.webp",
-     "price": 0.121
+     "price": 0.087
     },
     {
      "name": "Greater Essence of Opulence",
      "icon": "Currency_Essence_GreaterRarityResistanceEssence.webp",
-     "price": 0.17
+     "price": 0.164
     },
     {
      "name": "Perfect Essence of Opulence",
      "icon": "Currency_Essence_RarityResistanceEssencePerfect.webp",
-     "price": 0.0277
+     "price": 0.02
     },
     {
      "name": "Lesser Essence of Command",
      "icon": "Currency_Essence_AllyEssenceLesser.webp",
-     "price": 0.0277
+     "price": 0.0449
     },
     {
      "name": "Essence of Command",
      "icon": "Currency_Essence_AllyEssence.webp",
-     "price": 0.0163
+     "price": 0.00872
     },
     {
      "name": "Greater Essence of Command",
      "icon": "Currency_Essence_GreaterAllyEssence.webp",
-     "price": 0.00596
+     "price": 0.0068
     },
     {
      "name": "Perfect Essence of Command",
      "icon": "Currency_Essence_AllyEssencePerfect.webp",
-     "price": 0.0147
+     "price": 0.016
     },
     {
      "name": "Essence of Hysteria",
      "icon": "Currency_Essence_CorruptedEssenceHysteria.webp",
-     "price": 0.759
+     "price": 0.892
     },
     {
      "name": "Essence of Delirium",
      "icon": "Currency_Essence_CorruptedEssenceDelirium.webp",
-     "price": 0.0513
+     "price": 0.0459
     },
     {
      "name": "Essence of Horror",
      "icon": "Currency_Essence_CorruptedEssenceHorror.webp",
-     "price": 0.488
+     "price": 0.496
     },
     {
      "name": "Essence of Insanity",
      "icon": "Currency_Essence_CorruptedEssenceInsanity.webp",
-     "price": 0.0702
+     "price": 0.0676
     },
     {
      "name": "Essence of the Abyss",
      "icon": "Currency_Essence_AbyssalEssence.webp",
-     "price": 0.0407
+     "price": 0.0366
     },
     {
      "name": "Essence of the Breach",
      "icon": "Currency_Essence_BreachEssence.webp",
-     "price": 0.137
+     "price": 0.13
     }
    ]
   },
@@ -1711,42 +1711,42 @@
     {
      "name": "Gnawed Jawbone",
      "icon": "Currency_Abyss_GnawedJawbone.webp",
-     "price": 0.0229
+     "price": 0.0236
     },
     {
      "name": "Preserved Jawbone",
      "icon": "Currency_Abyss_PreservedJawbone.webp",
-     "price": 0.0109
+     "price": 0.0103
     },
     {
      "name": "Ancient Jawbone",
      "icon": "Currency_Abyss_AncientJawbone.webp",
-     "price": 4.66
+     "price": 4.65
     },
     {
      "name": "Gnawed Rib",
      "icon": "Currency_Abyss_GnawedRibs.webp",
-     "price": 0.0189
+     "price": 0.0175
     },
     {
      "name": "Preserved Rib",
      "icon": "Currency_Abyss_PreservedRibs.webp",
-     "price": 0.0285
+     "price": 0.0268
     },
     {
      "name": "Ancient Rib",
      "icon": "Currency_Abyss_AncientRibs.webp",
-     "price": 1.8
+     "price": 1.78
     },
     {
      "name": "Gnawed Collarbone",
      "icon": "Currency_Abyss_GnawedClavicle.webp",
-     "price": 0.0556
+     "price": 0.0562
     },
     {
      "name": "Preserved Collarbone",
      "icon": "Currency_Abyss_PreservedCalvicle.webp",
-     "price": 0.348
+     "price": 0.317
     },
     {
      "name": "Ancient Collarbone",
@@ -1756,7 +1756,7 @@
     {
      "name": "Preserved Cranium",
      "icon": "Currency_Abyss_PreservedCranium.webp",
-     "price": 0.125
+     "price": 0.162
     },
     {
      "name": "Preserved Vertebrae",
@@ -1766,7 +1766,7 @@
     {
      "name": "Altered Collarbone",
      "icon": "Currency_Breach_BreachDesecration.webp",
-     "price": 0.32
+     "price": 0.325
     }
    ]
   },
@@ -1802,62 +1802,62 @@
     {
      "name": "Verisium",
      "icon": "Currency_Expedition2_RefinedVerisium.webp",
-     "price": 7.51e-05
+     "price": 7.44e-05
     },
     {
      "name": "Exceptional Verisium",
      "icon": "Currency_Expedition2_PerfectVerisium.webp",
-     "price": 0.00346
+     "price": 0.00296
     },
     {
      "name": "Liquid Verisium",
      "icon": "Currency_Expedition2_LiquidMetalVerisium.webp",
-     "price": 0.0613
+     "price": 0.0589
     },
     {
      "name": "Medved's Crest of the Circle",
      "icon": "Currency_Expedition2_UhtredCrest.webp",
-     "price": 0.000887
+     "price": 0.00129
     },
     {
      "name": "Vorana's Crest of the Scythe",
      "icon": "Currency_Expedition2_VoranaCrest.webp",
-     "price": 0.00274
+     "price": 0.00493
     },
     {
      "name": "Uhtred's Crest of the Chalice",
      "icon": "Currency_Expedition2_MedvedCrest.webp",
-     "price": 0.0124
+     "price": 0.00839
     },
     {
      "name": "Olroth's Crest of the Sun",
      "icon": "Currency_Expedition2_OlrothCrest.webp",
-     "price": 0.0417
+     "price": 0.0579
     },
     {
      "name": "Blazing Flux",
      "icon": "Currency_Expedition2_ArcaneFluxFire.webp",
-     "price": 0.0636
+     "price": 0.0657
     },
     {
      "name": "Chilling Flux",
      "icon": "Currency_Expedition2_ArcaneFluxCold.webp",
-     "price": 0.0685
+     "price": 0.0765
     },
     {
      "name": "Crackling Flux",
      "icon": "Currency_Expedition2_ArcaneFluxLightning.webp",
-     "price": 0.057
+     "price": 0.0629
     },
     {
      "name": "Void Flux",
      "icon": "Currency_Expedition2_ArcaneFlux.webp",
-     "price": 0.125
+     "price": 0.126
     },
     {
      "name": "Perfect Flux",
      "icon": "Currency_Expedition2_ExpeditionGemCurrencyPowerful.webp",
-     "price": 19.2
+     "price": 21.7
     },
     {
      "name": "Thaumaturgic Flux (Level 5)",
@@ -1902,7 +1902,7 @@
     {
      "name": "Thaumaturgic Flux (Level 13)",
      "icon": "Currency_Expedition2_ExpeditionGemCurrency.webp",
-     "price": 0.0183
+     "price": 0.0281
     },
     {
      "name": "Thaumaturgic Flux (Level 14)",
@@ -1912,32 +1912,32 @@
     {
      "name": "Thaumaturgic Flux (Level 15)",
      "icon": "Currency_Expedition2_ExpeditionGemCurrency.webp",
-     "price": 0.0167
+     "price": 0.0273
     },
     {
      "name": "Thaumaturgic Flux (Level 16)",
      "icon": "Currency_Expedition2_ExpeditionGemCurrency.webp",
-     "price": 0.00315
+     "price": 0.00309
     },
     {
      "name": "Thaumaturgic Flux (Level 17)",
      "icon": "Currency_Expedition2_ExpeditionGemCurrency.webp",
-     "price": 0.00324
+     "price": 0.00318
     },
     {
      "name": "Thaumaturgic Flux (Level 18)",
      "icon": "Currency_Expedition2_ExpeditionGemCurrency.webp",
-     "price": 0.00375
+     "price": 0.0049
     },
     {
      "name": "Thaumaturgic Flux (Level 19)",
      "icon": "Currency_Expedition2_ExpeditionGemCurrency.webp",
-     "price": 0.00507
+     "price": 0.00769
     },
     {
      "name": "Thaumaturgic Flux (Level 20)",
      "icon": "Currency_Expedition2_ExpeditionGemCurrency.webp",
-     "price": 0.0591
+     "price": 0.0466
     }
    ]
   },
@@ -1948,32 +1948,32 @@
     {
      "name": "Runic Alloy",
      "icon": "Currency_Expedition2_ScrapVerisium.webp",
-     "price": 0.182
+     "price": 0.113
     },
     {
      "name": "Adaptive Alloy",
      "icon": "Currency_Expedition2_ChippedVerisium.webp",
-     "price": 0.0139
+     "price": 0.0628
     },
     {
      "name": "Protective Alloy",
      "icon": "Currency_Expedition2_ImpureVerisium.webp",
-     "price": 0.0258
+     "price": 0.0344
     },
     {
      "name": "Expansive Alloy",
      "icon": "Currency_Expedition2_StandardVerisium.webp",
-     "price": 0.0184
+     "price": 0.0234
     },
     {
      "name": "Swift Alloy",
      "icon": "Currency_Expedition2_PureVerisium.webp",
-     "price": 0.0126
+     "price": 0.013
     },
     {
      "name": "Cyclonic Alloy",
      "icon": "Currency_Expedition2_ImbuedVerisium.webp",
-     "price": 0.0132
+     "price": 0.0108
     },
     {
      "name": "Prismatic Alloy",
@@ -1983,32 +1983,32 @@
     {
      "name": "Mystic Alloy",
      "icon": "Currency_Expedition2_CelestialVerisium.webp",
-     "price": 0.0172
+     "price": 0.0273
     },
     {
      "name": "Sovereign Alloy",
      "icon": "Currency_Expedition2_Alloy1.webp",
-     "price": 0.228
+     "price": 0.175
     },
     {
      "name": "Celestial Alloy",
      "icon": "Currency_Expedition2_Alloy4.webp",
-     "price": 0.305
+     "price": 0.343
     },
     {
      "name": "Transcendent Alloy",
      "icon": "Currency_Expedition2_Alloy5.webp",
-     "price": 0.137
+     "price": 0.149
     },
     {
      "name": "The Runebinder's Alloy",
      "icon": "Currency_Expedition2_Alloy2.webp",
-     "price": 0.0881
+     "price": 0.103
     },
     {
      "name": "The Runefather's Alloy",
      "icon": "Currency_Expedition2_Alloy3.webp",
-     "price": 0.108
+     "price": 0.113
     }
    ]
   },
@@ -2024,22 +2024,22 @@
     {
      "name": "Veridical Starlit Ore",
      "icon": "Crafting_Verisium_VerisiumOre_Starlit_1x1.webp",
-     "price": 0.0471
+     "price": 0.0435
     },
     {
      "name": "Venerable Starlit Ore",
      "icon": "Crafting_Verisium_VerisiumOre_Starlit_2x3.webp",
-     "price": 0.00332
+     "price": 0.0111
     },
     {
      "name": "Revered Starlit Ore",
      "icon": "Crafting_Verisium_VerisiumOre_Starlit_2x4_Armour.webp",
-     "price": 0.029
+     "price": 0.0727
     },
     {
      "name": "Warding Starlit Ore",
      "icon": "Crafting_Verisium_VerisiumOre_Starlit_2x4_Weapon.webp",
-     "price": 0.0638
+     "price": 0.0756
     }
    ]
   },
@@ -2050,87 +2050,87 @@
     {
      "name": "Crimson Iron",
      "icon": "Currency_ConquerorsofWraeclast_CrimsonIron.webp",
-     "price": 0.00423
+     "price": 0.00425
     },
     {
      "name": "Sanguine Iron",
      "icon": "Currency_ConquerorsofWraeclast_RefinedCrimsonIron.webp",
-     "price": 0.762
+     "price": 0.81
     },
     {
      "name": "Sovereign Iron",
      "icon": "Currency_ConquerorsofWraeclast_PerfectCrimsonIron.webp",
-     "price": 4.74
+     "price": 4.7
     },
     {
      "name": "Scarlet Hide",
      "icon": "Currency_ConquerorsofWraeclast_ScarletHide.webp",
-     "price": 0.00369
+     "price": 0.00538
     },
     {
      "name": "Incurable Hide",
      "icon": "Currency_ConquerorsofWraeclast_RefinedScarletHide.webp",
-     "price": 0.329
+     "price": 0.354
     },
     {
      "name": "Undying Hide",
      "icon": "Currency_ConquerorsofWraeclast_PerfectScarletHide.webp",
-     "price": 4.5
+     "price": 5.41
     },
     {
      "name": "Vermilion Gold",
      "icon": "Currency_ConquerorsofWraeclast_VermilionGold.webp",
-     "price": 0.0257
+     "price": 0.0272
     },
     {
      "name": "Auric Gold",
      "icon": "Currency_ConquerorsofWraeclast_RefinedVermilionGold.webp",
-     "price": 2.05
+     "price": 2.26
     },
     {
      "name": "Eternal Gold",
      "icon": "Currency_ConquerorsofWraeclast_PerfectVermilionGold.webp",
-     "price": 4.41
+     "price": 5.58
     },
     {
      "name": "Sanguar Resin",
      "icon": "Currency_ConquerorsofWraeclast_SanguarResin.webp",
-     "price": 0.0183
+     "price": 0.0179
     },
     {
      "name": "Sanguar Thread",
      "icon": "Currency_ConquerorsofWraeclast_SanguarThread.webp",
-     "price": 0.00673
+     "price": 0.00415
     },
     {
      "name": "Sanguar Oil",
      "icon": "Currency_ConquerorsofWraeclast_SanguarOil.webp",
-     "price": 0.0738
+     "price": 0.0669
     },
     {
      "name": "Raw Bloodstone",
      "icon": "Currency_ConquerorsofWraeclast_RawBloodstone.webp",
-     "price": 0.157
+     "price": 0.2
     },
     {
      "name": "Bloodvial of Komaki",
      "icon": "Currency_ConquerorsofWraeclast_KaruiBossBloodVial.webp",
-     "price": 0.551
+     "price": 0.567
     },
     {
      "name": "Bloodvial of Eldra",
      "icon": "Currency_ConquerorsofWraeclast_EzomyteBossBloodVial.webp",
-     "price": 0.307
+     "price": 0.437
     },
     {
      "name": "Bloodvial of Rithva",
      "icon": "Currency_ConquerorsofWraeclast_MarakethBossBloodVial.webp",
-     "price": 0.0437
+     "price": 0.0448
     },
     {
      "name": "Bloodvial of Sevira",
      "icon": "Currency_ConquerorsofWraeclast_VampireBossBloodVial1.webp",
-     "price": 0.392
+     "price": 0.379
     },
     {
      "name": "Bloodstone of Sevira",
@@ -2151,12 +2151,12 @@
     {
      "name": "Breach Splinter",
      "icon": "Currency_Breach_BreachstoneSplinter.webp",
-     "price": 0.0017
+     "price": 0.00171
     },
     {
      "name": "Simulacrum Splinter",
      "icon": "Maps_DeliriumSplinter.webp",
-     "price": 0.0275
+     "price": 0.028
     },
     {
      "name": "Petition Splinter",
@@ -2181,7 +2181,7 @@
     {
      "name": "Shattered Triskelion",
      "icon": "QuestItems_DamagedKalguuranTriskellion.webp",
-     "price": 0.147
+     "price": 0.202
     }
    ]
   },
@@ -2192,132 +2192,132 @@
     {
      "name": "Flesh Catalyst",
      "icon": "Currency_Breach_BreachCatalystLife.webp",
-     "price": 0.0184
+     "price": 0.0167
     },
     {
      "name": "Neural Catalyst",
      "icon": "Currency_Breach_BreachCatalystMana.webp",
-     "price": 0.0101
+     "price": 0.0102
     },
     {
      "name": "Carapace Catalyst",
      "icon": "Currency_Breach_BreachCatalystDefences.webp",
-     "price": 0.00993
+     "price": 0.0105
     },
     {
      "name": "Uul-Netol's Catalyst",
      "icon": "Currency_Breach_BreachCatalystPhysical.webp",
-     "price": 0.0154
+     "price": 0.0133
     },
     {
      "name": "Xoph's Catalyst",
      "icon": "Currency_Breach_BreachCatalystFire.webp",
-     "price": 0.0821
+     "price": 0.0838
     },
     {
      "name": "Tul's Catalyst",
      "icon": "Currency_Breach_BreachCatalystCold.webp",
-     "price": 0.0524
+     "price": 0.0559
     },
     {
      "name": "Esh's Catalyst",
      "icon": "Currency_Breach_BreachCatalystLightning.webp",
-     "price": 0.0537
+     "price": 0.0552
     },
     {
      "name": "Chayula's Catalyst",
      "icon": "Currency_Breach_BreachCatalystChaos.webp",
-     "price": 0.0373
+     "price": 0.0392
     },
     {
      "name": "Reaver Catalyst",
      "icon": "Currency_Breach_BreachCatalystAttack.webp",
-     "price": 0.329
+     "price": 0.331
     },
     {
      "name": "Sibilant Catalyst",
      "icon": "Currency_Breach_BreachCatalystCaster.webp",
-     "price": 0.12
+     "price": 0.118
     },
     {
      "name": "Skittering Catalyst",
      "icon": "Currency_Breach_BreachCatalystSpeed.webp",
-     "price": 0.0237
+     "price": 0.0288
     },
     {
      "name": "Adaptive Catalyst",
      "icon": "Currency_Breach_BreachCatalystAttribute.webp",
-     "price": 0.0201
+     "price": 0.0238
     },
     {
      "name": "Necrotic Catalyst",
      "icon": "Currency_Breach_BreachCatalystNecrotic.webp",
-     "price": 0.0285
+     "price": 0.0282
     },
     {
      "name": "Refined Flesh Catalyst",
      "icon": "Currency_Breach_JewelCatalystLife.webp",
-     "price": 0.00855
+     "price": 0.00918
     },
     {
      "name": "Refined Neural Catalyst",
      "icon": "Currency_Breach_JewelCatalystMana.webp",
-     "price": 0.0101
+     "price": 0.00983
     },
     {
      "name": "Refined Carapace Catalyst",
      "icon": "Currency_Breach_JewelCatalystDefences.webp",
-     "price": 0.0479
+     "price": 0.0494
     },
     {
      "name": "Refined Uul-Netol's Catalyst",
      "icon": "Currency_Breach_JewelCatalystPhysical.webp",
-     "price": 0.0199
+     "price": 0.034
     },
     {
      "name": "Refined Xoph's Catalyst",
      "icon": "Currency_Breach_JewelCatalystFire.webp",
-     "price": 0.166
+     "price": 0.141
     },
     {
      "name": "Refined Tul's Catalyst",
      "icon": "Currency_Breach_JewelCatalystCold.webp",
-     "price": 0.136
+     "price": 0.128
     },
     {
      "name": "Refined Esh's Catalyst",
      "icon": "Currency_Breach_JewelCatalystLightning.webp",
-     "price": 0.0978
+     "price": 0.0911
     },
     {
      "name": "Refined Chayula's Catalyst",
      "icon": "Currency_Breach_JewelCatalystChaos.webp",
-     "price": 0.131
+     "price": 0.112
     },
     {
      "name": "Refined Reaver Catalyst",
      "icon": "Currency_Breach_JewelCatalystAttack.webp",
-     "price": 0.188
+     "price": 0.246
     },
     {
      "name": "Refined Sibilant Catalyst",
      "icon": "Currency_Breach_JewelCatalystCaster.webp",
-     "price": 0.073
+     "price": 0.0718
     },
     {
      "name": "Refined Skittering Catalyst",
      "icon": "Currency_Breach_JewelCatalystSpeed.webp",
-     "price": 0.0245
+     "price": 0.018
     },
     {
      "name": "Refined Adaptive Catalyst",
      "icon": "Currency_Breach_JewelCatalystAttribute.webp",
-     "price": 0.0104
+     "price": 0.00556
     },
     {
      "name": "Refined Necrotic Catalyst",
      "icon": "Currency_Breach_JewelCatalystNecrotic.webp",
-     "price": 0.246
+     "price": 0.295
     }
    ]
   },
@@ -2328,85 +2328,85 @@
     {
      "name": "Omen of Putrefaction",
      "icon": "ninja_omenonabyssveilallandcorrupt.webp",
-     "price": 0.0493,
+     "price": 0.0475,
      "neversink": "a"
     },
     {
      "name": "Omen of Dextral Necromancy",
      "icon": "ninja_omenonabyssaddsuffixes.webp",
-     "price": 0.135,
+     "price": 0.163,
      "neversink": "a"
     },
     {
      "name": "Omen of Catalysing Exaltation",
      "icon": "ninja_omenonexaltconsumequality.webp",
-     "price": 0.0751,
+     "price": 0.0749,
      "neversink": "a"
     },
     {
      "name": "Omen of Dextral Exaltation",
      "icon": "ninja_voodooomens3yellow.webp",
-     "price": 0.0383,
+     "price": 0.0348,
      "neversink": "b"
     },
     {
      "name": "Omen of Bartering",
      "icon": "ninja_omensellvendorrandomise.webp",
-     "price": 0.0294,
+     "price": 0.0315,
      "neversink": "b"
     },
     {
      "name": "Omen of Sinistral Exaltation",
      "icon": "ninja_voodooomens2yellow.webp",
-     "price": 0.0375,
+     "price": 0.036,
      "neversink": "b"
     },
     {
      "name": "Omen of the Blackblooded",
      "icon": "ninja_omenonabyssguarenteedlichtypemod3.webp",
-     "price": 0.0353,
+     "price": 0.0342,
      "neversink": "b"
     },
     {
      "name": "Omen of Greater Exaltation",
      "icon": "ninja_voodooomens1yellow.webp",
-     "price": 0.0173,
+     "price": 0.0186,
      "neversink": "b"
     },
     {
      "name": "Omen of the Ancients",
      "icon": "ninja_omenonchanceancientorb.webp",
-     "price": 0.0298,
+     "price": 0.037,
      "neversink": "b"
     },
     {
      "name": "Omen of Resurgence",
      "icon": "ninja_voodooomens2blue.webp",
-     "price": 0.0143,
+     "price": 0.0197,
      "neversink": "b"
     },
     {
      "name": "Omen of Gambling",
      "icon": "ninja_omengamblenogoldcost.webp",
-     "price": 0.00357,
+     "price": 0.00445,
      "neversink": "c"
     },
     {
      "name": "Omen of the Liege",
      "icon": "ninja_omenonabyssguarenteedlichtypemod2.webp",
-     "price": 0.00356,
+     "price": 0.00543,
      "neversink": "d"
     },
     {
      "name": "Omen of the Sovereign",
      "icon": "ninja_omenonabyssguarenteedlichtypemod1.webp",
-     "price": 0.00142,
+     "price": 0.00113,
      "neversink": "d"
     },
     {
      "name": "Omen of Refreshment",
      "icon": "ninja_voodooomens1blue.webp",
-     "price": 0.00196,
+     "price": 0.00223,
      "neversink": "d"
     },
     {
@@ -2436,13 +2436,13 @@
     {
      "name": "Omen of Secret Compartments",
      "icon": null,
-     "price": 50.0,
+     "price": 8.0,
      "neversink": "b"
     },
     {
      "name": "Omen of the Hunt",
      "icon": null,
-     "price": 5.0,
+     "price": 1.34,
      "neversink": "b"
     }
    ]
@@ -2454,13 +2454,13 @@
     {
      "name": "The Triskelion Reforged",
      "icon": "ninja_kalguurantriskellion.webp",
-     "price": 0.183,
+     "price": 0.236,
      "neversink": "a"
     },
     {
      "name": "Call of the Shadows",
      "icon": "ninja_ritualeffigypieces.webp",
-     "price": 0.0176,
+     "price": 0.0145,
      "neversink": "b"
     },
     {
@@ -2532,7 +2532,7 @@
     {
      "name": "Twilight Reliquary Key",
      "icon": "ninja_twilightorderreliquarykeyworld.webp",
-     "price": 0.0389,
+     "price": 0.0415,
      "neversink": "vaultkeys"
     },
     {
@@ -2586,205 +2586,205 @@
     {
      "name": "Emergent Instinct",
      "icon": "ninja_expeditionwarancientaugment.webp",
-     "price": 0.176,
+     "price": 0.0791,
      "neversink": "b"
     },
     {
      "name": "Warding Rune of Stability",
      "icon": "ninja_runicward10.webp",
-     "price": 0.0363,
+     "price": 0.0033,
      "neversink": "c"
     },
     {
      "name": "Rune of Renown",
      "icon": "ninja_earlymythicrune5.webp",
-     "price": 0.128,
+     "price": 0.129,
      "neversink": "a"
     },
     {
      "name": "Idol of Egrin",
      "icon": "ninja_azmerisocketablecatspecial.webp",
-     "price": 0.0891,
+     "price": 0.0805,
      "neversink": "a"
     },
     {
      "name": "Jiquani's Soul Core of Rallying",
      "icon": "ninja_raresoulcorewarcries.webp",
-     "price": 0.0427,
+     "price": 0.0217,
      "neversink": "b"
     },
     {
      "name": "Rune of Foundations",
      "icon": "ninja_earlymythicrune7.webp",
-     "price": 0.142,
+     "price": 0.0865,
      "neversink": "a"
     },
     {
      "name": "Idol of Thruldana",
      "icon": "ninja_azmerisocketablesnakespecial.webp",
-     "price": 0.0637,
+     "price": 0.0624,
      "neversink": "a"
     },
     {
      "name": "Primate Idol",
      "icon": "ninja_azmerisocketablemonkey.webp",
-     "price": 0.044,
+     "price": 0.043,
      "neversink": "a"
     },
     {
      "name": "Hawk Idol",
      "icon": "ninja_azmerisocketablehawk.webp",
-     "price": 0.0584,
+     "price": 0.0653,
      "neversink": "a"
     },
     {
      "name": "Rune of Reach",
      "icon": "ninja_earlymythicrune11.webp",
-     "price": 0.0703,
+     "price": 0.0614,
      "neversink": "a"
     },
     {
      "name": "Ox Idol",
      "icon": "ninja_azmerisocketableox.webp",
-     "price": 0.0485,
+     "price": 0.0463,
      "neversink": "a"
     },
     {
      "name": "Guatelitzi's Soul Core of Endurance",
      "icon": "ninja_newsoulcoreendurancecharge.webp",
-     "price": 0.065,
+     "price": 0.0571,
      "neversink": "a"
     },
     {
      "name": "Estazunti's Soul Core of Convalescence",
      "icon": "ninja_newsoulcoretimeslow.webp",
-     "price": 0.0473,
+     "price": 0.0593,
      "neversink": "a"
     },
     {
      "name": "Jiquani's Soul Core of Thundering",
      "icon": "ninja_raresoulcorestorms.webp",
-     "price": 0.0178,
+     "price": 0.02,
      "neversink": "a"
     },
     {
      "name": "Jiquani's Soul Core of Munitions",
      "icon": "ninja_raresoulcoregrenades.webp",
-     "price": 0.0362,
+     "price": 0.0529,
      "neversink": "a"
     },
     {
      "name": "Soul Core of Opiloti",
      "icon": "ninja_greatersoulcorephysical.webp",
-     "price": 0.0391,
+     "price": 0.0392,
      "neversink": "b"
     },
     {
      "name": "Craiceann's Rune of Warding",
      "icon": "ninja_newrune6.webp",
-     "price": 0.0679,
+     "price": 0.0657,
      "neversink": "a"
     },
     {
      "name": "Quipolatl's Soul Core of Flow",
      "icon": "ninja_newsoulcoretimecooldown.webp",
-     "price": 0.348,
+     "price": 0.211,
      "neversink": "a"
     },
     {
      "name": "Idol of the Martyr",
      "icon": "ninja_ritualcorruptedidol2.webp",
-     "price": 0.0919,
+     "price": 0.0474,
      "neversink": "a"
     },
     {
      "name": "Saqawal's Rune of the Sky",
      "icon": "ninja_newrune2.webp",
-     "price": 0.0587,
+     "price": 0.0771,
      "neversink": "a"
     },
     {
      "name": "Idol of Alira",
      "icon": "ninja_idoloalira.webp",
-     "price": 0.0351,
+     "price": 0.049,
      "neversink": "a"
     },
     {
      "name": "Idol of the Sycophant",
      "icon": "ninja_ritualcorruptedidol1.webp",
-     "price": 0.0817,
+     "price": 0.0651,
      "neversink": "b"
     },
     {
      "name": "Soul Core of Atmohua",
      "icon": "ninja_greatersoulcorestrength.webp",
-     "price": 0.0515,
+     "price": 0.0481,
      "neversink": "a"
     },
     {
      "name": "Fenumus' Rune of Agony",
      "icon": "ninja_newrune3.webp",
-     "price": 0.0446,
+     "price": 0.0389,
      "neversink": "a"
     },
     {
      "name": "Jiquani's Soul Core of Snares",
      "icon": "ninja_raresoulcorehazards.webp",
-     "price": 0.0202,
+     "price": 0.0256,
      "neversink": "b"
     },
     {
      "name": "Fenumus' Rune of Draining",
      "icon": "ninja_newrune16.webp",
-     "price": 0.034,
+     "price": 0.0334,
      "neversink": "b"
     },
     {
      "name": "The Greatwolf's Rune of Claws",
      "icon": "ninja_newrune20.webp",
-     "price": 0.0283,
+     "price": 0.0248,
      "neversink": "b"
     },
     {
      "name": "Citaqualotl's Soul Core of Foulness",
      "icon": "ninja_newsoulcorechaos2.webp",
-     "price": 0.0231,
+     "price": 0.0318,
      "neversink": "b"
     },
     {
      "name": "Courtesan Mannan's Rune of Cruelty",
      "icon": "ninja_newrune11.webp",
-     "price": 0.0325,
+     "price": 0.0304,
      "neversink": "b"
     },
     {
      "name": "Farrul's Rune of the Hunt",
      "icon": "ninja_newrune9.webp",
-     "price": 0.0323,
+     "price": 0.0341,
      "neversink": "b"
     },
     {
      "name": "Soul Core of Ticaba",
      "icon": "ninja_greatersoulcorecrit.webp",
-     "price": 0.0562,
+     "price": 0.0597,
      "neversink": "b"
     },
     {
      "name": "Soul Core of Zalatl",
      "icon": "ninja_greatersoulcoremana.webp",
-     "price": 0.0636,
+     "price": 0.0499,
      "neversink": "b"
     },
     {
      "name": "Rune of Liberation",
      "icon": "ninja_earlymythicrune3.webp",
-     "price": 0.0334,
+     "price": 0.0389,
      "neversink": "b"
     },
     {
      "name": "Soul Core of Cholotl",
      "icon": "ninja_greatersoulcoredex.webp",
-     "price": 0.0546,
+     "price": 0.0344,
      "neversink": "b"
     },
     {
@@ -2796,571 +2796,571 @@
     {
      "name": "Soul Core of Zantipi",
      "icon": "ninja_greatersoulcoreint.webp",
-     "price": 0.0611,
+     "price": 0.0549,
      "neversink": "b"
     },
     {
      "name": "Idol of Greust",
      "icon": "ninja_idolofgreust.webp",
-     "price": 0.0592,
+     "price": 0.0724,
      "neversink": "b"
     },
     {
      "name": "Hayoxi's Soul Core of Heatproofing",
      "icon": "ninja_newsoulcoreice.webp",
-     "price": 0.0145,
+     "price": 0.0246,
      "neversink": "b"
     },
     {
      "name": "Jiquani's Soul Core of Targeting",
      "icon": "ninja_raresoulcoremarks.webp",
-     "price": 0.0585,
+     "price": 0.029,
      "neversink": "b"
     },
     {
      "name": "Tacati's Soul Core of Affliction",
      "icon": "ninja_newsoulcorechaos1.webp",
-     "price": 0.179,
+     "price": 0.123,
      "neversink": "b"
     },
     {
      "name": "Fenumus' Rune of Spinning",
      "icon": "ninja_newrune13.webp",
-     "price": 0.0287,
+     "price": 0.0297,
      "neversink": "b"
     },
     {
      "name": "Topotante's Soul Core of Dampening",
      "icon": "ninja_newsoulcorefire.webp",
-     "price": 0.0229,
+     "price": 0.0295,
      "neversink": "b"
     },
     {
      "name": "Atziri's Soul Core of Inoculation",
      "icon": "ninja_soulcorespecialboots.webp",
-     "price": 0.0518,
+     "price": 0.0724,
      "neversink": "b"
     },
     {
      "name": "The Greatwolf's Rune of Willpower",
      "icon": "ninja_newrune21.webp",
-     "price": 0.0266,
+     "price": 0.0283,
      "neversink": "b"
     },
     {
      "name": "Rune of Accumulation",
      "icon": "ninja_earlymythicrune6.webp",
-     "price": 0.0307,
+     "price": 0.0288,
      "neversink": "b"
     },
     {
      "name": "Soul Core of Tzamoto",
      "icon": "ninja_greatersoulcorecold.webp",
-     "price": 0.0453,
+     "price": 0.0398,
      "neversink": "b"
     },
     {
      "name": "Soul Core of Xopec",
      "icon": "ninja_greatersoulcorelightning.webp",
-     "price": 0.0429,
+     "price": 0.043,
      "neversink": "b"
     },
     {
      "name": "Rune of Vitality",
      "icon": "ninja_earlymythicrune1.webp",
-     "price": 0.0156,
+     "price": 0.0198,
      "neversink": "b"
     },
     {
      "name": "Panther Idol",
      "icon": "ninja_azmerisocketablepanther.webp",
-     "price": 0.0285,
+     "price": 0.031,
      "neversink": "b"
     },
     {
      "name": "Idol of Oak",
      "icon": "ninja_idolofoak.webp",
-     "price": 0.0382,
+     "price": 0.031,
      "neversink": "b"
     },
     {
      "name": "Saqawal's Rune of Erosion",
      "icon": "ninja_newrune8.webp",
-     "price": 0.0313,
+     "price": 0.0433,
      "neversink": "b"
     },
     {
      "name": "Rune of the Blossom",
      "icon": "ninja_earlymythicrune9.webp",
-     "price": 0.0249,
+     "price": 0.0252,
      "neversink": "b"
     },
     {
      "name": "Idol of Grold",
      "icon": "ninja_azmerisocketablebearspecial.webp",
-     "price": 0.0264,
+     "price": 0.0202,
      "neversink": "b"
     },
     {
      "name": "Atmohua's Soul Core of Retreat",
      "icon": "ninja_newsoulcoreenergyshield.webp",
-     "price": 0.0338,
+     "price": 0.0303,
      "neversink": "b"
     },
     {
      "name": "Warding Rune of Bodyguards",
      "icon": "ninja_runicward23.webp",
-     "price": 0.0115,
+     "price": 0.0114,
      "neversink": "b"
     },
     {
      "name": "Ancient Rune of the Horde",
      "icon": "ninja_endgamerune10.webp",
-     "price": 0.0192,
+     "price": 0.0251,
      "neversink": "c"
     },
     {
      "name": "Betrayal of Aldur",
      "icon": "ninja_elementalconversionrunechaos.webp",
-     "price": 0.0272,
+     "price": 0.025,
      "neversink": "b"
     },
     {
      "name": "Uromoti's Soul Core of Attenuation",
      "icon": "ninja_newsoulcorecurses2.webp",
-     "price": 0.0565,
+     "price": 0.0376,
      "neversink": "b"
     },
     {
      "name": "Ancient Rune of Prowess",
      "icon": "ninja_endgamerune5.webp",
-     "price": 0.00166,
+     "price": 0.00152,
      "neversink": "d"
     },
     {
      "name": "Idol of Yeena",
      "icon": "ninja_idolofyeena.webp",
-     "price": 0.0107,
+     "price": 0.0111,
      "neversink": "b"
     },
     {
      "name": "Greater Iron Rune",
      "icon": "ninja_enhancerunetier2.webp",
-     "price": 0.00933,
+     "price": 0.0097,
      "neversink": "d"
     },
     {
      "name": "Ancient Rune of Shattering",
      "icon": "ninja_endgamerune4.webp",
-     "price": 0.0132,
+     "price": 0.0228,
      "neversink": "c"
     },
     {
      "name": "Idol of the Pharisee",
      "icon": "ninja_ritualcorruptedidol3.webp",
-     "price": 0.026,
+     "price": 0.0174,
      "neversink": "b"
     },
     {
      "name": "Passion of Aldur",
      "icon": "ninja_elementalconversionrunefire.webp",
-     "price": 0.0142,
+     "price": 0.0172,
      "neversink": "b"
     },
     {
      "name": "Warding Rune of Nourishment",
      "icon": "ninja_runicward15.webp",
-     "price": 0.0133,
+     "price": 0.0206,
      "neversink": "b"
     },
     {
      "name": "Idol of Silk",
      "icon": "ninja_idolofsilk.webp",
-     "price": 0.00643,
+     "price": 0.00875,
      "neversink": "b"
     },
     {
      "name": "Ancient Rune of Detonation",
      "icon": "ninja_endgamerune12.webp",
-     "price": 0.0403,
+     "price": 0.0033,
      "neversink": "c"
     },
     {
      "name": "Zalatl's Soul Core of Insulation",
      "icon": "ninja_newsoulcorelightning.webp",
-     "price": 0.018,
+     "price": 0.0184,
      "neversink": "b"
     },
     {
      "name": "Ancient Rune of Dueling",
      "icon": "ninja_endgamerune2.webp",
-     "price": 0.0114,
+     "price": 0.0138,
      "neversink": "b"
     },
     {
      "name": "Warding Rune of Disintegration",
      "icon": "ninja_runicward3.webp",
-     "price": 0.0175,
+     "price": 0.0185,
      "neversink": "c"
     },
     {
      "name": "Thane Grannell's Rune of Mastery",
      "icon": "ninja_newrune12.webp",
-     "price": 0.0189,
+     "price": 0.0187,
      "neversink": "c"
     },
     {
      "name": "Ancient Rune of Extraction",
      "icon": "ninja_endgamerune1.webp",
-     "price": 0.00904,
+     "price": 0.0189,
      "neversink": "b"
     },
     {
      "name": "Warding Rune of Heart",
      "icon": "ninja_runicward14.webp",
-     "price": 0.0123,
+     "price": 0.0151,
      "neversink": "b"
     },
     {
      "name": "Snake Idol",
      "icon": "ninja_azmerisocketablesnake.webp",
-     "price": 0.0151,
+     "price": 0.0218,
      "neversink": "c"
     },
     {
      "name": "Stoat Idol",
      "icon": "ninja_azmerisocketablestoat.webp",
-     "price": 0.0192,
+     "price": 0.0281,
      "neversink": "b"
     },
     {
      "name": "Saqawal's Rune of Memory",
      "icon": "ninja_newrune7.webp",
-     "price": 0.0184,
+     "price": 0.0122,
      "neversink": "c"
     },
     {
      "name": "Xipocado's Soul Core of Dominion",
      "icon": "ninja_newsoulcoreminion.webp",
-     "price": 0.0473,
+     "price": 0.0181,
      "neversink": "b"
     },
     {
      "name": "Cholotl's Soul Core of War",
      "icon": "ninja_newsoulcoreprojectile.webp",
-     "price": 0.0126,
+     "price": 0.015,
      "neversink": "b"
     },
     {
      "name": "Warding Rune of Reinforcement",
      "icon": "ninja_runicward1.webp",
-     "price": 0.0122,
+     "price": 0.0132,
      "neversink": "b"
     },
     {
      "name": "Greater Robust Rune",
      "icon": "ninja_strengthrunetier3.webp",
-     "price": 0.0226,
+     "price": 0.0234,
      "neversink": "d"
     },
     {
      "name": "Boar Idol",
      "icon": "ninja_azmerisocketableboar.webp",
-     "price": 0.00782,
+     "price": 0.0105,
      "neversink": "c"
     },
     {
      "name": "Greater Ward Rune",
      "icon": "ninja_addedwardgreater.webp",
-     "price": 0.0138,
+     "price": 0.0233,
      "neversink": "c"
     },
     {
      "name": "Bear Idol",
      "icon": "ninja_azmerisocketablebear.webp",
-     "price": 0.0173,
+     "price": 0.0236,
      "neversink": "c"
     },
     {
      "name": "Ancient Rune of Retaliation",
      "icon": "ninja_endgamerune13.webp",
-     "price": 0.022,
+     "price": 0.0227,
      "neversink": "b"
     },
     {
      "name": "Owl Idol",
      "icon": "ninja_azmerisocketableowl.webp",
-     "price": 0.00807,
+     "price": 0.00705,
      "neversink": "c"
     },
     {
      "name": "Ire of Aldur",
      "icon": "ninja_elementalconversionrunelightning.webp",
-     "price": 0.00858,
+     "price": 0.00959,
      "neversink": "c"
     },
     {
      "name": "Warding Rune of Equinox",
      "icon": "ninja_runicward20.webp",
-     "price": 0.00762,
+     "price": 0.00836,
      "neversink": "b"
     },
     {
      "name": "Thrud's Might",
      "icon": "ninja_gamewarprunefire.webp",
-     "price": 0.0319,
+     "price": 0.0261,
      "neversink": "c"
     },
     {
      "name": "Ancient Rune of Splinters",
      "icon": "ninja_endgamerune1.webp",
-     "price": 0.0115,
+     "price": 0.00969,
      "neversink": "c"
     },
     {
      "name": "Jiquani's Soul Core of Automation",
      "icon": "ninja_raresoulcoretotems.webp",
-     "price": 0.0376,
+     "price": 0.0591,
      "neversink": "c"
     },
     {
      "name": "Rune of Consistency",
      "icon": "ninja_earlymythicrune10.webp",
-     "price": 0.0117,
+     "price": 0.00857,
      "neversink": "c"
     },
     {
      "name": "Rune of the Prism",
      "icon": "ninja_earlymythicrune8.webp",
-     "price": 0.0106,
+     "price": 0.0116,
      "neversink": "c"
     },
     {
      "name": "Rune of the Hunt",
      "icon": "ninja_earlymythicrune2.webp",
-     "price": 0.0337,
+     "price": 0.0347,
      "neversink": "c"
     },
     {
      "name": "Wolf Idol",
      "icon": "ninja_azmerisocketablewolf.webp",
-     "price": 0.00976,
+     "price": 0.00658,
      "neversink": "c"
     },
     {
      "name": "Ancient Rune of Witchcraft",
      "icon": "ninja_endgamerune9.webp",
-     "price": 0.0194,
+     "price": 0.0138,
      "neversink": "c"
     },
     {
      "name": "Rune of Culmination",
      "icon": "ninja_earlymythicrune4.webp",
-     "price": 0.014,
+     "price": 0.00831,
      "neversink": "c"
     },
     {
      "name": "Warding Rune of Armature",
      "icon": "ninja_runicward18.webp",
-     "price": 0.0042,
+     "price": 0.00944,
      "neversink": "c"
     },
     {
      "name": "Ancient Rune of Mechanism",
      "icon": "ninja_endgamerune3.webp",
-     "price": 0.0341,
+     "price": 0.00355,
      "neversink": "c"
     },
     {
      "name": "Warding Rune of Annihilation",
      "icon": "ninja_runicward16.webp",
-     "price": 0.00499,
+     "price": 0.00738,
      "neversink": "c"
     },
     {
      "name": "Greater Adept Rune",
      "icon": "ninja_dexrunetier3.webp",
-     "price": 0.0064,
+     "price": 0.00584,
      "neversink": "d"
     },
     {
      "name": "Craiceann's Rune of Recovery",
      "icon": "ninja_newrune10.webp",
-     "price": 0.0083,
+     "price": 0.00628,
      "neversink": "c"
     },
     {
      "name": "Greater Resolve Rune",
      "icon": "ninja_intrunetier3.webp",
-     "price": 0.00798,
+     "price": 0.0067,
      "neversink": "d"
     },
     {
      "name": "Ancient Rune of Discovery",
      "icon": "ninja_endgamerune7.webp",
-     "price": 0.0142,
+     "price": 0.0187,
      "neversink": "c"
     },
     {
      "name": "Ancient Rune of the Titan",
      "icon": "ninja_endgamerune3.webp",
-     "price": 0.00524,
+     "price": 0.0109,
      "neversink": "c"
     },
     {
      "name": "Breath of Aldur",
      "icon": "ninja_elementalconversionrunecold.webp",
-     "price": 0.0113,
+     "price": 0.0122,
      "neversink": "c"
     },
     {
      "name": "Cat Idol",
      "icon": "ninja_azmerisocketablecat.webp",
-     "price": 0.0068,
+     "price": 0.00527,
      "neversink": "c"
     },
     {
      "name": "Thane Leld's Rune of Spring",
      "icon": "ninja_newrune19.webp",
-     "price": 0.0107,
+     "price": 0.0094,
      "neversink": "c"
     },
     {
      "name": "Farrul's Rune of Grace",
      "icon": "ninja_newrune4.webp",
-     "price": 0.00566,
+     "price": 0.00752,
      "neversink": "c"
     },
     {
      "name": "Warding Rune of Salvaging",
      "icon": "ninja_runicward21.webp",
-     "price": 0.00332,
+     "price": 0.0033,
      "neversink": "c"
     },
     {
      "name": "Ancient Rune of Blades",
      "icon": "ninja_endgamerune2.webp",
-     "price": 0.00332,
+     "price": 0.00439,
      "neversink": "c"
     },
     {
      "name": "Greater Storm Rune",
      "icon": "ninja_lightningrunetier2.webp",
-     "price": 0.00354,
+     "price": 0.003,
      "neversink": "d"
     },
     {
      "name": "Thane Myrk's Rune of Summer",
      "icon": "ninja_newrune17.webp",
-     "price": 0.00461,
+     "price": 0.00475,
      "neversink": "d"
     },
     {
      "name": "Thane Girt's Rune of Wildness",
      "icon": "ninja_newrune15.webp",
-     "price": 0.00435,
+     "price": 0.00492,
      "neversink": "c"
     },
     {
      "name": "Stag Idol",
      "icon": "ninja_azmerisocketablestag.webp",
-     "price": 0.00318,
+     "price": 0.00323,
      "neversink": "d"
     },
     {
      "name": "Ancient Rune of Animosity",
      "icon": "ninja_endgamerune11.webp",
-     "price": 0.0363,
+     "price": 0.0033,
      "neversink": "d"
     },
     {
      "name": "Rune of Vital Flame",
      "icon": "ninja_earlymythicrune12.webp",
-     "price": 0.00332,
+     "price": 0.00231,
      "neversink": "d"
     },
     {
      "name": "Warding Rune of Courage",
      "icon": "ninja_runicward9.webp",
-     "price": 0.00249,
+     "price": 0.00235,
      "neversink": "d"
     },
     {
      "name": "Warding Rune of Glancing",
      "icon": "ninja_runicward13.webp",
-     "price": 0.00332,
+     "price": 0.0033,
      "neversink": "d"
     },
     {
      "name": "Warding Rune of Obsession",
      "icon": "ninja_runicward19.webp",
-     "price": 0.0363,
+     "price": 0.00264,
      "neversink": "d"
     },
     {
      "name": "Warding Rune of Hollowing",
      "icon": "ninja_runicward24.webp",
-     "price": 0.00546,
+     "price": 0.0033,
      "neversink": "d"
     },
     {
      "name": "Ancient Rune of Decay",
      "icon": "ninja_endgamerune8.webp",
-     "price": 0.00332,
+     "price": 0.00404,
      "neversink": "d"
     },
     {
      "name": "Greater Desert Rune",
      "icon": "ninja_firerunetier2.webp",
-     "price": 0.00317,
+     "price": 0.00275,
      "neversink": "d"
     },
     {
      "name": "Warding Rune of Protection",
      "icon": "ninja_runicward2.webp",
-     "price": 0.00332,
+     "price": 0.00308,
      "neversink": "d"
     },
     {
      "name": "Lady Hestra's Rune of Winter",
      "icon": "ninja_newrune18.webp",
-     "price": 0.00953,
+     "price": 0.00582,
      "neversink": "d"
     },
     {
      "name": "Greater Charging Rune",
      "icon": "ninja_wardregenerationgreater.webp",
-     "price": 0.0101,
+     "price": 0.00854,
      "neversink": "d"
     },
     {
      "name": "Rune of Confrontation",
      "icon": "ninja_earlymythicrune13.webp",
-     "price": 0.00302,
+     "price": 0.0033,
      "neversink": "d"
     },
     {
      "name": "Warding Rune of Symbiosis",
      "icon": "ninja_runicward8.webp",
-     "price": 0.00318,
+     "price": 0.00145,
      "neversink": "d"
     },
     {
      "name": "Greater Glacial Rune",
      "icon": "ninja_coldrunetier2.webp",
-     "price": 0.00282,
+     "price": 0.00292,
      "neversink": "d"
     },
     {
      "name": "Warding Rune of Desperation",
      "icon": "ninja_runicward4.webp",
-     "price": 0.00208,
+     "price": 0.00206,
      "neversink": "d"
     },
     {
      "name": "Ancient Rune of Control",
      "icon": "ninja_endgamerune6.webp",
-     "price": 0.00332,
+     "price": 0.0207,
      "neversink": "d"
     },
     {
@@ -3390,259 +3390,259 @@
     {
      "name": "Uhtred's Rite",
      "icon": "ninja_uthredschalice.webp",
-     "price": 0.0825,
+     "price": 0.0949,
      "neversink": "a"
     },
     {
      "name": "Tangmazu's Thurible",
      "icon": "ninja_tangmazusthurible.webp",
-     "price": 0.0701,
+     "price": 0.0846,
      "neversink": "b"
     },
     {
      "name": "Sevira's Malice",
      "icon": "ninja_sevirasmalice.webp",
-     "price": 0.0426,
+     "price": 0.0421,
      "neversink": "b"
     },
     {
      "name": "Hayoxi's Fulmination",
      "icon": "ninja_hayoxi.webp",
-     "price": 0.164,
+     "price": 0.171,
      "neversink": "b"
     },
     {
      "name": "Darktongue's Reproach",
      "icon": "ninja_darktonguesreproach.webp",
-     "price": 0.0326,
+     "price": 0.0339,
      "neversink": "b"
     },
     {
      "name": "Arbiter's Reach",
      "icon": "ninja_mothersward.webp",
-     "price": 0.0916,
+     "price": 0.0936,
      "neversink": "b"
     },
     {
      "name": "Zarokh's Revolt",
      "icon": "ninja_zarokhsrevolt.webp",
-     "price": 0.027,
+     "price": 0.031,
      "neversink": "b"
     },
     {
      "name": "Olroth's Hubris",
      "icon": "ninja_olrothshubris.webp",
-     "price": 0.0675,
+     "price": 0.0699,
      "neversink": "b"
     },
     {
      "name": "Solerai's Spite",
      "icon": "ninja_soleraisspite.webp",
-     "price": 0.02,
+     "price": 0.0426,
      "neversink": "b"
     },
     {
      "name": "Morgana's Tempest",
      "icon": "ninja_morganastempest.webp",
-     "price": 0.0533,
+     "price": 0.0323,
      "neversink": "b"
     },
     {
      "name": "Atziri's Impatience",
      "icon": "ninja_atziriimpatience.webp",
-     "price": 0.0279,
+     "price": 0.0299,
      "neversink": "b"
     },
     {
      "name": "Tasalio's Rhythm",
      "icon": "ninja_lineagetasalio.webp",
-     "price": 0.018,
+     "price": 0.03,
      "neversink": "b"
     },
     {
      "name": "Daresso's Passion",
      "icon": "ninja_lineagedaresso.webp",
-     "price": 0.0255,
+     "price": 0.0214,
      "neversink": "b"
     },
     {
      "name": "Eonyr's Thunder",
      "icon": "ninja_scaleofeonyr.webp",
-     "price": 0.0186,
+     "price": 0.0259,
      "neversink": "b"
     },
     {
      "name": "Prototype Seventeen",
      "icon": "ninja_prototypeseventeen.webp",
-     "price": 0.0313,
+     "price": 0.0344,
      "neversink": "b"
     },
     {
      "name": "Kalisa's Crescendo",
      "icon": "ninja_lineagekalisachorus.webp",
-     "price": 0.0893,
+     "price": 0.0323,
      "neversink": "b"
     },
     {
      "name": "Olroth's Conviction",
      "icon": "ninja_olrothsconviction.webp",
-     "price": 0.047,
+     "price": 0.0358,
      "neversink": "b"
     },
     {
      "name": "Styrn's Mountain",
      "icon": "ninja_knightslegacy.webp",
-     "price": 0.0379,
+     "price": 0.0777,
      "neversink": "b"
     },
     {
      "name": "Tul's Avalanche",
      "icon": "ninja_tulsprogeny.webp",
-     "price": 0.0233,
+     "price": 0.0105,
      "neversink": "b"
     },
     {
      "name": "Atziri's Allure",
      "icon": "ninja_lineageatziri.webp",
-     "price": 0.087,
+     "price": 0.127,
      "neversink": "b"
     },
     {
      "name": "Oisín's Oath",
      "icon": "ninja_walkerofthewilds.webp",
-     "price": 0.0122,
+     "price": 0.0114,
      "neversink": "b"
     },
     {
      "name": "Romira's Requital",
      "icon": "ninja_lineageromira.webp",
-     "price": 0.0178,
+     "price": 0.0161,
      "neversink": "b"
     },
     {
      "name": "Ailith's Chimes",
      "icon": "ninja_monastic.webp",
-     "price": 0.0272,
+     "price": 0.019,
      "neversink": "b"
     },
     {
      "name": "Paquate's Pact",
      "icon": "ninja_paquate.webp",
-     "price": 0.0191,
+     "price": 0.0317,
      "neversink": "b"
     },
     {
      "name": "Arakaali's Lust",
      "icon": "ninja_lineagearakaali.webp",
-     "price": 0.00925,
+     "price": 0.00866,
      "neversink": "c"
     },
     {
      "name": "Xibaqua's Rending",
      "icon": "ninja_lineagexibaqua.webp",
-     "price": 0.0595,
+     "price": 0.051,
      "neversink": "c"
     },
     {
      "name": "Ratha's Assault",
      "icon": "ninja_azadian.webp",
-     "price": 0.0129,
+     "price": 0.0123,
      "neversink": "c"
     },
     {
      "name": "Einhar's Beastrite",
      "icon": "ninja_lineageeinhar.webp",
-     "price": 0.0207,
+     "price": 0.0244,
      "neversink": "c"
     },
     {
      "name": "Vilenta's Propulsion",
      "icon": "ninja_lineagevilenta.webp",
-     "price": 0.0104,
+     "price": 0.0132,
      "neversink": "c"
     },
     {
      "name": "Ngamahu's Fire",
      "icon": "ninja_ngamahusfire.webp",
-     "price": 0.0234,
+     "price": 0.00886,
      "neversink": "c"
     },
     {
      "name": "Tacati's Ire",
      "icon": "ninja_lineagetacati.webp",
-     "price": 0.0082,
+     "price": 0.00916,
      "neversink": "c"
     },
     {
      "name": "Kurgal's Leash",
      "icon": "ninja_abysskurgal.webp",
-     "price": 0.00807,
+     "price": 0.00394,
      "neversink": "c"
     },
     {
      "name": "Bhatair's Vengeance",
      "icon": "ninja_shatteredfang.webp",
-     "price": 0.0103,
+     "price": 0.0131,
      "neversink": "c"
     },
     {
      "name": "Viridi's Lead",
      "icon": "ninja_viridislead.webp",
-     "price": 0.0122,
+     "price": 0.0362,
      "neversink": "c"
     },
     {
      "name": "Guatelitzi's Ablation",
      "icon": "ninja_guatelitzi.webp",
-     "price": 0.00318,
+     "price": 0.00293,
      "neversink": "c"
     },
     {
      "name": "Helbrym's Hide",
      "icon": "ninja_hideofhelbrym.webp",
-     "price": 0.00332,
+     "price": 0.0033,
      "neversink": "c"
     },
     {
      "name": "Kulemak's Dominion",
      "icon": "ninja_lineagekulemakspire.webp",
-     "price": 0.0038,
+     "price": 0.0033,
      "neversink": "c"
     },
     {
      "name": "Varashta's Blessing",
      "icon": "ninja_lineagedjinn.webp",
-     "price": 0.00332,
+     "price": 0.0033,
      "neversink": "c"
     },
     {
      "name": "Cirel's Cultivation",
      "icon": "ninja_greatwood.webp",
-     "price": 0.00332,
+     "price": 0.0033,
      "neversink": "c"
     },
     {
      "name": "Vruun's Inevitability",
      "icon": "ninja_vruunsspike.webp",
-     "price": 0.00351,
+     "price": 0.0033,
      "neversink": "c"
     },
     {
      "name": "Arjun's Medal",
      "icon": "ninja_ammoconservation.webp",
-     "price": 0.00371,
+     "price": 0.00259,
      "neversink": "c"
     },
     {
      "name": "Tawhoa's Tending",
      "icon": "ninja_tukohama.webp",
-     "price": 0.00425,
+     "price": 0.0033,
      "neversink": "c"
     },
     {
      "name": "Vruun's Aftermath",
      "icon": "ninja_vruunsaftermath.webp",
-     "price": 0.00332,
+     "price": 0.0033,
      "neversink": "c"
     },
     {
@@ -3894,7 +3894,7 @@
     {
      "name": "Vaal Siphoner",
      "icon": "ninja_incursionvaalsiphoner.webp",
-     "price": 0.00495,
+     "price": 0.000325,
      "neversink": "d"
     },
     {
@@ -3931,282 +3931,282 @@
     {
      "name": "Uncut Spirit Gem (Level 16)",
      "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.108
+     "price": 0.119
     },
     {
      "name": "Uncut Spirit Gem (Level 4)",
      "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.081
-    },
-    {
-     "name": "Uncut Skill Gem (Level 19)",
-     "icon": "ninja_uncutskillgem.webp",
-     "price": 0.067
+     "price": 0.0782
     },
     {
      "name": "Iron Rune",
      "icon": null,
-     "price": 0.0576
+     "price": 0.0609
+    },
+    {
+     "name": "Uncut Skill Gem (Level 19)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0574
     },
     {
      "name": "Uncut Skill Gem (Level 1)",
      "icon": "ninja_uncutskillgem.webp",
-     "price": 0.0453
+     "price": 0.0396
     },
     {
      "name": "Lesser Iron Rune",
      "icon": null,
-     "price": 0.0314
-    },
-    {
-     "name": "Lesser Body Rune",
-     "icon": null,
-     "price": 0.0312
-    },
-    {
-     "name": "Uncut Skill Gem (Level 7)",
-     "icon": "ninja_uncutskillgem.webp",
-     "price": 0.0283
+     "price": 0.0326
     },
     {
      "name": "Storm Rune",
      "icon": null,
-     "price": 0.0276
+     "price": 0.0295
     },
     {
-     "name": "Uncut Spirit Gem (Level 17)",
-     "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.0273
-    },
-    {
-     "name": "Uncut Spirit Gem (Level 18)",
-     "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.0265
-    },
-    {
-     "name": "Uncut Spirit Gem (Level 11)",
-     "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.0258
+     "name": "Lesser Body Rune",
+     "icon": null,
+     "price": 0.0284
     },
     {
      "name": "Body Rune",
      "icon": null,
-     "price": 0.0258
+     "price": 0.0277
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 17)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0272
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 11)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0268
+    },
+    {
+     "name": "Uncut Skill Gem (Level 7)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0265
     },
     {
      "name": "Uncut Spirit Gem (Level 7)",
      "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.0255
+     "price": 0.0265
     },
     {
-     "name": "Lesser Robust Rune",
-     "icon": null,
-     "price": 0.0253
-    },
-    {
-     "name": "Robust Rune",
-     "icon": null,
-     "price": 0.0232
-    },
-    {
-     "name": "Adept Rune",
-     "icon": null,
-     "price": 0.0227
-    },
-    {
-     "name": "Resolve Rune",
-     "icon": null,
-     "price": 0.0212
-    },
-    {
-     "name": "Uncut Spirit Gem (Level 10)",
+     "name": "Uncut Spirit Gem (Level 18)",
      "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.0194
-    },
-    {
-     "name": "Uncut Support Gem (Level 4)",
-     "icon": null,
-     "price": 0.0193
-    },
-    {
-     "name": "Glacial Rune",
-     "icon": null,
-     "price": 0.0192
-    },
-    {
-     "name": "Uncut Spirit Gem (Level 13)",
-     "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.0188
-    },
-    {
-     "name": "Uncut Spirit Gem (Level 5)",
-     "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.0179
-    },
-    {
-     "name": "Uncut Support Gem (Level 3)",
-     "icon": null,
-     "price": 0.0179
-    },
-    {
-     "name": "Lesser Adept Rune",
-     "icon": null,
-     "price": 0.0164
-    },
-    {
-     "name": "Uncut Skill Gem (Level 5)",
-     "icon": "ninja_uncutskillgem.webp",
-     "price": 0.0158
-    },
-    {
-     "name": "Uncut Skill Gem (Level 8)",
-     "icon": "ninja_uncutskillgem.webp",
-     "price": 0.0158
-    },
-    {
-     "name": "Lesser Resolve Rune",
-     "icon": null,
-     "price": 0.0157
-    },
-    {
-     "name": "Uncut Support Gem (Level 5)",
-     "icon": null,
-     "price": 0.014
-    },
-    {
-     "name": "Ward Rune",
-     "icon": null,
-     "price": 0.0127
-    },
-    {
-     "name": "Uncut Spirit Gem (Level 6)",
-     "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.0124
-    },
-    {
-     "name": "Lesser Ward Rune",
-     "icon": null,
-     "price": 0.012
-    },
-    {
-     "name": "Uncut Skill Gem (Level 11)",
-     "icon": "ninja_uncutskillgem.webp",
-     "price": 0.012
-    },
-    {
-     "name": "Uncut Spirit Gem (Level 12)",
-     "icon": "ninja_uncutskillgembuff.webp",
-     "price": 0.0117
-    },
-    {
-     "name": "Greater Body Rune",
-     "icon": null,
-     "price": 0.0112
-    },
-    {
-     "name": "Desert Rune",
-     "icon": null,
-     "price": 0.011
-    },
-    {
-     "name": "Lesser Glacial Rune",
-     "icon": null,
-     "price": 0.00996
-    },
-    {
-     "name": "Uncut Skill Gem (Level 2)",
-     "icon": "ninja_uncutskillgem.webp",
-     "price": 0.00777
-    },
-    {
-     "name": "Lesser Storm Rune",
-     "icon": null,
-     "price": 0.00693
+     "price": 0.0244
     },
     {
      "name": "Inspiration Rune",
      "icon": null,
-     "price": 0.00614
+     "price": 0.0221
+    },
+    {
+     "name": "Lesser Robust Rune",
+     "icon": null,
+     "price": 0.022
+    },
+    {
+     "name": "Robust Rune",
+     "icon": null,
+     "price": 0.0214
+    },
+    {
+     "name": "Glacial Rune",
+     "icon": null,
+     "price": 0.021
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 10)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.02
+    },
+    {
+     "name": "Resolve Rune",
+     "icon": null,
+     "price": 0.0198
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 5)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.019
+    },
+    {
+     "name": "Uncut Support Gem (Level 4)",
+     "icon": null,
+     "price": 0.019
+    },
+    {
+     "name": "Uncut Skill Gem (Level 8)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0186
+    },
+    {
+     "name": "Adept Rune",
+     "icon": null,
+     "price": 0.0175
+    },
+    {
+     "name": "Ward Rune",
+     "icon": null,
+     "price": 0.0169
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 13)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0167
+    },
+    {
+     "name": "Uncut Support Gem (Level 3)",
+     "icon": null,
+     "price": 0.0164
+    },
+    {
+     "name": "Lesser Resolve Rune",
+     "icon": null,
+     "price": 0.014
+    },
+    {
+     "name": "Lesser Adept Rune",
+     "icon": null,
+     "price": 0.0139
+    },
+    {
+     "name": "Greater Body Rune",
+     "icon": null,
+     "price": 0.0138
+    },
+    {
+     "name": "Uncut Skill Gem (Level 5)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0135
+    },
+    {
+     "name": "Lesser Glacial Rune",
+     "icon": null,
+     "price": 0.0124
+    },
+    {
+     "name": "Uncut Support Gem (Level 5)",
+     "icon": null,
+     "price": 0.0122
+    },
+    {
+     "name": "Uncut Spirit Gem (Level 6)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.0119
     },
     {
      "name": "Rebirth Rune",
      "icon": null,
-     "price": 0.00585
+     "price": 0.0104
     },
     {
-     "name": "Uncut Skill Gem (Level 9)",
+     "name": "Uncut Spirit Gem (Level 12)",
+     "icon": "ninja_uncutskillgembuff.webp",
+     "price": 0.00957
+    },
+    {
+     "name": "Desert Rune",
+     "icon": null,
+     "price": 0.00929
+    },
+    {
+     "name": "Uncut Skill Gem (Level 11)",
      "icon": "ninja_uncutskillgem.webp",
-     "price": 0.00528
+     "price": 0.00897
+    },
+    {
+     "name": "Lesser Ward Rune",
+     "icon": null,
+     "price": 0.0076
+    },
+    {
+     "name": "Lesser Storm Rune",
+     "icon": null,
+     "price": 0.00652
     },
     {
      "name": "Lesser Desert Rune",
      "icon": null,
-     "price": 0.00504
-    },
-    {
-     "name": "Uncut Skill Gem (Level 16)",
-     "icon": "ninja_uncutskillgem.webp",
-     "price": 0.00503
+     "price": 0.00557
     },
     {
      "name": "Uncut Skill Gem (Level 3)",
      "icon": "ninja_uncutskillgem.webp",
-     "price": 0.00467
+     "price": 0.00503
     },
     {
-     "name": "Uncut Skill Gem (Level 10)",
+     "name": "Uncut Skill Gem (Level 16)",
      "icon": "ninja_uncutskillgem.webp",
-     "price": 0.00412
+     "price": 0.00463
     },
     {
-     "name": "Uncut Skill Gem (Level 15)",
+     "name": "Uncut Skill Gem (Level 2)",
      "icon": "ninja_uncutskillgem.webp",
-     "price": 0.004
+     "price": 0.00462
+    },
+    {
+     "name": "Uncut Skill Gem (Level 9)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00456
     },
     {
      "name": "Uncut Support Gem (Level 2)",
      "icon": null,
-     "price": 0.00395
+     "price": 0.00402
     },
     {
-     "name": "Greater Rebirth Rune",
-     "icon": null,
-     "price": 0.00357
-    },
-    {
-     "name": "Lesser Inspiration Rune",
-     "icon": null,
-     "price": 0.00332
-    },
-    {
-     "name": "Charging Rune",
-     "icon": null,
-     "price": 0.00332
-    },
-    {
-     "name": "Uncut Skill Gem (Level 4)",
+     "name": "Uncut Skill Gem (Level 10)",
      "icon": "ninja_uncutskillgem.webp",
-     "price": 0.0033
-    },
-    {
-     "name": "Uncut Skill Gem (Level 12)",
-     "icon": "ninja_uncutskillgem.webp",
-     "price": 0.00326
-    },
-    {
-     "name": "Mind Rune",
-     "icon": null,
-     "price": 0.00296
+     "price": 0.00389
     },
     {
      "name": "Lesser Rebirth Rune",
      "icon": null,
-     "price": 0.00279
+     "price": 0.00377
+    },
+    {
+     "name": "Lesser Inspiration Rune",
+     "icon": null,
+     "price": 0.00374
+    },
+    {
+     "name": "Greater Rebirth Rune",
+     "icon": null,
+     "price": 0.00374
+    },
+    {
+     "name": "Uncut Skill Gem (Level 13)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00358
+    },
+    {
+     "name": "Uncut Skill Gem (Level 15)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00357
+    },
+    {
+     "name": "Mind Rune",
+     "icon": null,
+     "price": 0.00303
+    },
+    {
+     "name": "Uncut Skill Gem (Level 4)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00303
+    },
+    {
+     "name": "Uncut Skill Gem (Level 12)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.00286
     },
     {
      "name": "Uncut Skill Gem (Level 6)",
      "icon": "ninja_uncutskillgem.webp",
-     "price": 0.00255
+     "price": 0.0024
     },
     {
      "name": "Stone Rune",
@@ -4214,54 +4214,49 @@
      "price": 0.0023
     },
     {
-     "name": "Uncut Skill Gem (Level 13)",
-     "icon": "ninja_uncutskillgem.webp",
-     "price": 0.00223
-    },
-    {
      "name": "Greater Mind Rune",
      "icon": null,
-     "price": 0.00217
-    },
-    {
-     "name": "Lesser Mind Rune",
-     "icon": null,
-     "price": 0.00203
+     "price": 0.0022
     },
     {
      "name": "Uncut Skill Gem (Level 17)",
      "icon": "ninja_uncutskillgem.webp",
-     "price": 0.00198
+     "price": 0.00191
     },
     {
-     "name": "Uncut Skill Gem (Level 14)",
-     "icon": "ninja_uncutskillgem.webp",
-     "price": 0.00178
-    },
-    {
-     "name": "Greater Inspiration Rune",
+     "name": "Lesser Mind Rune",
      "icon": null,
-     "price": 0.00166
+     "price": 0.00172
     },
     {
      "name": "Lesser Stone Rune",
      "icon": null,
-     "price": 0.00145
+     "price": 0.00165
+    },
+    {
+     "name": "Uncut Skill Gem (Level 14)",
+     "icon": "ninja_uncutskillgem.webp",
+     "price": 0.0016
     },
     {
      "name": "Uncut Support Gem (Level 1)",
      "icon": null,
-     "price": 0.000984
+     "price": 0.00123
+    },
+    {
+     "name": "Greater Inspiration Rune",
+     "icon": null,
+     "price": 0.00123
     },
     {
      "name": "Uncut Skill Gem (Level 18)",
      "icon": "ninja_uncutskillgem.webp",
-     "price": 0.000976
+     "price": 0.00102
     },
     {
      "name": "Greater Stone Rune",
      "icon": null,
-     "price": 0.000714
+     "price": 0.000525
     }
    ]
   }
